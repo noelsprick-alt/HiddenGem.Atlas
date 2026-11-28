@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-const UA = 'HiddenGem.Atlas/1.0 (https://noelsprick-alt.github.io/HiddenGem.Atlas/; coordinate check for a travel map)';
+const UA = 'HiddenGem.Atlas/1.0 (https://hiddengematlas.com/; coordinate check for a travel map)';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const src = path.join(ROOT, 'data-src/curated-new.json');
 if (!fs.existsSync(src)) { console.log('keine curated-new.json'); process.exit(0); }

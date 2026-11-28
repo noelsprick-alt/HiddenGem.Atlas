@@ -11,7 +11,7 @@ import { loadGuides, renderGuides } from './guides.mjs';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const rd = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const rj = (p) => JSON.parse(rd(p));
-let BASE = process.env.SITE_URL || 'https://noelsprick-alt.github.io/HiddenGem.Atlas/';
+let BASE = process.env.SITE_URL || 'https://hiddengematlas.com/';
 if (fs.existsSync(path.join(ROOT, 'CNAME'))) BASE = 'https://' + rd('CNAME').trim() + '/';
 if (!BASE.endsWith('/')) BASE += '/';
 const TODAY = new Date().toISOString().slice(0, 10);

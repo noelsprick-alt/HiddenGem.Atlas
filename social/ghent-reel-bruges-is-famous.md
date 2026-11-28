@@ -36,5 +36,5 @@ Honest question: Bruges or Ghent for a weekend – and why? I reply to everyone 
   - „On its way ✈️“
   - „Done! Enjoy Ghent 🇧🇪“
 - DM: Hey {{first_name}}! Here's your FREE Ghent travel guide 🇧🇪 Must-sees & hidden gems, bars & restaurants, what to book before you go – every spot linked to Google Maps. Save this message for your trip!
-  - Button „Open the guide“ → https://noelsprick-alt.github.io/HiddenGem.Atlas/g/ghent/
+  - Button „Open the guide“ → https://hiddengematlas.com/g/ghent/
 - DM nach 24 h (optional): Found a favourite spot? I post a new free city guide every 2 days – follow so you don't miss the next one (Mallorca is next 🌊).

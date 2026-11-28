@@ -3,8 +3,8 @@
 // Aufruf:  node scripts/indexnow.mjs <datei-mit-geänderten-pfaden>   oder   node scripts/indexnow.mjs --all
 import fs from 'node:fs';
 const KEY = '3b437570558daf81410deb19495a48ea';
-const BASE = 'https://noelsprick-alt.github.io/HiddenGem.Atlas/';
-const HOST = 'noelsprick-alt.github.io';
+const BASE = 'https://hiddengematlas.com/';
+const HOST = 'hiddengematlas.com';
 let urls = [];
 if (process.argv[2] === '--all') {
   urls = [...fs.readFileSync('sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);

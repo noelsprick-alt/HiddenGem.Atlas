@@ -13,12 +13,12 @@ Guide-Links (live nach dem nächsten Seiten-Build):
 
 | Stadt | Keyword | Link |
 |---|---|---|
-| Prag | PRAG | https://noelsprick-alt.github.io/HiddenGem.Atlas/de/guide/prag/ |
-| Mallorca | MALLORCA | https://noelsprick-alt.github.io/HiddenGem.Atlas/de/guide/mallorca/ |
-| Tirana | TIRANA | https://noelsprick-alt.github.io/HiddenGem.Atlas/de/guide/tirana/ |
-| Gent | GENT | https://noelsprick-alt.github.io/HiddenGem.Atlas/de/guide/gent/ |
-| Egmond aan Zee | EGMOND | https://noelsprick-alt.github.io/HiddenGem.Atlas/de/guide/egmond-aan-zee/ |
-| Alle Guides | GUIDE | https://noelsprick-alt.github.io/HiddenGem.Atlas/de/guide/ |
+| Prag | PRAG | https://hiddengematlas.com/de/guide/prag/ |
+| Mallorca | MALLORCA | https://hiddengematlas.com/de/guide/mallorca/ |
+| Tirana | TIRANA | https://hiddengematlas.com/de/guide/tirana/ |
+| Gent | GENT | https://hiddengematlas.com/de/guide/gent/ |
+| Egmond aan Zee | EGMOND | https://hiddengematlas.com/de/guide/egmond-aan-zee/ |
+| Alle Guides | GUIDE | https://hiddengematlas.com/de/guide/ |
 
 Hinweis: Wenn du später eine eigene Domain nutzt, ersetze nur den Anfang der Links.
 

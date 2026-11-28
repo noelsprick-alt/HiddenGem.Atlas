@@ -1,9 +1,9 @@
 # HiddenGem.Atlas · Website (v11)
 
-Live: https://noelsprick-alt.github.io/HiddenGem.Atlas/
+Live: https://hiddengematlas.com/
 
 ## Inhalte bearbeiten (ohne Code)
-1. Website mit **`?edit`** am Ende öffnen: `https://noelsprick-alt.github.io/HiddenGem.Atlas/?edit`
+1. Website mit **`?edit`** am Ende öffnen: `https://hiddengematlas.com/?edit`
    (nur einmal pro Gerät nötig - danach erscheinen rechts unten ✏️ 🚀 ⚙️)
 2. **✏️** → Bearbeitungsmodus. Jeden Text anklicken und lostippen. Bilder über **📷**, Karten (Partner, Projekte, Reality Checks, Momente, Trends, Blog) über **✏️ / ＋ / 🗑**.
 3. Andere Unterseite: Auswahl **„Seite“** in der dunklen Leiste unten.
@@ -78,7 +78,7 @@ Für große Mengen (Ziel: 1.500+ Orte) die Datei direkt ergänzen - ein Objekt p
 - **SEO-Seiten** zeigen jetzt eigene Fotos (Galerie + og:image) bei Orten und Städten.
 - **17 neue Videos** (Krabi-Kajak, Muay Thai Ao Nang, Roller, Affen, Phuket-Schrein, Pula Arena/Verudela/DJ, Lungau Gipfel/Grat/Alm, Karwoche Vilafranca, Qanat, Gent) in Galerien und Stories.
 - **Omio:** Box „Anreise mit Bahn & Bus“ (Code xwjmj3nl) auf allen europäischen Städte-, Orts- und Routenseiten; endet automatisch nach 07.04.2027 (`OMIO_UNTIL`).
-- **Search Console:** Property `https://noelsprick-alt.github.io/HiddenGem.Atlas/` bestätigt, Sitemap eingereicht (22.10.2026).
+- **Search Console:** Property `https://hiddengematlas.com/` bestätigt, Sitemap eingereicht (22.10.2026).
 
 ## v18 (27.10.2026)
 - **Reisepass (Spiel, Phase 1):** Seite `#/reisepass` + Knopf „🛂 War ich da“ in jedem Karten-Popup und in der Detailansicht. XP: Stempel 5–20 (Abenteuer 20, Geschichte/UNESCO 15, Bar/Restaurant/Hidden Gem 10, Must-See 5), neues Land +25, neuer Kontinent +50, neuer Ort angesehen +1 (max. 20/Tag), Besuchstag +5, Quiz 3 XP pro richtige Antwort (bestes Ergebnis pro Tag). 9 Level (Neuling → Legende), 13 Abzeichen, Teilen-Knopf. Gespeichert nur im Browser (`hg-passport-v1`).

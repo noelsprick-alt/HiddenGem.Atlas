@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://noelsprick-alt.github.io/HiddenGem.Atlas/sitemap.xml
-Sitemap: https://noelsprick-alt.github.io/HiddenGem.Atlas/sitemap-guides.xml
-Sitemap: https://noelsprick-alt.github.io/HiddenGem.Atlas/sitemap.txt
+Sitemap: https://hiddengematlas.com/sitemap.xml
+Sitemap: https://hiddengematlas.com/sitemap-guides.xml
+Sitemap: https://hiddengematlas.com/sitemap.txt

@@ -12,7 +12,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-const UA = 'HiddenGem.Atlas/1.0 (https://noelsprick-alt.github.io/HiddenGem.Atlas/; travel map built on open data)';
+const UA = 'HiddenGem.Atlas/1.0 (https://hiddengematlas.com/; travel map built on open data)';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const report = { started: new Date().toISOString(), props: {}, queries: {} };
 
