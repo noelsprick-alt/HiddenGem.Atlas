@@ -472,6 +472,18 @@
     "lon": 13.35011,
     "km": 3.1,
     "q": "Siegessäule Berlin"
+   },
+   "Monkey Bar – Rooftop über dem Zoo": {
+    "lat": 52.50566,
+    "lon": 13.33769,
+    "km": 4.1,
+    "q": "Monkey Bar Berlin"
+   },
+   "Strandbad Plötzensee": {
+    "lat": 52.54332,
+    "lon": 13.32845,
+    "km": 5.4,
+    "q": "Strandbad Plötzensee"
    }
   },
   "center": {
@@ -990,6 +1002,12 @@
     "lon": 6.78745,
     "km": 0.9,
     "q": "Little Tokyo Düsseldorf ramen"
+   },
+   "Nordpark & Japanischer Garten": {
+    "lat": 51.25663,
+    "lon": 6.7488,
+    "km": 4,
+    "q": "Nordpark, Düsseldorf"
    }
   },
   "center": {
@@ -1500,6 +1518,12 @@
     "lon": 9.97069,
     "km": 2.1,
     "q": "Fischbrötchen Hamburg Landungsbrücken"
+   },
+   "Schanzenviertel – Schulterblatt & Rote Flora": {
+    "lat": 53.56529,
+    "lon": 9.95909,
+    "km": 3.3,
+    "q": "Schulterblatt Hamburg"
    }
   },
   "center": {
@@ -1577,6 +1601,12 @@
    },
    "Tagesausflug: Ha Long Bay oder Ninh Binh": {
     "miss": true
+   },
+   "St.-Joseph-Kathedrale": {
+    "lat": 21.02865,
+    "lon": 105.84886,
+    "km": 0.5,
+    "q": "St. Joseph's Cathedral Hanoi"
    }
   },
   "center": {
@@ -1645,6 +1675,12 @@
     "lon": 108.24993,
     "km": 15,
     "q": "My Son, Hoi An"
+   },
+   "Cù Lao Chàm (Cham-Inseln)": {
+    "lat": 15.95086,
+    "lon": 108.52272,
+    "km": 21.9,
+    "q": "Cu Lao Cham"
    }
   },
   "center": {
@@ -1731,6 +1767,12 @@
     "lon": 12.5017,
     "km": 4.3,
     "q": "Smørrebrød Copenhagen"
+   },
+   "Strøget & Amagertorv": {
+    "lat": 55.67879,
+    "lon": 12.579,
+    "km": 1,
+    "q": "Amagertorv Copenhagen"
    }
   },
   "center": {
@@ -1802,6 +1844,12 @@
    },
    "Tagesausflug nach Triest": {
     "miss": true
+   },
+   "Burg Socerb & Kraški rob": {
+    "lat": 45.58956,
+    "lon": 13.86075,
+    "km": 11.1,
+    "q": "Grad Socerb"
    }
   },
   "center": {
@@ -3100,6 +3148,12 @@
     "lon": 8.532,
     "km": 60.5,
     "q": "Baumwipfelpfad Bad Wildbad"
+   },
+   "Menzenschwander Wasserfälle": {
+    "lat": 47.84052,
+    "lon": 8.0628,
+    "km": 47.6,
+    "q": "Menzenschwander Wasserfälle"
    }
   },
   "center": {
@@ -3183,6 +3237,18 @@
     "lon": 126.9965,
     "km": 31.1,
     "q": "Hwaseong Fortress Suwon"
+   },
+   "Dongdaemun Design Plaza (DDP)": {
+    "lat": 37.56707,
+    "lon": 127.0099,
+    "km": 2.8,
+    "q": "Dongdaemun Design Plaza"
+   },
+   "Starfield Library im COEX & Gangnam Style": {
+    "lat": 37.51017,
+    "lon": 127.06009,
+    "km": 9.6,
+    "q": "Starfield Library"
    }
   },
   "center": {
@@ -3763,6 +3829,12 @@
     "lon": 10.96076,
     "km": 16.8,
     "q": "Schloss Linderhof"
+   },
+   "Zu Fuß auf die Zugspitze: Gatterl, Knorrhütte & Zugspitzplatt": {
+    "lat": 47.41001,
+    "lon": 11.01273,
+    "km": 2.3,
+    "q": "Knorrhütte"
    }
   },
   "center": {
