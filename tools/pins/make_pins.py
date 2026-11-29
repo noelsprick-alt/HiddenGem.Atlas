@@ -14,7 +14,7 @@ FD = os.path.dirname(os.path.abspath(__file__))
 m = re.search(r"BASE = process\.env\.SITE_URL \|\| '([^']+)'", open(os.path.join(ROOT, 'scripts/build-seo.mjs'), encoding='utf-8').read())
 BASE = m.group(1)
 BOARD = 'Free City Travel Guides'
-START = datetime(2026, 11, 26, 17, 0)          # erster Termin, danach 3 Pins pro Tag
+START = datetime(2026, 12, 1, 9, 0)           # erster Termin, danach 3 Pins pro Tag
 SLOTS = [(9, 0), (13, 0), (17, 0)]
 W, H = 1000, 1500
 YEL, DARK, WHITE = (255, 212, 31), (28, 20, 14), (255, 255, 255)
