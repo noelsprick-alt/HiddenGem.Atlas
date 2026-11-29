@@ -102,3 +102,7 @@ Für große Mengen (Ziel: 1.500+ Orte) die Datei direkt ergänzen - ein Objekt p
 - **Spanisch:** `scripts/translate-es.mjs` (läuft im Übersetzungs-Workflow) übersetzt fehlende spanische Texte aus dem Englischen; von Hand geschriebene bleiben unangetastet.
 - **Navigation:** 📍 Karte · 📝 Reise-Guides · Reise planen ▾ · Inspiration ▾ · Über HiddenGem ▾ (alte Adressen `#/entdecken` und `#/content` leiten weiter).
 - **Foto-Kalender** entfernt (gibt es 2027 nicht).
+
+## v19 (30.11.2026)
+- **Domain:** Site läuft auf hiddengematlas.com (`CNAME`, Basis-URL aus `CNAME`).
+- **eSIM (travelData.shop):** Empfehlungslink `https://traveldata.shop/NOEL1451` (Code NOEL1451, 10 % für Neukunden auf die erste Bestellung). Karte im GYG-Bereich der Startseite (`esim_t/esim_s/esim_n`) und Box `esimBox()` in `scripts/build-seo.mjs` auf Guides und Städteseiten außerhalb der EU/des EWR (Liste `ROAM_FREE`). In der EU keine Box, weil dort Roaming wie zu Hause gilt. Belohnung für Noel wird laut Anbieter in tDC-Guthaben gezahlt.
