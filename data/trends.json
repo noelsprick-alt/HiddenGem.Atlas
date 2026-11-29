@@ -1,9 +1,23 @@
 {
-  "updated": "28.11.2026",
-  "generated": "2026-11-28T13:58:37.185Z",
+  "updated": "29.11.2026",
+  "generated": "2026-11-29T14:00:20.748Z",
   "maxAgeDays": 14,
-  "count": 8,
+  "count": 9,
   "items": [
+    {
+      "id": "auto-happy-passports-index-2026-das-sollen-die-gluc",
+      "cat": "Reise",
+      "cat_en": "Travel",
+      "verdict": "watch",
+      "lang": "de",
+      "date": "2026-11-29",
+      "src": "TRAVELBOOK",
+      "url": "https://www.travelbook.de/service/happy-passport-index",
+      "title": "Happy Passports Index 2026: Das sollen die „glücklichsten Reisepässe der Welt“ sein - doch was heißt das überhaupt?",
+      "desc": "Was einen Reisepass wertvoll macht? Objektiv betrachtet unter anderem die Möglichkeit, viele Länder bereisen zu können, ohne dafür vorab ein Visum beantragen zu müssen. Das auf Themen wie Auswanderung und zweite Staatsbürgerschaften ...",
+      "title_en": "Happy Passports Index 2026: These are supposed to be the “happiest passports in the world” - but what does that even mean?",
+      "desc_en": "What makes a passport valuable? Objectively speaking, among other things, it is the possibility of being able to travel to many countries without having to apply for a visa in advance. That focuses on issues such as emigration and second citizenship..."
+    },
     {
       "id": "auto-unterirdische-festung-diese-deutsche-bunkeranl",
       "cat": "Reise",
