@@ -1,9 +1,23 @@
 {
-  "updated": "29.11.2026",
-  "generated": "2026-11-29T14:00:20.748Z",
+  "updated": "30.11.2026",
+  "generated": "2026-11-30T16:41:25.662Z",
   "maxAgeDays": 14,
   "count": 9,
   "items": [
+    {
+      "id": "auto-autorin-uber-overtourism-spektakel-warum-ich-n",
+      "cat": "Reise",
+      "cat_en": "Travel",
+      "verdict": "watch",
+      "lang": "de",
+      "date": "2026-11-30",
+      "src": "TRAVELBOOK",
+      "url": "https://www.travelbook.de/reisen/zugreisen/warum-ich-niemals-wieder-mit-der-norwegischen-flambahn-fahren-wuerde",
+      "title": "Autorin über Overtourism-Spektakel: Warum ich niemals wieder mit der norwegischen Flåmbahn fahren würde",
+      "desc": "Norwegen als Urlaubsziel boomt weiterhin und führt zu teils skurrilen Attraktionen in den Regionen, um Touristen zu unterhalten. Bei ihrer Rundreise erlebte TRAVELBOOK-Autorin Franziska Diez hautnah, wie unangenehm sich die Teilhabe an ...",
+      "title_en": "Author about overtourism spectacle: Why I would never travel on the Norwegian Flåm Railway again",
+      "desc_en": "Norway continues to boom as a holiday destination, leading to some bizarre attractions in the regions to keep tourists entertained. During her tour, TRAVELBOOK author Franziska Diez experienced first-hand how unpleasant it is to take part in..."
+    },
     {
       "id": "auto-happy-passports-index-2026-das-sollen-die-gluc",
       "cat": "Reise",
@@ -115,20 +129,6 @@
       "desc_en": "Indian arrivals to Vietnam are growing more than twice as fast as the overall market, and Vietnamese carriers are chasing that demand into cities like Ahmedabad. Seats alone won’t lock it in, though. Vietnam still needs the food, ...",
       "title": "Fluggesellschaften versuchen, mit dem indischen Reiseboom in Vietnam Schritt zu halten",
       "desc": "Die Zahl der indischen Ankünfte in Vietnam wächst mehr als doppelt so schnell wie der Gesamtmarkt, und vietnamesische Fluggesellschaften verfolgen diese Nachfrage in Städten wie Ahmedabad. Sitze allein reichen jedoch nicht aus. Vietnam braucht immer noch das Essen, ..."
-    },
-    {
-      "id": "auto-india-s-visa-overhaul-fixes-the-easy-part-of-i",
-      "cat": "International",
-      "cat_en": "International",
-      "verdict": "watch",
-      "lang": "en",
-      "date": "2026-11-16",
-      "src": "Skift",
-      "url": "https://skift.com/2026/11/16/indias-visa-overhaul-fixes-the-easy-part-of-its-tourism-problem/",
-      "title_en": "India’s Visa Overhaul Fixes the Easy Part of Its Tourism Problem",
-      "desc_en": "India’s visa changes remove one hurdle for foreign visitors. But an easier visa alone won’t bring more tourists or get India close to its target of 100 million visitors.",
-      "title": "Indiens Visa-Überarbeitung behebt den einfachen Teil seines Tourismusproblems",
-      "desc": "Indiens Visaänderungen beseitigen eine Hürde für ausländische Besucher. Aber ein einfacheres Visum allein wird weder mehr Touristen anlocken noch Indien an sein Ziel von 100 Millionen Besuchern heranbringen."
     }
   ]
 }
