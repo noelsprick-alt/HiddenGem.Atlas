@@ -167,9 +167,13 @@ const gygUrl = (town, cc) => `https://www.getyourguide.com/s/?q=${encodeURICompo
 const omioBox = (lang, town, cc) => { if (!EU_CC.has(cc) || !town || TODAY > OMIO_UNTIL) return ''; const t = TX[lang]; return `<aside class="gyg om"><span class="ad">${t.ad}</span><h2>${t.omH}</h2><p>${esc(t.omP(town))}</p><a class="btn" href="${OMIO_URL}" rel="sponsored noopener" target="_blank">🚆 ${esc(t.omB(town))} ↗</a><small>${t.gygD}</small></aside>`; };
 const ESIM_URL = 'https://traveldata.shop/NOEL1451', ESIM_CODE = 'NOEL1451';
 const ROAM_FREE = new Set('AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO'.split(' '));
-const esimBox = (lang, town, cc) => { if (!cc || ROAM_FREE.has(cc) || !town) return ''; const de = lang === 'de', t = TX[lang];
+const esimBox = (lang, town, cc) => { if (!cc || !town) return ''; const de = lang === 'de', t = TX[lang];
+  if (ROAM_FREE.has(cc)) {
+    const pp = de ? `Mit deutschem oder anderem EU-Handyvertrag surfst du in ${town} meist wie zu Hause. Hast du einen Tarif ohne EU-Roaming (z. B. aus der Schweiz oder Großbritannien) oder brauchst mehr Datenvolumen, ist eine Reise-eSIM günstiger. Über meinen Link sparst du 10 % auf deine erste eSIM bei travelData.shop (Code ${ESIM_CODE}).` : `Not on an EU phone plan (for example from the UK, Switzerland, the US or Canada)? Then roaming in ${town} can get expensive fast. A travel eSIM is usually much cheaper: buy it before you go and get online the moment you land. With my link you save 10% on your first eSIM at travelData.shop (code ${ESIM_CODE}).`;
+    return `<aside class="gyg om esim"><span class="ad">${t.ad}</span><p>📶 ${esc(pp)} <a href="${ESIM_URL}" rel="sponsored noopener" target="_blank">${de ? 'eSIM ansehen' : 'See eSIMs'} ↗</a></p></aside>`;
+  }
   const h = de ? 'Netz im Ausland – ohne Roaming-Schock' : 'Mobile data abroad – without roaming shock';
-  const pp = de ? `Außerhalb der EU kann mobiles Internet über deinen Handyvertrag schnell teuer werden, je nach Tarif auch in ${town}. Eine Reise-eSIM buchst du vorab, installierst sie in wenigen Minuten und hast vor Ort sofort Netz. Über meinen Link sparst du 10 % auf deine erste eSIM bei travelData.shop (Code ${ESIM_CODE}). Dein Handy muss eSIM-fähig sein.` : `Outside the EU, mobile data on your regular phone plan can get expensive fast, depending on your plan even in ${town}. Buy a travel eSIM before you go, install it in a few minutes and get online the moment you land. With my link you save 10% on your first eSIM at travelData.shop (code ${ESIM_CODE}). Your phone needs to support eSIM.`;
+  const pp = de ? `Außerhalb der EU kann mobiles Internet über deinen Handyvertrag schnell teuer werden, je nach Tarif auch in ${town}. Eine Reise-eSIM buchst du vorab, installierst sie in wenigen Minuten und hast vor Ort sofort Netz. Über meinen Link sparst du 10 % auf deine erste eSIM bei travelData.shop (Code ${ESIM_CODE}). Dein Handy muss eSIM-fähig sein.` : `Mobile data on your regular phone plan can get expensive fast abroad, depending on your plan in ${town} too. Buy a travel eSIM before you go, install it in a few minutes and get online the moment you land. With my link you save 10% on your first eSIM at travelData.shop (code ${ESIM_CODE}). Your phone needs to support eSIM.`;
   const b = de ? `eSIM für ${town} ansehen` : `See eSIMs for ${town}`;
   return `<aside class="gyg om"><span class="ad">${t.ad}</span><h2>${h}</h2><p>${esc(pp)}</p><a class="btn" href="${ESIM_URL}" rel="sponsored noopener" target="_blank">📶 ${esc(b)} ↗</a><small>${t.gygD}</small></aside>`; };
 const gygBox = (lang, town, cc, direct) => { const t = TX[lang]; return `<aside class="gyg"><span class="ad">${t.ad}</span><h2>${t.gygH}</h2><p>${esc(t.gygP(town))}</p><a class="btn" href="${esc(direct || gygUrl(town, cc))}" rel="sponsored noopener" target="_blank">${esc(t.gygB(town))} ↗</a><a class="btn alt" href="${GYG_APP}" rel="sponsored noopener" target="_blank">${t.gygApp}</a><small>${t.gygD}</small></aside>`; };
@@ -203,6 +207,7 @@ for (const lang of ['de', 'en']) {
     const rest = sortP(list.filter((m) => !feat.includes(m))).slice(0, 150);
     if (rest.length) body += `<h2>${lang === 'de' ? 'Weitere Sehenswürdigkeiten' : 'More sights'}</h2><ul class="pl two">${rest.map((m) => li(m, lang, U, true)).join('')}</ul>${list.length - feat.length > rest.length ? `<p><a href="${U}index.html#/momente">${t.toMap}: ${nf(list.length, lang)} →</a></p>` : ''}`;
     if (towns[0]) body += gygBox(lang, townOf(towns[0][1][0], lang), cc);
+    body += esimBox(lang, cn, cc);
     page({ lang, p, title, desc: trim(desc, 158), h1: `${flag(cc)} ${esc(cn)}`, lead: esc(lang === 'de' ? `${nf(list.length, lang)} Orte in ${cn}: ${stats.join(' · ') || 'Sehenswürdigkeiten'} - von Noel gesammelt und auf einer Karte planbar.` : `${nf(list.length, lang)} places in ${cn}: ${stats.join(' · ') || 'sights'} - collected by Noel and plannable on a map.`),
       body, noindex: list.length < 8 && !un.length && !gem.length && !cur.length, crumbs: [{ n: t.countries, p: PATHS[lang].hub }, { n: cn }], alt: PATHS[o].c(cc), ld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, url: BASE + p, inLanguage: lang, about: { '@type': 'Country', name: cn }, mainEntity: { '@type': 'ItemList', itemListElement: sortP(list).slice(0, 30).map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: F(m, 'city', lang) })) } }] });
 
@@ -246,7 +251,7 @@ for (const lang of ['de', 'en']) {
     if (detail) b += `<div class="story">${detail.replace(/<p><em>✍️[^<]*<\/em><\/p>/g, '')}</div>`;
     b += `<p><a class="btn" href="${U}index.html#/momente/${encodeURIComponent(m.id)}">${t.mapCta} →</a> <a class="btn alt" href="${gmapsUrl(m)}" rel="noopener" target="_blank">${t.gmaps} ↗</a></p>`;
     if (near.length) b += `<h2>${t.near}</h2><ul class="pl two">${near.map((x) => li(x, lang, U, false)).join('')}</ul>`;
-    if (m.gyg || (m.kind === 'gem' && tn)) b += gygBox(lang, tn || nm, m.cc, m.gyg);
+    if (m.gyg || (m.kind === 'gem' && tn)) b += gygBox(lang, tn || nm, m.cc, m.gyg) + esimBox(lang, tn || nm, m.cc);
     b += omioBox(lang, tn, m.cc);
     page({ lang, p, title, desc, h1: esc(nm), lead: esc(ti), body: b, type: 'article', image: ph[0], noindex: !detail && !ph.length,
       crumbs: [{ n: t.countries, p: PATHS[lang].hub }, { n: cn, p: PATHS[lang].c(m.cc) }, { n: nm }], alt: PATHS[other(lang)].p(m.id),
@@ -262,7 +267,7 @@ for (const lang of ['de', 'en']) {
     const rows = st.map((s) => `<li><b>${esc(s.t)}</b> ${esc(F(s, 'name', lang))}${s.note ? `<br><span class="ty">${esc(F(s, 'note', lang))}</span>` : ''}${s.km ? ` <small>${s.km} km${s.walk ? ' · ' + t.walk + ' ' + s.walk + ' ' + t.min : ''}</small>` : ''} <a class="mini" href="https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lon}" rel="noopener" target="_blank">Maps</a></li>`).join('');
     const b = `<p class="meta"><span class="badge">${t.routes}</span> ${flag(r.cc)} <a href="${U}${PATHS[lang].c(r.cc)}">${esc(cn)}</a> · ${esc(tn)}${r.best ? ` · ${t.best}: ${esc(F(r, 'best', lang))}` : ''}</p>
 <p><a class="btn" href="${esc(dir)}" rel="noopener" target="_blank">${lang === 'de' ? 'Route in Google Maps öffnen' : 'Open route in Google Maps'} ↗</a> <a class="btn alt" href="${U}index.html#/planer">${lang === 'de' ? 'Alle Routen in der App' : 'All routes in the app'}</a></p>
-<h2>${t.stops}</h2><ol class="pl uns">${rows}</ol>${gygBox(lang, tn, r.cc)}${omioBox(lang, tn, r.cc)}`;
+<h2>${t.stops}</h2><ol class="pl uns">${rows}</ol>${gygBox(lang, tn, r.cc)}${omioBox(lang, tn, r.cc)}${esimBox(lang, tn, r.cc)}`;
     page({ lang, p, title, desc: trim(F(r, 'intro', lang), 158), h1: esc(F(r, 'title', lang)), lead: esc(F(r, 'intro', lang)), body: b, type: 'article',
       crumbs: [{ n: t.routes, p: PATHS[lang].routes }, { n: tn }], alt: PATHS[other(lang)].r(r.id),
       ld: [{ '@context': 'https://schema.org', '@type': 'TouristTrip', name: F(r, 'title', lang), description: F(r, 'intro', lang), inLanguage: lang, itinerary: { '@type': 'ItemList', itemListElement: st.map((s, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'TouristAttraction', name: F(s, 'name', lang), geo: { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lon } } })) } }] });
@@ -375,6 +380,11 @@ footer{border-top:1px solid var(--line);padding:24px 16px;text-align:center;font
 .gcards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}.gcards a{display:block;text-decoration:none;color:var(--text);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg2)}.gcards img{width:100%;height:130px;object-fit:cover;display:block}.gcards .ph{height:130px;display:flex;align-items:center;justify-content:center;font-size:44px;background:var(--dark)}.gcards span{display:block;padding:10px 12px;font-weight:600}
 .about{border-top:1px solid var(--line);margin-top:2em;padding-top:1em}
 @media(max-width:620px){.pl.two{columns:1}}
+.ask{margin:2rem 0;padding:1.1rem 1.2rem;border:1px solid var(--gold);border-radius:12px;background:var(--bg2)}.ask h2{margin-top:0}
+.esim p{margin:0;font-size:14px}
+.stk{display:none}
+@media (max-width:760px){.stk{display:flex;position:fixed;left:8px;right:8px;bottom:8px;z-index:50;align-items:center;gap:8px;padding:8px 10px;border-radius:12px;background:#16140f;color:#f3ead7;box-shadow:0 6px 24px rgba(0,0,0,.35);font-size:13px}.stk a{flex:1;color:#f3c64a;font-weight:600;text-decoration:none}.stk .ad{font-size:9px;opacity:.6;margin:0;text-transform:uppercase}.stk button{border:0;border-radius:8px;padding:6px 8px;background:#f3c64a;color:#16140f;font-weight:700;font-size:11px}body{padding-bottom:64px}}
+@media print{.stk,.ask{display:none!important}}
 `);
 console.log(`Dünne Seiten (noindex, nicht in Sitemap): ${THIN.n}`);
 console.log(`Seiten: ${OUT.length} (Länder ${countries.length}×2, Blog ${blogN}, Guides ${guideN}) · Sitemap-URLs: ${sitemap.length + 1} · Basis ${BASE}`);

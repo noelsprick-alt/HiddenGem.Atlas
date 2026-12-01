@@ -20,6 +20,8 @@ const GT = {
     story: (c) => `Meine Story in ${c}`, gem: 'Hidden Gem', tip: 'Tipp', maps: 'In Google Maps öffnen & speichern', itin: 'Dein Plan', day: 'Tag', faq: 'Häufige Fragen', more: 'Weitere Guides',
     check: 'Preise und Öffnungszeiten ändern sich – vor dem Besuch kurz prüfen.', hours: 'Zeiten', price: 'Preis',
     about: 'Über Noel', aboutP: 'Ich bin Noel, arbeite Vollzeit und reise mit wenig Urlaub und viel Neugier. Ich sammle Orte, die 99 % verpassen – ehrlich, mit echten Kosten und ohne Hype. Alle Spots dieses Guides findest du auch auf meiner Karte.',
+    tix: 'Tickets & Touren mit 5 % Rabatt', stkT: (c) => `Touren in ${c}: 5 % Rabatt`, stkC: 'Code kopieren',
+    askH: (c) => `Fragen zu ${c}? Schreib mir!`, askP: (c) => `Du planst deinen Trip nach ${c} und bist unsicher, was sich lohnt? Schick mir eine Nachricht auf Instagram – ich antworte persönlich. Und wenn du einen eigenen Geheimtipp für ${c} hast: Schick ihn mir, die besten nehme ich mit deinem Namen in den Guide auf.`, askB: 'Nachricht an Noel',
     map: 'Alle Orte auf meiner Karte', share: 'Guide teilen', wa: 'Per WhatsApp', ig: 'Mehr Guides und Reels auf Instagram: @hiddengem.atlas', cap: 'Foto: Noel',
     hubLead: 'Lange, persönliche Guides mit Hidden Gems, Hintergründen, Tagesplänen und ehrlichen Tipps – kostenlos. 🌍 DE · EN · ES · 📍 in Google Maps speicherbar · 🆓 viele Gratis-Aktivitäten · 🎟️ 5 % Rabatt mit meinem Code. <a href="../../quiz/?l=de">🎯 Reise-Quiz: Fordere deine Freunde heraus →</a>',
     hubTitle: 'Stadt-Guides: Hidden Gems, Tipps & Tagespläne | HiddenGem.Atlas', hubDesc: 'Kostenlose Reise-Guides für Städte in Europa und weltweit: Hidden Gems, Anreise, Tagespläne und ehrliche Tipps von Noel.',
@@ -36,6 +38,8 @@ const GT = {
     story: (c) => `My story in ${c}`, gem: 'Hidden gem', tip: 'Tip', maps: 'Open & save in Google Maps', itin: 'Your plan', day: 'Day', faq: 'FAQ', more: 'More guides',
     check: 'Prices and opening hours change – double-check before you go.', hours: 'Hours', price: 'Price',
     about: 'About Noel', aboutP: 'I am Noel. I work full time and travel on little holiday and a lot of curiosity. I collect places 99% of people miss – honest, with real costs and no hype. Every spot in this guide is also on my map.',
+    tix: 'Tickets & tours with 5% off', stkT: (c) => `Tours in ${c}: 5% off`, stkC: 'Copy code',
+    askH: (c) => `Questions about ${c}? Message me!`, askP: (c) => `Planning your trip to ${c} and not sure what's worth it? Send me a message on Instagram – I reply personally. And if you have your own hidden gem in ${c}: send it to me, the best ones go into the guide with your name.`, askB: 'Message Noel',
     map: 'All places on my map', share: 'Share this guide', wa: 'On WhatsApp', ig: 'More guides and reels on Instagram: @hiddengem.atlas', cap: 'Photo: Noel',
     hubLead: 'Long, personal guides with hidden gems, background stories, day plans and honest tips – free. 🌍 DE · EN · ES · 📍 save to Google Maps · 🆓 lots of free activities · 🎟️ 5% off with my code. <a href="../../quiz/?l=en">🎯 Travel quiz: challenge your friends →</a>',
     hubTitle: 'City guides: hidden gems, tips & day plans | HiddenGem.Atlas', hubDesc: 'Free travel guides for cities in Europe and beyond: hidden gems, getting there, day plans and honest tips from Noel.',
@@ -95,7 +99,9 @@ export function renderGuides(ctx) {
           + `<div class="gtext">${gv(s, 'text', lang)}</div>${meta ? `<p class="meta">${meta}</p>` : ''}`
           + (s.tip || s.tip_en ? `<p class="tip"><b>${T.tip}:</b> ${gv(s, 'tip', lang)}</p>` : '')
           + mediaHtml(s.photos, nm, U)
-          + `<p class="gm"><a href="${esc(mapsUrl(q))}" target="_blank" rel="noopener">📍 ${T.maps}</a></p></div>`;
+          + `<p class="gm"><a href="${esc(mapsUrl(q))}" target="_blank" rel="noopener">📍 ${T.maps}</a>`
+          + ((s.gyg !== false && (s.gyg || ((s.hours || s.price || s.price_en) && !s.free && !s.gem))) ? ` · <a href="${esc(typeof s.gyg === 'string' ? s.gyg : gygUrl(`${s.name_en || s.name} ${g.city_en || g.city}`, g.cc))}" target="_blank" rel="sponsored noopener">🎟️ ${T.tix}*</a>` : '')
+          + `</p></div>`;
       };
 
       const LL = coordsOf(g, allSpots); const nLL = LL.filter(Boolean).length;
@@ -162,10 +168,12 @@ export function renderGuides(ctx) {
       main += `<p><a class="btn" href="${U}index.html#/momente">🗺️ ${T.map} →</a> <a class="btn alt" href="https://www.instagram.com/hiddengem.atlas/" rel="noopener" target="_blank">${T.ig}</a></p>`;
       main += gygBox(lang, g.gyg_q || city, g.cc);
       const url = BASE + p; const shareTxt = encodeURIComponent(`${title} – ${url}`);
-      main += `<p><b>${T.share}:</b> <a href="https://wa.me/?text=${shareTxt}" target="_blank" rel="noopener">${T.wa}</a></p>`;
+      main += `<p><b>${T.share}:</b> <a href="https://wa.me/?text=${shareTxt}" target="_blank" rel="noopener">${T.wa}</a> · <a href="https://t.me/share/url?url=${encodeURIComponent(url)}&amp;text=${encodeURIComponent(title)}" target="_blank" rel="noopener">Telegram</a> · <a href="mailto:?subject=${encodeURIComponent(title)}&amp;body=${encodeURIComponent(url)}">E-Mail</a></p>`;
+      main += `<section class="ask"><h2>💬 ${esc(T.askH(city))}</h2><p>${esc(T.askP(city))}</p><p><a class="btn" href="https://ig.me/m/hiddengem.atlas" target="_blank" rel="noopener">📩 ${T.askB}</a></p></section>`;
       const others = GUIDES.filter((x) => x !== g).slice(0, 6);
       if (others.length) main += `<h2>${T.more}</h2><ul class="gcards">${others.map((x) => { const im = firstImg(x); return `<li><a href="${U}${gPath(x, lang)}">${im ? `<img src="${U}${im}" alt="" loading="lazy">` : `<div class="ph">${x.flag || '📍'}</div>`}<span>${x.flag || ''} ${esc(gv(x, 'city', lang))}</span></a></li>`; }).join('')}</ul>`;
       main += `<div class="about"><div><b>${T.about}</b><p class="meta">${T.aboutP}</p></div></div>`;
+      main += `<div class="stk noprint"><span class="ad">${lang === 'de' ? 'Werbung' : 'Ad'}</span><a href="${esc(gygUrl(g.gyg_q || city, g.cc))}" target="_blank" rel="sponsored noopener">🎟️ ${esc(T.stkT(city))} ↗</a><button class="copy" type="button" data-code="HIDDENGEMATLAS5" data-ok="${T.copied}">HIDDENGEMATLAS5 📋</button></div>`;
 
       // Kopf
       const hero = g.hero && fexists(g.hero) ? `<figure class="hero"><img src="${U}${g.hero}" alt="${esc(gv(g, 'hero_alt', lang) || city)}" fetchpriority="high"></figure>` : '';
