@@ -189,7 +189,10 @@ window.addEventListener('beforeprint',load);})();</script>` : '';
       const ld = [{ '@context': 'https://schema.org', '@type': 'Article', headline: title, inLanguage: lang, author: { '@type': 'Person', name: 'Noel Sprick' }, publisher: { '@type': 'Organization', name: 'HiddenGem.Atlas' }, dateModified: g.updated || TODAY, ...(img ? { image: BASE + img } : {}) }];
       if (allSpots.length) ld.push({ '@context': 'https://schema.org', '@type': 'ItemList', name: title, itemListElement: allSpots.map((x, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'TouristAttraction', name: gv(x, 'name', lang), url: `${BASE}${p}#${sid(x)}`, ...(x.free ? { isAccessibleForFree: true } : {}) } })) });
       if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: strip(f.a) } })) });
-      page({ lang, p, title: `${title} | HiddenGem.Atlas`, desc: trim(gv(g, 'desc', lang) || gv(g, 'intro', lang), 158), h1: `${g.flag || ''} ${esc(title)}`, lead: '',
+      const nSp = allSpots.length, BR = ' | HiddenGem.Atlas';
+      const seoT = lang === 'de' ? [`${city} Reiseführer: ${nSp} Tipps & Hidden Gems`, `${city} Reiseführer: ${nSp} Hidden Gems`, `${city} Reiseführer kostenlos`] : [`${city} Travel Guide: ${nSp} Hidden Gems & Tips`, `${city} Travel Guide: ${nSp} Hidden Gems`, `${city} Travel Guide`];
+      const seoTitle = (nSp >= 5 ? (seoT.find((x) => (x + BR).length <= 64) || seoT[2]) : seoT[2]) + BR;
+      page({ lang, p, title: seoTitle, desc: trim(gv(g, 'desc', lang) || gv(g, 'intro', lang), 158), h1: `${g.flag || ''} ${esc(title)}`, lead: '',
         body: `<div class="guide"><p><a href="${U}${hubP}">${T.back}</a></p>${byline}${usp}${hero}${tocHtml}${main}</div>${copyJs}${mapJs}`, type: 'article', lastmod: g.updated || TODAY, image: img, crumbs: [{ n: T.hub, p: hubP }, { n: city }], alt, ld });
       idx.push({ slug: gSlug(g, lang), blog: g.blog || '', city, flag: g.flag || '', title, img: img || '', url: p });
       count++;
