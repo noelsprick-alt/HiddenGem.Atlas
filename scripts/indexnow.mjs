@@ -2,7 +2,7 @@
 // Meldet neue/geänderte Seiten per IndexNow an Bing (und Yandex, Seznam, Naver, Yep).
 // Aufruf:  node scripts/indexnow.mjs <datei-mit-geänderten-pfaden>   oder   node scripts/indexnow.mjs --all
 import fs from 'node:fs';
-const KEY = '3b437570558daf81410deb19495a48ea';
+const KEY = '8e136fe562c89d2843734e4003803ae0';
 const BASE = 'https://hiddengematlas.com/';
 const HOST = 'hiddengematlas.com';
 let urls = [];
