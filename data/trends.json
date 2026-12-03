@@ -1,8 +1,8 @@
 {
-  "updated": "02.12.2026",
-  "generated": "2026-12-01T23:36:26.864Z",
+  "updated": "03.12.2026",
+  "generated": "2026-12-03T04:43:39.259Z",
   "maxAgeDays": 14,
-  "count": 10,
+  "count": 9,
   "items": [
     {
       "id": "auto-japanese-ota-adventure-buys-its-way-into-india",
@@ -129,20 +129,6 @@
       "desc": "Wer an die Balearen denkt, denkt zunächst vermutlich erst einmal an Mallorca oder Ibiza. Aber es gibt noch eine weitere Insel: Formentera. Das ist zwar kein Geheimtipp, aber TRAVELBOOK-Autorin Emilia Wolf findet, dass man die Insel ...",
       "title_en": "Caribbean flair instead of ballerina: what sets Formentera apart from the other Balearic islands",
       "desc_en": "When you think of the Balearic Islands, you probably first think of Mallorca or Ibiza. But there is another island: Formentera. This isn't an insider tip, but TRAVELBOOK author Emilia Wolf thinks that the island..."
-    },
-    {
-      "id": "auto-airlines-race-to-keep-up-with-vietnam-s-indian",
-      "cat": "International",
-      "cat_en": "International",
-      "verdict": "watch",
-      "lang": "en",
-      "date": "2026-11-18",
-      "src": "Skift",
-      "url": "https://skift.com/2026/11/17/airlines-race-to-keep-up-with-vietnams-indian-travel-boom/",
-      "title_en": "Airlines Race to Keep Up With Vietnam’s Indian Travel Boom",
-      "desc_en": "Indian arrivals to Vietnam are growing more than twice as fast as the overall market, and Vietnamese carriers are chasing that demand into cities like Ahmedabad. Seats alone won’t lock it in, though. Vietnam still needs the food, ...",
-      "title": "Fluggesellschaften versuchen, mit dem indischen Reiseboom in Vietnam Schritt zu halten",
-      "desc": "Die Zahl der indischen Ankünfte in Vietnam wächst mehr als doppelt so schnell wie der Gesamtmarkt, und vietnamesische Fluggesellschaften verfolgen diese Nachfrage in Städten wie Ahmedabad. Sitze allein reichen jedoch nicht aus. Vietnam braucht immer noch das Essen, ..."
     }
   ]
 }
