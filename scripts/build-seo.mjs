@@ -36,6 +36,8 @@ for (const m of P) { const tg = unescoFile.tag[m.id]; if (tg && !m.unesco) { m.u
 const content = rj('data/content.json');
 const routes = items('routes.json').filter((r) => r.stops && r.stops.length > 1);
 const GUIDES = loadGuides(ROOT); // data/guides/*.json (status "live")
+// Stadtseiten, zu denen es einen ausführlichen Guide gibt: noindex + Verweis auf den Guide (sonst konkurrieren beide um dasselbe Keyword)
+const GUIDE_MATCH = []; const GUIDE_HIT = new Set();
 
 // ---------- Hilfen ----------
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -99,6 +101,17 @@ const PATHS = {
   en: { hub: 'en/countries/', unesco: 'en/unesco/', routes: 'en/routes/', c: (cc) => `en/country/${SL.en.c[cc]}/`, uc: (cc) => `en/unesco/${SL.en.c[cc]}/`, t: (cc, t) => `en/city/${SL.en.c[cc]}/${SL.en.t[cc][t]}/`, p: (id) => `en/place/${SL.en.p[id]}/`, r: (id) => `en/route/${RS.en[id]}/` },
 };
 const other = (l) => (l === 'de' ? 'en' : 'de');
+
+const guideKeys = GUIDES.map((g) => { const ks = new Set([g.slug, g.slug_en, slugify(g.city), slugify(g.city_en), slugify(String(g.city || '').replace(/\(.*?\)/g, ''))]);
+  const par = String(g.city || '').match(/\(([^)]+)\)/); if (par) ks.add(slugify(par[1])); ks.delete(''); return { g, ks }; });
+function guideForTown(cc, tw) {
+  const s1 = SL.de.t[cc] && SL.de.t[cc][tw], s2 = slugify(tw);
+  for (const x of guideKeys) { if (String(x.g.cc).toUpperCase() !== String(cc).toUpperCase()) continue;
+    for (const k of x.ks) if (k === s1 || k === s2 || (k.length > 5 && s1 && s1.startsWith(k + '-'))) return x.g; }
+  return null;
+}
+const guideCta = (lang, g, U) => { const gp = `${lang}/guide/${lang === 'de' ? g.slug : (g.slug_en || g.slug)}/`, c = lang === 'de' ? g.city : (g.city_en || g.city);
+  return `<div class="gcta"><p><b>${lang === 'de' ? 'Der ausführliche Guide' : 'The full guide'}:</b> ${esc(lang === 'de' ? `Sehenswürdigkeiten, Hidden Gems, Essen, Tagesplan und FAQ für ${c} – mit Karte.` : `Sights, hidden gems, food, day plan and FAQ for ${c} – with map.`)}</p><a class="btn" href="${U}${gp}">${esc(lang === 'de' ? `Zum ${c}-Guide` : `Open the ${c} guide`)} →</a></div>`; };
 
 // ---------- Rendering ----------
 const OUT = []; // {path, html, alt:{de,en}}
@@ -228,11 +241,12 @@ for (const lang of ['de', 'en']) {
       const exs = sortP(a).slice(0, 3).map((m) => F(m, 'city', lang)).join(', ');
       const dd = lang === 'de' ? `${a.length} Orte in ${tn}, ${cn}: ${exs} und mehr. Mit Karte, Google-Maps-Link und Touren.` : `${a.length} places in ${tn}, ${cn}: ${exs} and more. With map, Google Maps link and tours.`;
       const rts = routes.filter((r) => r.cc === cc && r.town === tw);
-      let b = `<p><a class="btn" href="${U3}index.html#/momente">${t.mapCta} →</a> <a class="btn alt" href="${U3}${p}">${flag(cc)} ${esc(cn)}</a></p><ul class="pl two">${sortP(a).map((m) => li(m, lang, U3, false)).join('')}</ul>`;
+      const gd = guideForTown(cc, tw); if (gd) { GUIDE_HIT.add(gd.slug); if (lang === 'de') GUIDE_MATCH.push(`${tw} → ${gd.slug}`); }
+      let b = (gd ? guideCta(lang, gd, U3) : '') + `<p><a class="btn" href="${U3}index.html#/momente">${t.mapCta} →</a> <a class="btn alt" href="${U3}${p}">${flag(cc)} ${esc(cn)}</a></p><ul class="pl two">${sortP(a).map((m) => li(m, lang, U3, false)).join('')}</ul>`;
       const tph = photosOf(sortP(a).map((m) => m.id)); if (tph.length) b = b.replace('</p>', '</p>' + gallery(tph, tn, U3));
       if (rts.length) b += `<h2>${t.routes}</h2><ul class="pl">${rts.map((r) => `<li><a href="${U3}${PATHS[lang].r(r.id)}">${esc(F(r, 'title', lang))}</a></li>`).join('')}</ul>`;
       b += gygBox(lang, tn, cc) + omioBox(lang, tn, cc) + esimBox(lang, tn, cc);
-      page({ lang, p: tp, title: tt, desc: trim(dd, 158), image: tph[0], noindex: a.length < 4 && !tph.length && !rts.length, h1: esc(tn), lead: esc(lang === 'de' ? `${a.length} Orte in ${tn}, ${cn}.` : `${a.length} places in ${tn}, ${cn}.`), body: b,
+      page({ lang, p: tp, title: tt, desc: trim(dd, 158), image: tph[0], noindex: !!gd || (a.length < 4 && !tph.length && !rts.length), h1: esc(tn), lead: esc(lang === 'de' ? `${a.length} Orte in ${tn}, ${cn}.` : `${a.length} places in ${tn}, ${cn}.`), body: b,
         crumbs: [{ n: t.countries, p: PATHS[lang].hub }, { n: cn, p }, { n: tn }], alt: PATHS[o].t(cc, tw),
         ld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: tt, url: BASE + tp, inLanguage: lang, about: { '@type': 'City', name: tn }, mainEntity: { '@type': 'ItemList', itemListElement: sortP(a).slice(0, 30).map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: F(m, 'city', lang) })) } }] });
     }
@@ -381,12 +395,15 @@ footer{border-top:1px solid var(--line);padding:24px 16px;text-align:center;font
 .about{border-top:1px solid var(--line);margin-top:2em;padding-top:1em}
 @media(max-width:620px){.pl.two{columns:1}}
 .ask{margin:2rem 0;padding:1.1rem 1.2rem;border:1px solid var(--gold);border-radius:12px;background:var(--bg2)}.ask h2{margin-top:0}
+.gcta{margin:0 0 1.4rem;padding:1rem 1.2rem;border:2px solid var(--gold);border-radius:12px;background:var(--bg2)}.gcta p{margin:0 0 .6rem}
 .esim p{margin:0;font-size:14px}
 .stk{display:none}
 @media (max-width:760px){.stk{display:flex;position:fixed;left:8px;right:8px;bottom:8px;z-index:50;align-items:center;gap:8px;padding:8px 10px;border-radius:12px;background:#16140f;color:#f3ead7;box-shadow:0 6px 24px rgba(0,0,0,.35);font-size:13px}.stk a{flex:1;color:#f3c64a;font-weight:600;text-decoration:none}.stk .ad{font-size:9px;opacity:.6;margin:0;text-transform:uppercase}.stk button{border:0;border-radius:8px;padding:6px 8px;background:#f3c64a;color:#16140f;font-weight:700;font-size:11px}body{padding-bottom:64px}}
 @media print{.stk,.ask{display:none!important}}
 `);
 console.log(`Dünne Seiten (noindex, nicht in Sitemap): ${THIN.n}`);
+if (process.env.GM) console.log(GUIDE_MATCH.join(" | "));
+console.log(`Stadtseiten mit Guide (noindex + Link zum Guide): ${GUIDE_MATCH.length} – ohne Treffer: ${GUIDES.filter((g) => !GUIDE_HIT.has(g.slug)).map((g) => g.slug).join(', ') || 'keine'}`);
 console.log(`Seiten: ${OUT.length} (Länder ${countries.length}×2, Blog ${blogN}, Guides ${guideN}) · Sitemap-URLs: ${sitemap.length + 1} · Basis ${BASE}`);
 
 // Fragenbank für das Reise-Quiz (quiz/index.html) neu bauen
