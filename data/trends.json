@@ -1,9 +1,22 @@
 {
-  "updated": "04.12.2026",
-  "generated": "2026-12-04T05:48:10.388Z",
+  "updated": "05.12.2026",
+  "generated": "2026-12-05T14:05:51.631Z",
   "maxAgeDays": 14,
   "count": 10,
   "items": [
+    {
+      "id": "auto-japan-s-bullet-train-is-selling-the-luxury-of-",
+      "cat": "International",
+      "cat_en": "International",
+      "verdict": "watch",
+      "lang": "en",
+      "date": "2026-12-04",
+      "src": "Skift",
+      "url": "https://skift.com/2026/12/04/japans-bullet-train-is-selling-the-luxury-of-privacy/",
+      "title_en": "Japan’s Bullet Train Is Selling the Luxury of Privacy",
+      "desc_en": "JR Central expects its new Supreme Class to generate approximately $63 million in additional annual revenue once fully rolled out. The bet reflects a broader shift: charging customers a premium for privacy, control, and freedom from the ...",
+      "title": "Japan’s Bullet Train Is Selling the Luxury of Privacy"
+    },
     {
       "id": "auto-china-extends-visa-free-entry-to-2028-as-long-",
       "cat": "International",
@@ -129,20 +142,6 @@
       "desc_en": "Radisson is joining the paid membership trend, but with a twist as it courts local diners, not frequent travelers. The discounts are generous, so the economics have to work hotel by hotel.",
       "title": "Die erste kostenpflichtige Mitgliedschaft von Radisson richtet sich an Gäste, nicht an Gäste: Exklusiv",
       "desc": "Radisson schließt sich dem Trend der kostenpflichtigen Mitgliedschaft an, allerdings mit einer Wendung, da es sich an lokale Gäste und nicht an Vielreisende richtet. Da die Ermäßigungen großzügig sind, müssen die wirtschaftlichen Aspekte Hotel für Hotel berücksichtigt werden."
-    },
-    {
-      "id": "auto-karibik-flair-statt-ballermann-was-formentera-",
-      "cat": "Reise",
-      "cat_en": "Travel",
-      "verdict": "watch",
-      "lang": "de",
-      "date": "2026-11-21",
-      "src": "TRAVELBOOK",
-      "url": "https://www.travelbook.de/ziele/inseln/was-formentera-von-den-anderen-baleareninseln-abhebt",
-      "title": "Karibik-Flair statt Ballermann: Was Formentera von den anderen Baleareninseln abhebt",
-      "desc": "Wer an die Balearen denkt, denkt zunächst vermutlich erst einmal an Mallorca oder Ibiza. Aber es gibt noch eine weitere Insel: Formentera. Das ist zwar kein Geheimtipp, aber TRAVELBOOK-Autorin Emilia Wolf findet, dass man die Insel ...",
-      "title_en": "Caribbean flair instead of ballerina: what sets Formentera apart from the other Balearic islands",
-      "desc_en": "When you think of the Balearic Islands, you probably first think of Mallorca or Ibiza. But there is another island: Formentera. This isn't an insider tip, but TRAVELBOOK author Emilia Wolf thinks that the island..."
     }
   ]
 }
