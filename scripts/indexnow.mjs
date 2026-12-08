@@ -14,8 +14,10 @@ if (process.argv[2] === '--all') {
 }
 urls = [...new Set(urls)].slice(0, 10000);
 if (!urls.length) { console.log('IndexNow: nichts zu melden'); process.exit(0); }
-const res = await fetch('https://api.indexnow.org/indexnow', {
-  method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' },
-  body: JSON.stringify({ host: HOST, key: KEY, keyLocation: BASE + KEY + '.txt', urlList: urls }),
-});
-console.log('IndexNow:', urls.length, 'URLs ->', res.status, res.statusText);
+const body = JSON.stringify({ host: HOST, key: KEY, keyLocation: BASE + KEY + '.txt', urlList: urls });
+for (const ep of ['https://api.indexnow.org/indexnow', 'https://www.bing.com/indexnow']) {
+  const res = await fetch(ep, { method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' }, body });
+  const txt = (await res.text()).slice(0, 300).replace(/\s+/g, ' ');
+  console.log('IndexNow', ep, ':', urls.length, 'URLs ->', res.status, res.statusText, txt);
+  if (res.ok) break;
+}

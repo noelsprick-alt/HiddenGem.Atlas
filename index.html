@@ -5599,6 +5599,8 @@ function hgSettingsOpen(focus){
       if (focus && map[focus]) show(map[focus]);
       box.querySelector('#s-ghtest').onclick = async () => {
         const res = box.querySelector('#s-ghres'); res.textContent = 'Teste ...';
+        const tk = box.querySelector('#s-ghtoken').value.trim();
+        if (!/^(github_pat_|ghp_)/.test(tk) || tk.length < 40){ res.textContent = '✗ Das ist kein Token: kopiere den langen Code, der mit github_pat_ beginnt (Kopier-Symbol daneben).'; res.style.color = 'var(--terra)'; return; }
         hgGhSave({token: box.querySelector('#s-ghtoken').value.trim(), repo: box.querySelector('#s-ghrepo').value.trim() || 'noelsprick-alt/HiddenGem.Atlas', branch: box.querySelector('#s-ghbranch').value.trim() || 'main'});
         try{ const r = await hgGhTest(); res.textContent = '✓ Verbunden mit ' + r.full_name; res.style.color = 'var(--green)'; }
         catch(e){ res.textContent = '✗ ' + (e.status === 401 ? 'Token ungültig' : e.status === 404 ? 'Repository/Branch nicht gefunden oder kein Zugriff' : e.message); res.style.color = 'var(--terra)'; }
