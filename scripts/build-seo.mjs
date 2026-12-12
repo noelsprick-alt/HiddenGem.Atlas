@@ -168,7 +168,7 @@ ${lead ? `<p class="lead">${lead}</p>` : ''}
 ${body}
 </main>
 <footer><p>${t.foot}</p><p><a href="${U}${PATHS[lang].hub}">${t.allC}</a> · <a href="${U}${PATHS[lang].unesco}">${t.allU}</a> · <a href="${U}${PATHS[lang].routes}">${t.allR}</a></p>
-<p><a href="${U}index.html#/impressum">${t.impressum}</a> · <a href="${U}index.html#/datenschutz">${t.privacy}</a> · <a href="https://www.instagram.com/hiddengem.atlas/" rel="noopener">Instagram</a></p></footer>
+<p><a href="${U}index.html#/impressum">${t.impressum}</a> · <a href="${U}index.html#/datenschutz">${t.privacy}</a> · <a href="https://www.instagram.com/hiddengem.atlas/" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@howtotravel_guide" rel="noopener">TikTok</a> · <a href="https://www.youtube.com/@HiddengemAtlas-byNoel" rel="noopener">YouTube</a></p></footer>
 <script data-goatcounter="https://${GOAT}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>`;
   OUT.push({ path: p + 'index.html', html: out });
