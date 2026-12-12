@@ -15,6 +15,9 @@
  "hero": "images/photos/strassburg-saint-paul-kirche.webp",
  "hero_alt": "Kirche Saint-Paul an der Ill in Straßburg",
  "hero_alt_en": "Saint-Paul church on the Ill river in Strasbourg",
+ "media": [
+  "images/photos/strassburg-karaoke.webp"
+ ],
  "intro": "<p>In Straßburg spricht man französisch und kocht deutsch. Preise und Zeiten sind Richtwerte (Stand 2026).</p>",
  "intro_en": "<p>In Strasbourg they speak French and cook German. Prices and times are guidelines (2026).</p>",
  "blog": "blog-bc-30",

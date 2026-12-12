@@ -66,7 +66,6 @@ https://hiddengematlas.com/de/blog/
 https://hiddengematlas.com/en/blog/
 https://hiddengematlas.com/de/guide/amsterdam/
 https://hiddengematlas.com/de/guide/antwerpen/
-https://hiddengematlas.com/de/guide/arnheim/
 https://hiddengematlas.com/de/guide/bad-gastein/
 https://hiddengematlas.com/de/guide/barcelona/
 https://hiddengematlas.com/de/guide/berlin/
@@ -81,7 +80,6 @@ https://hiddengematlas.com/de/guide/egmond-aan-zee/
 https://hiddengematlas.com/de/guide/freiburg/
 https://hiddengematlas.com/de/guide/gelsenkirchen/
 https://hiddengematlas.com/de/guide/gent/
-https://hiddengematlas.com/de/guide/gran-canaria/
 https://hiddengematlas.com/de/guide/hamburg/
 https://hiddengematlas.com/de/guide/hanoi/
 https://hiddengematlas.com/de/guide/hoi-an/
@@ -115,7 +113,6 @@ https://hiddengematlas.com/de/guide/zugspitze/
 https://hiddengematlas.com/de/guide/
 https://hiddengematlas.com/en/guide/amsterdam/
 https://hiddengematlas.com/en/guide/antwerp/
-https://hiddengematlas.com/en/guide/arnhem/
 https://hiddengematlas.com/en/guide/bad-gastein/
 https://hiddengematlas.com/en/guide/barcelona/
 https://hiddengematlas.com/en/guide/berlin/
@@ -130,7 +127,6 @@ https://hiddengematlas.com/en/guide/egmond-aan-zee/
 https://hiddengematlas.com/en/guide/freiburg/
 https://hiddengematlas.com/en/guide/gelsenkirchen/
 https://hiddengematlas.com/en/guide/ghent/
-https://hiddengematlas.com/en/guide/gran-canaria/
 https://hiddengematlas.com/en/guide/hamburg/
 https://hiddengematlas.com/en/guide/hanoi/
 https://hiddengematlas.com/en/guide/hoi-an/
