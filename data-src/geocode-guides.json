@@ -1008,6 +1008,21 @@
     "lon": 6.7488,
     "km": 4,
     "q": "Nordpark, Düsseldorf"
+   },
+   "Chicken Crime Department": {
+    "lat": 51.22948,
+    "lon": 6.80581,
+    "km": 2.1,
+    "q": "Chicken Crime Department Ackerstraße Düsseldorf"
+   },
+   "No Worries Café": {
+    "lat": 51.22852,
+    "lon": 6.80742,
+    "km": 2.2,
+    "q": "No Worries Café Düsseldorf Flingern"
+   },
+   "düsselhunde Concept Store": {
+    "miss": true
    }
   },
   "center": {
