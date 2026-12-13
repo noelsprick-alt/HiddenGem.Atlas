@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /*.kml$
+Disallow: /*.csv$
 
 Sitemap: https://hiddengematlas.com/sitemap.xml
 Sitemap: https://hiddengematlas.com/sitemap-guides.xml

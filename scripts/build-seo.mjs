@@ -351,7 +351,7 @@ fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), smWrap(sitemap, true));
 fs.writeFileSync(path.join(ROOT, 'sitemap-guides.xml'), smWrap(sitemap.filter((x) => /\/(guide|blog)\//.test(x.p)), true));
 // Textversion (eine URL pro Zeile) – Ausweichlösung, falls die Search Console XML-Sitemaps auf GitHub Pages nicht abruft.
 fs.writeFileSync(path.join(ROOT, 'sitemap.txt'), [BASE, BASE + 'quiz/'].concat(sitemap.filter((x) => /\/(guide|blog)\//.test(x.p)).map((x) => BASE + x.p)).join('\n') + '\n');
-fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${BASE}sitemap.xml\nSitemap: ${BASE}sitemap-guides.xml\nSitemap: ${BASE}sitemap.txt\n`);
+fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /*.kml$\nDisallow: /*.csv$\n\nSitemap: ${BASE}sitemap.xml\nSitemap: ${BASE}sitemap-guides.xml\nSitemap: ${BASE}sitemap.txt\n`);
 
 fs.writeFileSync(path.join(ROOT, 'seo.css'), `@font-face{font-family:'DM Sans';font-weight:100 1000;font-display:swap;src:url(fonts/dm-sans-latin-wght-normal.woff2) format('woff2')}
 @font-face{font-family:'Cormorant Garamond';font-weight:400;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format('woff2')}
@@ -391,7 +391,7 @@ footer{border-top:1px solid var(--line);padding:24px 16px;text-align:center;font
 .sbox{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:4px 18px 12px;margin:1.6em 0}
 .itin h3{margin:1.2em 0 .3em;font:600 18px 'DM Sans',system-ui,sans-serif}.itin ol{padding-left:22px}.itin li{padding:3px 0}
 .faq{border-bottom:1px solid var(--line);padding:8px 0}.faq summary{cursor:pointer;font-weight:600}
-.gcards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}.gcards a{display:block;text-decoration:none;color:var(--text);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg2)}.gcards img{width:100%;height:130px;object-fit:cover;display:block}.gcards .ph{height:130px;display:flex;align-items:center;justify-content:center;font-size:44px;background:var(--dark)}.gcards span{display:block;padding:10px 12px;font-weight:600}
+.gcards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}.gcards a{display:block;text-decoration:none;color:var(--text);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg2)}.gcards img{width:100%;height:130px;object-fit:cover;object-position:50% 30%;display:block}.gcards .ph{height:130px;display:flex;align-items:center;justify-content:center;font-size:44px;background:var(--dark)}.gcards span{display:block;padding:10px 12px;font-weight:600}
 .about{border-top:1px solid var(--line);margin-top:2em;padding-top:1em}
 @media(max-width:620px){.pl.two{columns:1}}
 .ask{margin:2rem 0;padding:1.1rem 1.2rem;border:1px solid var(--gold);border-radius:12px;background:var(--bg2)}.ask h2{margin-top:0}

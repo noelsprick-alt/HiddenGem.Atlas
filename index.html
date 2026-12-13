@@ -2467,7 +2467,7 @@ body.sr-lock{overflow:hidden}
   <div class="hstats">
     <div><div class="hsn" id="st-flw" data-set="followers">4K+</div><div class="hsl" data-i18n="s_flw">Followers</div></div>
     <div><div class="hsn" id="st-ctr" data-set="countries">20+</div><div class="hsl" data-i18n="s_ctr">Länder</div></div>
-    <div><div class="hsn" id="st-pos" data-set="posts">71</div><div class="hsl" data-i18n="s_pos">Posts</div></div>
+    <div><div class="hsn" id="st-pos" data-set="posts">110+</div><div class="hsl" data-i18n="s_pos">Posts</div></div>
   </div>
   <div class="h-scroll"><div class="sline"></div><span data-i18n="h_scroll">scroll</span></div>
 </section>
@@ -4527,7 +4527,7 @@ async function hgLoadMomentsExtra(){
   HG.unescoTag = HG.unescoTag || {};
   const res = await Promise.all(files.map(async f => {
     try{
-      const r = await fetch(f + '?t=' + Math.floor(Date.now()/600000), {cache:'no-store'});
+      const r = await fetch(f, {cache:'no-cache'}); // no-cache = immer kurz nachfragen, unverändert -> 304 ohne erneuten Download
       if (!r.ok) throw new Error('HTTP '+r.status);
       const d = await r.json(); if (d && d.tag) Object.assign(HG.unescoTag, d.tag); if (d && d.fmt) HG.srcFmt = Object.assign(HG.srcFmt || {}, d.fmt);
       return Array.isArray(d) ? d : (d && d.items) || [];
@@ -4589,7 +4589,7 @@ function hgSetImage(el, src){
 }
 function applySettings(){
   const s = HG.set();
-  const def = { followers:'4K+', countries:'20+', posts:'71', ig:'https://www.instagram.com/hiddengem.atlas/', tt:'https://www.tiktok.com/@howtotravel_guide' };
+  const def = { followers:'4K+', countries:'20+', posts:'110+', ig:'https://www.instagram.com/hiddengem.atlas/', tt:'https://www.tiktok.com/@howtotravel_guide' };
   $$('[data-set]').forEach(el => {
     const path = el.getAttribute('data-set').split('.');
     let v = s; path.forEach(p => { v = v && v[p]; });
@@ -4818,7 +4818,10 @@ async function hgBoot(){
   safeRun(hgOwnerInit, 'owner');
   // Seite sofort nutzbar machen, Inhalte kommen dazu
   const fallback = setTimeout(() => document.body.classList.remove('hg-loading'), 1400);
-  await Promise.all([hgLoadContent(), hgLoadMomentsExtra(), hgLoadFeatures(), lang === 'es' ? hgLoadEs() : null]);
+  // Startseite: die Karten-Daten (5 Dateien, ~1,6 MB) nicht abwarten - die Seite erscheint sofort, die Orte kommen im Hintergrund dazu
+  const homeFirst = !hgParseHash().route && !HG.owner;
+  const momentsP = hgLoadMomentsExtra();
+  await Promise.all([hgLoadContent(), homeFirst ? null : momentsP, hgLoadFeatures(), lang === 'es' ? hgLoadEs() : null]);
   if (typeof hgDraftLoad === 'function') safeRun(hgDraftLoad, 'draft');
   safeRun(applySettings, 'settings');
   safeRun(applyTexts, 'texts');
@@ -4830,6 +4833,7 @@ async function hgBoot(){
   clearTimeout(fallback);
   requestAnimationFrame(() => document.body.classList.remove('hg-loading'));
   if (typeof hgOwnerReady === 'function') safeRun(hgOwnerReady, 'owner-ready');
+  if (homeFirst) momentsP.then(() => HG.rerender());
 }
 HG.onRender(hgRenderHomeHub);
 HG.onRender(applySettings);
@@ -8564,7 +8568,7 @@ HG.onRender(() => { srIdx = null; const ov = document.getElementById('sr-ov'); i
 // ── Startseite: Mehrwert-Leiste („9-to-5 Traveller") mit Live-Zahlen ──
 function whyRender(){
   const n = mpAllMoments().length, el = document.getElementById('why-n');
-  if (el) el.textContent = nf(n >= 100 ? Math.floor(n / 100) * 100 : n) + (n >= 100 ? '+' : '');
+  if (el && HG.momentsExtra) el.textContent = nf(n >= 100 ? Math.floor(n / 100) * 100 : n) + (n >= 100 ? '+' : '');
   const r = document.getElementById('why-r'); if (r) r.textContent = nf((HG.routes || []).length);
   const ev = document.getElementById('why-e'); if (ev) ev.textContent = nf((HG.events || []).filter(e => e.year === 2027).length);
 }

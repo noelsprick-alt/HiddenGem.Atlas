@@ -129,7 +129,6 @@ export function renderGuides(ctx) {
       const bgId = (g.blocks || []).find((b) => b.type !== 'spots' && /wissen|ausmacht|hintergrund/i.test(b.id + ' ' + (b.h || '')))?.id || (storyHtml ? 'story' : '');
       // Rabatt-Box
       main += `<aside class="deal" id="deal"><span class="ad">${lang === 'de' ? 'Werbung' : 'Ad'}</span><h2>${T.dealH}</h2><p>${T.dealP(esc(city))}</p><p><button class="btn copy" type="button" data-code="HIDDENGEMATLAS5" data-ok="${T.copied}">${T.copy}: HIDDENGEMATLAS5</button> <a class="btn alt" href="${esc(gygUrl(g.gyg_q || city, g.cc))}" rel="sponsored noopener" target="_blank">${esc(T.dealB(city))} ↗</a></p></aside>`;
-      main += esimBox(lang, city, g.cc);
       // Gratis-Box
       if (freeSpots.length) main += `<section class="freebox" id="free"><h2>${T.freeH}</h2><p>${esc(T.freeP(freeSpots.length, city))}</p><ul>${freeSpots.map((x) => `<li><a href="#${sid(x)}">${esc(gv(x, 'name', lang))}</a></li>`).join('')}</ul></section>`;
       if ((g.facts || []).length) main += `<h2 id="facts">${T.facts}</h2><div class="facts">${g.facts.map((f) => `<div><b>${esc(gv(f, 'k', lang))}</b>${esc(gv(f, 'v', lang))}</div>`).join('')}</div>`, toc.push(['facts', T.facts]);
@@ -164,6 +163,8 @@ export function renderGuides(ctx) {
       const faq = (g.faq || []).map((f) => ({ q: gv(f, 'q', lang), a: gv(f, 'a', lang) }));
       if (faq.length) main += sec('faq', T.faq, false) + faq.map((f) => `<details class="faq"><summary>${esc(f.q)}</summary><div class="gtext">${f.a}</div></details>`).join('');
 
+      // eSIM-Hinweis bewusst weit unten (Noel, 13.12.2026: weniger wichtig als Orte & Rabatt)
+      main += esimBox(lang, city, g.cc);
       // Abschluss
       main += `<p><a class="btn" href="${U}index.html#/momente">🗺️ ${T.map} →</a> <a class="btn alt" href="https://www.instagram.com/hiddengem.atlas/" rel="noopener" target="_blank">${T.ig}</a></p>`;
       main += gygBox(lang, g.gyg_q || city, g.cc);
