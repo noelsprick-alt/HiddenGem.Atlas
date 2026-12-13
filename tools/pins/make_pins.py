@@ -14,6 +14,7 @@ FD = os.path.dirname(os.path.abspath(__file__))
 m = re.search(r"BASE = process\.env\.SITE_URL \|\| '([^']+)'", open(os.path.join(ROOT, 'scripts/build-seo.mjs'), encoding='utf-8').read())
 BASE = m.group(1)
 BOARD = 'Free City Travel Guides'
+SKIP = {'gelsenkirchen'}                       # Titelbild nicht pin-tauglich (Noel-Regel: nur Fotos, auf denen er gut aussieht)
 START = datetime(2026, 12, 3, 9, 0)           # erster Termin, danach 3 Pins pro Tag
 SLOTS = [(9, 0), (13, 0), (17, 0)]
 W, H = 1000, 1500
@@ -66,6 +67,8 @@ guides = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(os.path
 t = START; slot = SLOTS.index((START.hour, START.minute))
 for g in guides:
     se, city = g['slug_en'], g.get('city_en') or g['city']
+    if se in SKIP:
+        continue
     spots = [s for b in g.get('blocks', []) for s in b.get('spots', [])]
     n, free = len(spots), sum(1 for s in spots if s.get('free'))
     out = f'social/pins/pin-{se}-guide.jpg'
