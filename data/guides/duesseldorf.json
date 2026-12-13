@@ -7,8 +7,8 @@
  "city": "Düsseldorf",
  "city_en": "Düsseldorf",
  "updated": "2026-12-13",
- "title": "Düsseldorf Guide: 13 Orte – Flingern, Little Tokyo, Rheinturm, Altbier & Hidden Gems",
- "title_en": "Düsseldorf Guide: 13 places – Flingern, Little Tokyo, Rhine Tower, Altbier & hidden gems",
+ "title": "Düsseldorf Guide: 16 Orte – Flingern, Little Tokyo, Rheinturm, Altbier & Hidden Gems",
+ "title_en": "Düsseldorf Guide: 16 places – Flingern, Little Tokyo, Rhine Tower, Altbier & hidden gems",
  "desc": "Düsseldorf mehr als Kö und Altstadt: Radschläger, Rheinturm als Uhr, Little Tokyo, Japan-Tag am Rhein, Altbier mit dem Köbes und mein Lieblingsviertel Flingern – von Noel.",
  "desc_en": "Düsseldorf more than Kö and old town: wheel-turners, the Rhine Tower as a clock, Little Tokyo, Japan Day on the Rhine, altbier with the Köbes and my favourite district Flingern – from Noel.",
  "gyg_q": "Düsseldorf",
@@ -141,6 +141,32 @@
       "images/video/flingern-strasse.mp4"
      ],
      "free": true
+    },
+    {
+     "name": "Chicken Crime Department",
+     "name_en": "Chicken Crime Department",
+     "gem": true,
+     "q": "Chicken Crime Department Ackerstraße Düsseldorf",
+     "text": "<p>Kleiner Laden auf der Ackerstraße in Flingern: Pestos, Aufstriche und Eierlikör von eigenen Hühnern. Den Eierlikör kann ich nicht für mich behalten – dafür ist er zu gut.</p>",
+     "text_en": "<p>A small shop on Ackerstraße in Flingern: pestos, spreads and egg liqueur from their own hens. I can't keep that egg liqueur to myself – it's too good.</p>",
+     "tip": "Am besten samstags nach dem Markt am Hermannplatz – liegt fast auf dem Weg.",
+     "tip_en": "Best on a Saturday after the market at Hermannplatz – it's almost on the way."
+    },
+    {
+     "name": "No Worries Café",
+     "name_en": "No Worries Café",
+     "gem": true,
+     "q": "No Worries Café Düsseldorf Flingern",
+     "text": "<p>Eins meiner Lieblingscafés in Flingern – genau der Ort, an dem ich an einem freien Tag runterkomme.</p>",
+     "text_en": "<p>One of my favourite cafés in Flingern – exactly the place where I slow down on a day off.</p>"
+    },
+    {
+     "name": "düsselhunde Concept Store",
+     "name_en": "düsselhunde concept store",
+     "gem": true,
+     "q": "düsselhunde Düsseldorf",
+     "text": "<p>Concept Store in Flingern, in dem ich beim Bummeln durchs Viertel jedes Mal hängen bleibe.</p>",
+     "text_en": "<p>A concept store in Flingern where I get stuck every time I wander through the neighbourhood.</p>"
     },
     {
      "name": "EKŌ-Haus in Niederkassel",
