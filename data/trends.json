@@ -1,8 +1,8 @@
 {
-  "updated": "13.12.2026",
-  "generated": "2026-12-13T19:47:02.459Z",
+  "updated": "14.12.2026",
+  "generated": "2026-12-14T22:08:16.894Z",
   "maxAgeDays": 14,
-  "count": 4,
+  "count": 3,
   "items": [
     {
       "id": "auto-japan-s-bullet-train-is-selling-the-luxury-of-",
@@ -45,20 +45,6 @@
       "desc_en": "Adventure is paying for a ready-made network of 6,200 travel agents rather than building one. The catch is a business that keeps about three cents of every dollar it sells, in a wholesale market where margins are shrinking.",
       "title": "Japanisches OTA-Abenteuer erkauft sich seinen Weg nach Indien und in den Golf",
       "desc": "Adventure finanziert ein fertiges Netzwerk von 6.200 Reisebüros, anstatt eines aufzubauen. Der Haken ist, dass ein Unternehmen etwa drei Cent von jedem Dollar behält, den es verkauft, und das auf einem Großhandelsmarkt, auf dem die Margen schrumpfen."
-    },
-    {
-      "id": "auto-autorin-uber-overtourism-spektakel-warum-ich-n",
-      "cat": "Reise",
-      "cat_en": "Travel",
-      "verdict": "watch",
-      "lang": "de",
-      "date": "2026-11-30",
-      "src": "TRAVELBOOK",
-      "url": "https://www.travelbook.de/reisen/zugreisen/warum-ich-niemals-wieder-mit-der-norwegischen-flambahn-fahren-wuerde",
-      "title": "Autorin über Overtourism-Spektakel: Warum ich niemals wieder mit der norwegischen Flåmbahn fahren würde",
-      "desc": "Norwegen als Urlaubsziel boomt weiterhin und führt zu teils skurrilen Attraktionen in den Regionen, um Touristen zu unterhalten. Bei ihrer Rundreise erlebte TRAVELBOOK-Autorin Franziska Diez hautnah, wie unangenehm sich die Teilhabe an ...",
-      "title_en": "Author about overtourism spectacle: Why I would never travel on the Norwegian Flåm Railway again",
-      "desc_en": "Norway continues to boom as a holiday destination, leading to some bizarre attractions in the regions to keep tourists entertained. During her tour, TRAVELBOOK author Franziska Diez experienced first-hand how unpleasant it is to take part in..."
     }
   ]
 }
