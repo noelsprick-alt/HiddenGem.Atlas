@@ -116,8 +116,11 @@ const guideCta = (lang, g, U) => { const gp = `${lang}/guide/${lang === 'de' ? g
 // ---------- Rendering ----------
 const OUT = []; // {path, html, alt:{de,en}}
 const sitemap = [];
+// Sitemap nur mit starken Seiten (Crawl-Budget): schwache Massenseiten bleiben online und indexierbar, stehen aber nicht in der Sitemap
+const SM_MIN = { country: 15, city: 8, unesco: 4 };
+const SM_KEEP = new Set((rj('data/seo-keep.json').pages) || []);
 // Dünne Seiten (wenig eigener Inhalt) bleiben erreichbar, werden aber nicht indexiert und nicht in die Sitemap geschrieben.
-const THIN = { n: 0 };
+const THIN = { n: 0, sm: 0 };
 const up = (p) => '../'.repeat(p.split('/').filter(Boolean).length);
 
 // Bing: Meta-Descriptions unter ~120 Zeichen gelten als zu kurz -> mit passendem, wahrem Zusatz auf 120-158 Zeichen auffüllen.
@@ -137,7 +140,7 @@ function padDesc(d, lang) {
   return d;
 }
 
-function page({ lang, p, title, desc, h1, lead, body, crumbs, ld = [], alt, type = 'website', image, lastmod, noindex = false }) {
+function page({ lang, p, title, desc, h1, lead, body, crumbs, ld = [], alt, type = 'website', image, lastmod, noindex = false, inSitemap = true }) {
   const U = up(p), t = TX[lang]; desc = padDesc(desc, lang);
   { const SFX = ' | HiddenGem.Atlas'; let core = title.endsWith(SFX) ? title.slice(0, -SFX.length) : title; const max = 68 - SFX.length;
     if (core.length > max) core = core.slice(0, max).replace(/[\s,:;-]+\S*$/, '') + '…'; title = core + SFX; }
@@ -172,7 +175,7 @@ ${body}
 <script data-goatcounter="https://${GOAT}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>`;
   OUT.push({ path: p + 'index.html', html: out });
-  if (noindex) THIN.n++; else sitemap.push({ p, alt: alt ? { [lang]: p, [other(lang)]: alt } : null, lang, lastmod });
+  if (noindex) THIN.n++; else if (!inSitemap && !SM_KEEP.has(p)) THIN.sm++; else sitemap.push({ p, alt: alt ? { [lang]: p, [other(lang)]: alt } : null, lang, lastmod });
 }
 
 const trim = (s, n) => { s = strip(s); return s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…'; };
@@ -222,7 +225,7 @@ for (const lang of ['de', 'en']) {
     if (towns[0]) body += gygBox(lang, townOf(towns[0][1][0], lang), cc);
     body += esimBox(lang, cn, cc);
     page({ lang, p, title, desc: trim(desc, 158), h1: `${flag(cc)} ${esc(cn)}`, lead: esc(lang === 'de' ? `${nf(list.length, lang)} Orte in ${cn}: ${stats.join(' · ') || 'Sehenswürdigkeiten'} - von Noel gesammelt und auf einer Karte planbar.` : `${nf(list.length, lang)} places in ${cn}: ${stats.join(' · ') || 'sights'} - collected by Noel and plannable on a map.`),
-      body, noindex: list.length < 8 && !un.length && !gem.length && !cur.length, crumbs: [{ n: t.countries, p: PATHS[lang].hub }, { n: cn }], alt: PATHS[o].c(cc), ld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, url: BASE + p, inLanguage: lang, about: { '@type': 'Country', name: cn }, mainEntity: { '@type': 'ItemList', itemListElement: sortP(list).slice(0, 30).map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: F(m, 'city', lang) })) } }] });
+      body, noindex: list.length < 8 && !un.length && !gem.length && !cur.length, inSitemap: list.length >= SM_MIN.country, crumbs: [{ n: t.countries, p: PATHS[lang].hub }, { n: cn }], alt: PATHS[o].c(cc), ld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, url: BASE + p, inLanguage: lang, about: { '@type': 'Country', name: cn }, mainEntity: { '@type': 'ItemList', itemListElement: sortP(list).slice(0, 30).map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: F(m, 'city', lang) })) } }] });
 
     // UNESCO je Land
     if (un.length >= 2) {
@@ -232,7 +235,7 @@ for (const lang of ['de', 'en']) {
       const rows = us.map((m) => `<li><b>${m.city}</b> <span class="ty">${t.since} ${m.unesco}${m.cat === 'nature' ? (lang === 'de' ? ' · Natur' : ' · natural') : (lang === 'de' ? ' · Kultur' : ' · cultural')}${m.danger ? ' · ' + t.danger : ''}</span> <a class="mini" href="${gmapsUrl(m)}" rel="noopener" target="_blank">${t.gmaps}</a></li>`).join('');
       page({ lang, p: up2, title: tt, desc: trim(dd, 158), h1: `${flag(cc)} ${lang === 'de' ? 'UNESCO-Welterbe in' : 'UNESCO World Heritage in'} ${esc(cn)}`, lead: esc(lang === 'de' ? `${us.length} Stätten, sortiert nach Jahr der Aufnahme.` : `${us.length} sites, sorted by year of inscription.`),
         body: `<p><a class="btn" href="${U2}index.html#/momente">${t.mapCta} →</a> <a class="btn alt" href="${U2}${p}">${esc(cn)}</a></p><ol class="pl uns">${rows}</ol><p class="src">${t.src}</p>`,
-        crumbs: [{ n: t.unesco, p: PATHS[lang].unesco }, { n: cn }], alt: PATHS[o].uc(cc), ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: tt, itemListElement: us.map((m, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'TouristAttraction', name: m.city, geo: { '@type': 'GeoCoordinates', latitude: m.lat, longitude: m.lon } } })) }] });
+        inSitemap: un.length >= SM_MIN.unesco, crumbs: [{ n: t.unesco, p: PATHS[lang].unesco }, { n: cn }], alt: PATHS[o].uc(cc), ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: tt, itemListElement: us.map((m, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'TouristAttraction', name: m.city, geo: { '@type': 'GeoCoordinates', latitude: m.lat, longitude: m.lon } } })) }] });
     }
     // Städte
     for (const [tw, a] of towns) {
@@ -246,7 +249,7 @@ for (const lang of ['de', 'en']) {
       const tph = photosOf(sortP(a).map((m) => m.id)); if (tph.length) b = b.replace('</p>', '</p>' + gallery(tph, tn, U3));
       if (rts.length) b += `<h2>${t.routes}</h2><ul class="pl">${rts.map((r) => `<li><a href="${U3}${PATHS[lang].r(r.id)}">${esc(F(r, 'title', lang))}</a></li>`).join('')}</ul>`;
       b += gygBox(lang, tn, cc) + omioBox(lang, tn, cc) + esimBox(lang, tn, cc);
-      page({ lang, p: tp, title: tt, desc: trim(dd, 158), image: tph[0], noindex: !!gd || (a.length < 4 && !tph.length && !rts.length), h1: esc(tn), lead: esc(lang === 'de' ? `${a.length} Orte in ${tn}, ${cn}.` : `${a.length} places in ${tn}, ${cn}.`), body: b,
+      page({ lang, p: tp, title: tt, desc: trim(dd, 158), image: tph[0], noindex: !!gd || (a.length < 4 && !tph.length && !rts.length), inSitemap: a.length >= SM_MIN.city || tph.length > 0 || rts.length > 0, h1: esc(tn), lead: esc(lang === 'de' ? `${a.length} Orte in ${tn}, ${cn}.` : `${a.length} places in ${tn}, ${cn}.`), body: b,
         crumbs: [{ n: t.countries, p: PATHS[lang].hub }, { n: cn, p }, { n: tn }], alt: PATHS[o].t(cc, tw),
         ld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: tt, url: BASE + tp, inLanguage: lang, about: { '@type': 'City', name: tn }, mainEntity: { '@type': 'ItemList', itemListElement: sortP(a).slice(0, 30).map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: F(m, 'city', lang) })) } }] });
     }
@@ -401,7 +404,7 @@ footer{border-top:1px solid var(--line);padding:24px 16px;text-align:center;font
 @media (max-width:760px){.stk{display:flex;position:fixed;left:8px;right:8px;bottom:8px;z-index:50;align-items:center;gap:8px;padding:8px 10px;border-radius:12px;background:#16140f;color:#f3ead7;box-shadow:0 6px 24px rgba(0,0,0,.35);font-size:13px}.stk a{flex:1;color:#f3c64a;font-weight:600;text-decoration:none}.stk .ad{font-size:9px;opacity:.6;margin:0;text-transform:uppercase}.stk button{border:0;border-radius:8px;padding:6px 8px;background:#f3c64a;color:#16140f;font-weight:700;font-size:11px}body{padding-bottom:64px}}
 @media print{.stk,.ask{display:none!important}}
 `);
-console.log(`Dünne Seiten (noindex, nicht in Sitemap): ${THIN.n}`);
+console.log(`Dünne Seiten (noindex, nicht in Sitemap): ${THIN.n} · schwache Seiten (index, nicht in Sitemap): ${THIN.sm}`);
 if (process.env.GM) console.log(GUIDE_MATCH.join(" | "));
 console.log(`Stadtseiten mit Guide (noindex + Link zum Guide): ${GUIDE_MATCH.length} – ohne Treffer: ${GUIDES.filter((g) => !GUIDE_HIT.has(g.slug)).map((g) => g.slug).join(', ') || 'keine'}`);
 console.log(`Seiten: ${OUT.length} (Länder ${countries.length}×2, Blog ${blogN}, Guides ${guideN}) · Sitemap-URLs: ${sitemap.length + 1} · Basis ${BASE}`);
