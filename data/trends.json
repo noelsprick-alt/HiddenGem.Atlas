@@ -1,9 +1,37 @@
 {
   "updated": "16.12.2026",
-  "generated": "2026-12-16T00:57:36.606Z",
+  "generated": "2026-12-16T15:51:58.781Z",
   "maxAgeDays": 14,
-  "count": 2,
+  "count": 4,
   "items": [
+    {
+      "id": "auto-the-48-night-visitor-what-two-decades-of-selli",
+      "cat": "International",
+      "cat_en": "International",
+      "verdict": "watch",
+      "lang": "en",
+      "date": "2026-12-16",
+      "src": "Skift",
+      "url": "https://skift.com/2026/12/16/the-48-night-visitor-what-two-decades-of-selling-canada-to-india-bought/",
+      "title_en": "The 48-Night Visitor: What Two Decades of Selling Canada to India Bought",
+      "desc_en": "Canada has marketed itself to India for 20 years. Most Indian visitors still come to see family, stay for weeks, and spend little. Flights, visas, and diplomacy have changed how many Indians come. Tourism marketing has done little to ...",
+      "title": "Der 48-Nächte-Besucher: Was zwei Jahrzehnte des Verkaufs Kanadas an Indien gebracht haben",
+      "desc": "Kanada vermarktet sich seit 20 Jahren in Indien. Die meisten indischen Besucher kommen immer noch, um ihre Familie zu besuchen, bleiben wochenlang und geben wenig aus. Flüge, Visa und Diplomatie haben die Art und Weise, wie viele Inder kommen, verändert. Tourismusmarketing hat wenig dazu beigetragen ..."
+    },
+    {
+      "id": "auto-seychelles-wants-to-diversify-beyond-gulf-hubs",
+      "cat": "International",
+      "cat_en": "International",
+      "verdict": "watch",
+      "lang": "en",
+      "date": "2026-12-16",
+      "src": "Skift",
+      "url": "https://skift.com/2026/12/16/seychelles-wants-to-diversify-beyond-gulf-hubs-but-airlines-hold-the-key/",
+      "title_en": "Seychelles Wants to Diversify Beyond Gulf Hubs, but Airlines Hold the Key",
+      "desc_en": "The war showed Seychelles how much it depends on Gulf airlines to bring visitors in. India is the obvious alternative, visa-free and five hours away, but the island nation can only pitch for flights. IndiGo will decide whether the route ...",
+      "title": "Die Seychellen wollen über Golf-Hubs hinaus diversifizieren, aber die Fluggesellschaften haben den Schlüssel in der Hand",
+      "desc": "Der Krieg hat den Seychellen gezeigt, wie sehr sie auf Golf-Fluggesellschaften angewiesen sind, um Besucher anzulocken. Indien ist die offensichtliche Alternative, visumfrei und fünf Stunden entfernt, aber der Inselstaat kann nur Flüge anbieten. IndiGo wird entscheiden, ob die Route ..."
+    },
     {
       "id": "auto-japan-s-bullet-train-is-selling-the-luxury-of-",
       "cat": "International",
