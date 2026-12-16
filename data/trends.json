@@ -1,8 +1,8 @@
 {
-  "updated": "14.12.2026",
-  "generated": "2026-12-14T22:08:16.894Z",
+  "updated": "16.12.2026",
+  "generated": "2026-12-16T00:57:36.606Z",
   "maxAgeDays": 14,
-  "count": 3,
+  "count": 2,
   "items": [
     {
       "id": "auto-japan-s-bullet-train-is-selling-the-luxury-of-",
@@ -31,20 +31,6 @@
       "desc_en": "Nearly four in five foreign visitors to China now enter visa-free, and the extension to 2028 gives the industry time to plan. But a waiver only gets travelers in. Whether long-haul visitors, especially from Europe, keep coming will ...",
       "title": "China verlängert die visumfreie Einreise bis 2028, da Langstreckenbesucher zum Preis werden",
       "desc": "Fast vier von fünf ausländischen Besuchern nach China reisen mittlerweile visumfrei ein, und die Verlängerung bis 2028 gibt der Branche Zeit zum Planen. Aber ein Verzicht bringt nur Reisende rein. Ob weiterhin Fernreisende, insbesondere aus Europa, kommen, wird ..."
-    },
-    {
-      "id": "auto-japanese-ota-adventure-buys-its-way-into-india",
-      "cat": "International",
-      "cat_en": "International",
-      "verdict": "watch",
-      "lang": "en",
-      "date": "2026-12-01",
-      "src": "Skift",
-      "url": "https://skift.com/2026/12/01/japanese-ota-adventure-buys-its-way-into-india-and-the-gulf/",
-      "title_en": "Japanese OTA Adventure Buys Its Way Into India and the Gulf",
-      "desc_en": "Adventure is paying for a ready-made network of 6,200 travel agents rather than building one. The catch is a business that keeps about three cents of every dollar it sells, in a wholesale market where margins are shrinking.",
-      "title": "Japanisches OTA-Abenteuer erkauft sich seinen Weg nach Indien und in den Golf",
-      "desc": "Adventure finanziert ein fertiges Netzwerk von 6.200 Reisebüros, anstatt eines aufzubauen. Der Haken ist, dass ein Unternehmen etwa drei Cent von jedem Dollar behält, den es verkauft, und das auf einem Großhandelsmarkt, auf dem die Margen schrumpfen."
     }
   ]
 }
