@@ -1,9 +1,23 @@
 {
-  "updated": "17.12.2026",
-  "generated": "2026-12-17T11:30:15.974Z",
+  "updated": "18.12.2026",
+  "generated": "2026-12-18T11:00:30.557Z",
   "maxAgeDays": 14,
   "count": 4,
   "items": [
+    {
+      "id": "auto-skift-megatrends-nyc-2027-now-streaming-live-o",
+      "cat": "International",
+      "cat_en": "International",
+      "verdict": "watch",
+      "lang": "en",
+      "date": "2026-12-17",
+      "src": "Skift",
+      "url": "https://skift.com/2026/12/17/announcing-skift-megatrends-nyc-2027/",
+      "title_en": "Skift Megatrends NYC 2027: Now Streaming, Live on Stage",
+      "desc_en": "Megatrends 2027 are now streaming on Skiftflix. On January 19, Skift's research team and the executives behind the trends test them live in New York.",
+      "title": "Skift Megatrends NYC 2027: Jetzt im Stream, live auf der Bühne",
+      "desc": "Megatrends 2027 streamen jetzt auf Skiftflix. Am 19. Januar testen das Forschungsteam von Skift und die Führungskräfte hinter den Trends diese live in New York."
+    },
     {
       "id": "auto-the-48-night-visitor-what-two-decades-of-selli",
       "cat": "International",
@@ -45,20 +59,6 @@
       "desc_en": "JR Central expects its new Supreme Class to generate approximately $63 million in additional annual revenue once fully rolled out. The bet reflects a broader shift: charging customers a premium for privacy, control, and freedom from the ...",
       "title": "Japan’s Bullet Train Is Selling the Luxury of Privacy",
       "desc": "JR Central geht davon aus, dass seine neue Supreme Class nach vollständiger Einführung einen zusätzlichen Jahresumsatz von rund 63 Millionen US-Dollar generieren wird. Die Wette spiegelt einen umfassenderen Wandel wider: Kunden verlangen einen Aufpreis für Privatsphäre, Kontrolle und Freiheit von ..."
-    },
-    {
-      "id": "auto-china-extends-visa-free-entry-to-2028-as-long-",
-      "cat": "International",
-      "cat_en": "International",
-      "verdict": "watch",
-      "lang": "en",
-      "date": "2026-12-03",
-      "src": "Skift",
-      "url": "https://skift.com/2026/12/03/china-extends-visa-free-entry-to-2028-as-long-haul-visitors-become-the-prize/",
-      "title_en": "China Extends Visa-Free Entry to 2028 as Long-Haul Visitors Become the Prize",
-      "desc_en": "Nearly four in five foreign visitors to China now enter visa-free, and the extension to 2028 gives the industry time to plan. But a waiver only gets travelers in. Whether long-haul visitors, especially from Europe, keep coming will ...",
-      "title": "China verlängert die visumfreie Einreise bis 2028, da Langstreckenbesucher zum Preis werden",
-      "desc": "Fast vier von fünf ausländischen Besuchern nach China reisen mittlerweile visumfrei ein, und die Verlängerung bis 2028 gibt der Branche Zeit zum Planen. Aber ein Verzicht bringt nur Reisende rein. Ob weiterhin Fernreisende, insbesondere aus Europa, kommen, wird ..."
     }
   ]
 }
