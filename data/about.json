@@ -1,0 +1,117 @@
+{
+ "_info": "Über-mich-Seite (de/ueber-mich, en/about). Texte aus index.html übernommen, bei Änderungen beide Stellen anpassen.",
+ "t": {
+  "ab2_h2": {
+   "de": "Vom Ruhrpott in die Welt.",
+   "en": "From the Ruhr to the world."
+  },
+  "ab2_pitch": {
+   "de": "Ich zeig dir Orte, die kein Algorithmus kennt - und rechne vorher nach, ob sie ihr Geld wert sind.",
+   "en": "I show you places no algorithm knows - and run the numbers first, so you know whether they are worth your money."
+  },
+  "ab2_q": {
+   "de": "\"Um 7 Uhr morgens saß ich alleine am Hafen von Barcelona und habe Postkarten geschrieben. Meine Freunde waren schon am Flughafen. Mein Flug ging erst später. Und in diesem Moment habe ich mich gefragt: Warum kann das Leben nicht immer so sein?\"",
+   "en": "\"At 7 in the morning I sat alone at the harbour in Barcelona, writing postcards. My friends were already at the airport. My flight was not until later. And in that moment I asked myself: why can't life always be like this?\""
+  },
+  "ab2_after": {
+   "de": "Spoiler: Es kann. Man muss nur bereit sein, alles umzuwerfen - Job, Beziehung und Postleitzahl inklusive.",
+   "en": "Spoiler: it can. You just have to be willing to flip everything - job, relationship and postcode included."
+  },
+  "ab2_why_t": {
+   "de": "3 Gründe, mir zu folgen",
+   "en": "3 reasons to follow me"
+  },
+  "ab2_r1t": {
+   "de": "Ich rechne nach, bevor ich schwärme.",
+   "en": "I run the numbers before I rave."
+  },
+  "ab2_r1s": {
+   "de": "Tourismus-Studium, Rezeption, Restaurantleitung, Hotel-Controlling: Ich weiß, was hinter dem Cocktailpreis steckt - und wo du nur für die Kulisse zahlst. Dein Geldbeutel sagt danke.",
+   "en": "Tourism degree, front desk, restaurant management, hotel controlling: I know what is behind the cocktail price - and where you are only paying for the backdrop. Your wallet says thanks."
+  },
+  "ab2_r2t": {
+   "de": "Ich frag nach dem Warum.",
+   "en": "I ask why."
+  },
+  "ab2_r2s": {
+   "de": "Nicht nur „schön hier“, sondern: Was hat diesen Ort zu dem gemacht, der er heute ist? Von Albaniens Küste bis zur Zeche Zollverein - ich finde es raus und nehme dich mit.",
+   "en": "Not just “nice here”, but: what made this place what it is today? From Albania's coast to Zeche Zollverein - I dig it up and take you along."
+  },
+  "ab2_r3t": {
+   "de": "Ungefiltert, mit Ruhrpott-Schnauze.",
+   "en": "Unfiltered, with Ruhr attitude."
+  },
+  "ab2_r3s": {
+   "de": "Eine Nikon D90 von Mama, keine gestellten Shots, keine geliehene Kulisse. Wenn es regnet, siehst du Regen. Wenn es magisch ist, siehst du das auch.",
+   "en": "A Nikon D90 from my mum, no staged shots, no borrowed backdrops. If it rains, you see rain. If it is magic, you see that too."
+  },
+  "ab2_p1": {
+   "de": "Ich bin Noel, 29, aufgewachsen im Ruhrgebiet - der Gegend, in der „Urlaub“ früher Zelt, Sauerland und Dauerregen hieß. Während andere ihre Sehenswürdigkeiten abhaken wie eine Steuererklärung, will ich wissen, was dahintersteckt.",
+   "en": "I am Noel, 29, raised in the Ruhr - where “holiday” used to mean a tent, the Sauerland and non-stop rain. While others tick off landmarks like a tax return, I want to know what is behind them."
+  },
+  "ab2_p2": {
+   "de": "Was als Neugier begann, wurde zur Obsession: über 20 Länder, hunderte versteckte Orte - von Albaniens Küste bis nach Hanoi. Und ja, auch der Pott hat Hidden Gems. Mehr, als dein Kopf gerade denkt.",
+   "en": "What started as curiosity turned into an obsession: 20+ countries, hundreds of hidden places - from Albania's coast to Hanoi. And yes, the Ruhr has hidden gems too. More than you think."
+  },
+  "ab2_p3": {
+   "de": "HiddenGem.Atlas ist der Beweis, dass man sich seinen Traum selbst bauen kann. Ohne Erbschaft, ohne Sponsor, ohne Van mit Dachzelt. Nur mit Neugier, Rucksack und einer Kamera, die älter ist als mancher Praktikant.",
+   "en": "HiddenGem.Atlas is proof that you can build your dream yourself. No inheritance, no sponsor, no van with a roof tent. Just curiosity, a backpack and a camera older than some interns."
+  },
+  "tl_17t": {
+   "de": "Tourismus studieren statt davon träumen",
+   "en": "Studying tourism instead of dreaming about it"
+  },
+  "tl_17s": {
+   "de": "Bachelor of Arts: Betriebswirtschaft, Tourismus, Gastronomie & Hospitality. Sechs Semester darüber, wie Reisen wirklich funktioniert - und was es kostet.",
+   "en": "Bachelor of Arts: Business, Tourism, Gastronomy & Hospitality. Six semesters on how travel really works - and what it costs."
+  },
+  "tl_20t": {
+   "de": "Abschluss & direkt an die Rezeption",
+   "en": "Degree done, straight to the front desk"
+  },
+  "tl_20s": {
+   "de": "Front Office in Bad Gastein, Österreich. Die Reisewelt von der anderen Seite des Tresens - inklusive Gästen, die um 23 Uhr noch Bergblick umbuchen wollen.",
+   "en": "Front office in Bad Gastein, Austria. The travel world from behind the counter - including guests who still want a mountain view rebooked at 11pm."
+  },
+  "tl_21t": {
+   "de": "Restaurant Manager & Corporate",
+   "en": "Restaurant Manager & Corporate"
+  },
+  "tl_21s": {
+   "de": "F&B Manager, dann Expert Controller bei einer Hotelkette in Frankfurt. Erst der Gast, dann die Zahlen. Spoiler: Das eine erklärt das andere.",
+   "en": "F&B Manager, then Expert Controller at a hotel group in Frankfurt. First the guests, then the numbers. Spoiler: one explains the other."
+  },
+  "ab_japan-der-wendepunkt": {
+   "de": "Japan - der Wendepunkt",
+   "en": "Japan - the turning point"
+  },
+  "ab_kyoto-tokyo-nara-das": {
+   "de": "Kyoto, Tokyo, Nara. Um 6 Uhr allein durch Fushimi Inari, abends im Neon-Chaos von Shibuya. Ab da war Reisen kein Abhaken mehr, sondern Mission.",
+   "en": "Kyoto, Tokyo, Nara. Alone through Fushimi Inari at 6am, in Shibuya's neon chaos by night. Travel stopped being a checklist and became a mission."
+  },
+  "tl_23t": {
+   "de": "Barcelona - der Moment",
+   "en": "Barcelona - the moment"
+  },
+  "tl_23s": {
+   "de": "7 Uhr morgens, alleine am Hafen, Postkarten schreiben. Die Frage, die alles gekippt hat: Warum kann das Leben nicht immer so sein? Danach Trennung, Neustart, Heimkehr - in genau dieser Reihenfolge.",
+   "en": "7am, alone at the harbour, writing postcards. The question that tipped everything: why can't life always be like this? Then a breakup, a fresh start, a homecoming - in that exact order."
+  },
+  "tl_25t": {
+   "de": "HiddenGem.Atlas entsteht",
+   "en": "HiddenGem.Atlas is born"
+  },
+  "tl_25s": {
+   "de": "Erst nur ein Reisetagebuch, dann ein Projekt. GetYourGuide-Partner im November, 4.000+ Follower - und eine Nikon D90 von Mama, dem besten Sponsor, den man kriegen kann.",
+   "en": "At first a travel diary, then a project. GetYourGuide partner in November, 4,000+ followers - and a Nikon D90 from my mum, the best sponsor anyone could ask for."
+  },
+  "tl_26t": {
+   "de": "Vietnam & Südostasien",
+   "en": "Vietnam & Southeast Asia"
+  },
+  "tl_26s": {
+   "de": "Hanoi, Ho-Chi-Minh-Stadt, Hoi An. 71+ Posts, ungezählte Plastikstühle und eine Pho um 6 Uhr morgens, gegen die jedes Sternerestaurant alt aussieht.",
+   "en": "Hanoi, Ho Chi Minh City, Hoi An. 71+ posts, countless plastic stools and a 6am pho that makes any fine-dining place look silly."
+  }
+ }
+}

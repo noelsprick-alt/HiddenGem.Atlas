@@ -54,7 +54,7 @@ const GT = {
 };
 
 export function renderGuides(ctx) {
-  const { GUIDES, ROOT, BASE, TODAY, OUT, page, up, other, esc, trim, strip, omioBox, gygBox, gygUrl, esimBox } = ctx;
+  const { GUIDES, ROOT, BASE, TODAY, OUT, page, up, other, esc, trim, strip, omioBox, gygBox, gygUrl, esimBox, AUTHOR } = ctx;
   if (!GUIDES.length) return 0;
   const gv = (o, k, lang) => (lang === 'en' ? (o[k + '_en'] ?? o[k]) : o[k]) ?? '';
   const fexists = (s) => !!s && fs.existsSync(path.join(ROOT, s));
@@ -195,7 +195,7 @@ window.addEventListener('beforeprint',load);})();</script>` : '';
       const copyJs = `<script>document.querySelectorAll('button.copy').forEach(function(b){b.addEventListener('click',function(){try{navigator.clipboard.writeText(b.dataset.code);b.textContent=b.dataset.ok;}catch(e){}});});</script>`;
       const tocHtml = `<details class="toc" open><summary>${T.toc}</summary><ol>${toc.map(([id, l]) => `<li><a href="#${esc(id)}">${esc(l)}</a></li>`).join('')}</ol></details>`;
       const alt = gPath(g, o), img = firstImg(g);
-      const ld = [{ '@context': 'https://schema.org', '@type': 'Article', headline: title, inLanguage: lang, author: { '@type': 'Person', name: 'Noel Sprick' }, publisher: { '@type': 'Organization', name: 'HiddenGem.Atlas' }, dateModified: g.updated || TODAY, ...(img ? { image: BASE + img } : {}) }];
+      const ld = [{ '@context': 'https://schema.org', '@type': 'Article', headline: title, inLanguage: lang, author: AUTHOR ? AUTHOR(lang) : { '@type': 'Person', name: 'Noel Sprick' }, publisher: { '@type': 'Organization', name: 'HiddenGem.Atlas' }, dateModified: g.updated || TODAY, ...(img ? { image: BASE + img } : {}) }];
       if (allSpots.length) ld.push({ '@context': 'https://schema.org', '@type': 'ItemList', name: title, itemListElement: allSpots.map((x, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'TouristAttraction', name: gv(x, 'name', lang), url: `${BASE}${p}#${sid(x)}`, ...(x.free ? { isAccessibleForFree: true } : {}) } })) });
       if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: strip(f.a) } })) });
       const nSp = allSpots.length, BR = ' | HiddenGem.Atlas';

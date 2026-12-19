@@ -13,6 +13,10 @@ const rd = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const rj = (p) => JSON.parse(rd(p));
 let BASE = process.env.SITE_URL || 'https://hiddengematlas.com/';
 if (fs.existsSync(path.join(ROOT, 'CNAME'))) BASE = 'https://' + rd('CNAME').trim() + '/';
+// Autor (E-E-A-T): eine Person mit Profilseite und Social-Profilen, in allen Artikeln gleich
+const ABOUT_P = { de: 'de/ueber-mich/', en: 'en/about/' };
+const SOCIAL = ['https://www.instagram.com/hiddengem.atlas/', 'https://www.tiktok.com/@howtotravel_guide', 'https://www.youtube.com/@HiddengemAtlas-byNoel'];
+const AUTHOR = (lang) => ({ '@type': 'Person', name: 'Noel Sprick', url: BASE + ABOUT_P[lang], image: BASE + 'images/hero/krabi-aussicht-p.webp', jobTitle: lang === 'en' ? 'Travel creator' : 'Reise-Creator', sameAs: SOCIAL });
 if (!BASE.endsWith('/')) BASE += '/';
 const TODAY = new Date().toISOString().slice(0, 10);
 const GYG_ID = 'H0DWLVB', GYG_CODE = 'HIDDENGEMATLAS5', GYG_APP = 'https://gyg.me/hiddengematlas-app', GOAT = 'hiddengem-atlas';
@@ -171,7 +175,7 @@ ${lead ? `<p class="lead">${lead}</p>` : ''}
 ${body}
 </main>
 <footer><p>${t.foot}</p><p><a href="${U}${PATHS[lang].hub}">${t.allC}</a> · <a href="${U}${PATHS[lang].unesco}">${t.allU}</a> · <a href="${U}${PATHS[lang].routes}">${t.allR}</a></p>
-<p><a href="${U}index.html#/impressum">${t.impressum}</a> · <a href="${U}index.html#/datenschutz">${t.privacy}</a> · <a href="https://www.instagram.com/hiddengem.atlas/" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@howtotravel_guide" rel="noopener">TikTok</a> · <a href="https://www.youtube.com/@HiddengemAtlas-byNoel" rel="noopener">YouTube</a></p></footer>
+<p><a href="${U}${ABOUT_P[lang]}">${lang === 'en' ? 'About me' : 'Über mich'}</a> · <a href="${U}index.html#/impressum">${t.impressum}</a> · <a href="${U}index.html#/datenschutz">${t.privacy}</a> · <a href="https://www.instagram.com/hiddengem.atlas/" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@howtotravel_guide" rel="noopener">TikTok</a> · <a href="https://www.youtube.com/@HiddengemAtlas-byNoel" rel="noopener">YouTube</a></p></footer>
 <script data-goatcounter="https://${GOAT}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>`;
   OUT.push({ path: p + 'index.html', html: out });
@@ -324,7 +328,7 @@ for (const b of BLOG) {
     const text = lang === 'en' ? d.text_en || d.text : d.text; const ttl = lang === 'en' ? b.title_en || b.title : b.title;
     const p = `${lang}/blog/${slugify(ttl)}/`; const alt = `${other(lang)}/blog/${slugify(other(lang) === 'en' ? b.title_en || b.title : b.title)}/`;
     page({ lang, p, title: ttl + ' | HiddenGem.Atlas', desc: trim(text, 158), h1: esc(ttl), lead: '', body: gallery(bph, ttl, up(p)) + `<div class="story">${text}</div><p><a class="btn" href="${up(p)}index.html#/blog">Blog →</a></p>`, type: 'article', image: bph[0] || (b.image && fs.existsSync(path.join(ROOT, b.image)) ? b.image : undefined), crumbs: [{ n: 'Blog' }, { n: ttl }], alt,
-      ld: [{ '@context': 'https://schema.org', '@type': 'Article', headline: ttl, inLanguage: lang, author: { '@type': 'Person', name: 'Noel Sprick' }, dateModified: TODAY }] });
+      ld: [{ '@context': 'https://schema.org', '@type': 'Article', headline: ttl, inLanguage: lang, author: AUTHOR(lang), dateModified: TODAY }] });
     blogIdx[lang].push({ p, ttl, text });
     blogN++;
   }
@@ -339,7 +343,28 @@ for (const lang of ['de', 'en']) { if (!blogIdx[lang].length) continue; const p 
 }
 
 // ---------- Stadt-Guides (scripts/guides.mjs) ----------
-const guideN = renderGuides({ GUIDES, ROOT, BASE, TODAY, OUT, page, up, other, esc, trim, strip, omioBox, gygBox, gygUrl, esimBox });
+const guideN = renderGuides({ GUIDES, ROOT, BASE, TODAY, OUT, page, up, other, esc, trim, strip, omioBox, gygBox, gygUrl, esimBox, AUTHOR });
+
+// ---------- Über mich (Autorenseite, E-E-A-T) ----------
+{ const AB = rj('data/about.json').t || {};
+  for (const lang of ['de', 'en']) {
+    const a = (k) => esc((AB[k] || {})[lang] || ''), de = lang === 'de', p = ABOUT_P[lang], U = up(p);
+    const tl = [['2017', 'tl_17t', 'tl_17s'], ['2020', 'tl_20t', 'tl_20s'], ['2021', 'tl_21t', 'tl_21s'], ['2022', 'ab_japan-der-wendepunkt', 'ab_kyoto-tokyo-nara-das'], ['2023', 'tl_23t', 'tl_23s'], ['2025', 'tl_25t', 'tl_25s'], ['2026', 'tl_26t', 'tl_26s']]
+      .filter(([, h]) => AB[h]).map(([y, h, x]) => `<li><b>${y}</b> · <strong>${a(h)}</strong><br>${a(x)}</li>`).join('');
+    const body = `<figure class="about-photo"><img src="${U}images/hero/krabi-aussicht-p.webp" alt="${de ? 'Noel Sprick, Gründer von HiddenGem.Atlas, in Krabi' : 'Noel Sprick, founder of HiddenGem.Atlas, in Krabi'}" width="900" height="1600" loading="eager"></figure>
+<blockquote>${a('ab2_q')}</blockquote><p>${a('ab2_after')}</p>
+<p>${a('ab2_p1')}</p><p>${a('ab2_p2')}</p><p>${a('ab2_p3')}</p>
+<h2>${a('ab2_why_t')}</h2><ul><li><strong>${a('ab2_r1t')}</strong> ${a('ab2_r1s')}</li><li><strong>${a('ab2_r2t')}</strong> ${a('ab2_r2s')}</li><li><strong>${a('ab2_r3t')}</strong> ${a('ab2_r3s')}</li></ul>
+<h2>${de ? 'Mein Weg' : 'My path'}</h2><ul class="timeline">${tl}</ul>
+<h2>${de ? 'So arbeite ich' : 'How I work'}</h2><p>${de ? 'Jeder Guide entsteht aus eigenen Reisen. Was ich nicht selbst gesehen habe, ist als Empfehlung gekennzeichnet. Preise nenne ich mit Stand. Gesponserte Erlebnisse und Affiliate-Links sind als Werbung markiert, meine Meinung bleibt meine.' : 'Every guide comes from my own trips. Anything I have not seen myself is marked as a recommendation. Prices come with a date. Sponsored experiences and affiliate links are labelled as ads, my opinion stays my own.'}</p>
+<p><a class="btn" href="${U}${lang}/guide/">${de ? 'Zu meinen Reiseführern' : 'See my travel guides'} →</a></p>
+<p>${SOCIAL.map((u) => `<a href="${u}" rel="me noopener">${u.includes('instagram') ? 'Instagram' : u.includes('tiktok') ? 'TikTok' : 'YouTube'}</a>`).join(' · ')}</p>`;
+    page({ lang, p, title: de ? 'Über mich: Noel Sprick, 9-to-5-Traveller' : 'About me: Noel Sprick, 9-to-5 traveller',
+      desc: de ? 'Wer hinter HiddenGem.Atlas steckt: Noel, 29, aus dem Ruhrgebiet. Vollzeitjob, 20+ Länder, Hidden Gems und ehrliche Kosten.' : 'Who is behind HiddenGem.Atlas: Noel, 29, from Germany\'s Ruhr area. Full-time job, 20+ countries, hidden gems and honest costs.',
+      h1: a('ab2_h2'), lead: a('ab2_pitch'), body, crumbs: [{ n: de ? 'Über mich' : 'About me' }], alt: ABOUT_P[other(lang)], type: 'profile', image: 'images/hero/krabi-aussicht-p.webp',
+      ld: [{ '@context': 'https://schema.org', '@type': 'ProfilePage', inLanguage: lang, mainEntity: AUTHOR(lang) }] });
+  }
+}
 
 // ---------- Schreiben ----------
 for (const d of ['de', 'en']) fs.rmSync(path.join(ROOT, d), { recursive: true, force: true });
@@ -394,7 +419,7 @@ footer{border-top:1px solid var(--line);padding:24px 16px;text-align:center;font
 .sbox{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:4px 18px 12px;margin:1.6em 0}
 .itin h3{margin:1.2em 0 .3em;font:600 18px 'DM Sans',system-ui,sans-serif}.itin ol{padding-left:22px}.itin li{padding:3px 0}
 .faq{border-bottom:1px solid var(--line);padding:8px 0}.faq summary{cursor:pointer;font-weight:600}
-.gcards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}.gcards a{display:block;text-decoration:none;color:var(--text);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg2)}.gcards img{width:100%;height:130px;object-fit:cover;object-position:50% 30%;display:block}.gcards .ph{height:130px;display:flex;align-items:center;justify-content:center;font-size:44px;background:var(--dark)}.gcards span{display:block;padding:10px 12px;font-weight:600}
+.gcards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}.gcards a{display:block;text-decoration:none;color:var(--text);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg2)}.about-photo{margin:1.2rem 0}.about-photo img{width:100%;max-width:340px;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:14px;display:block}blockquote{margin:1.2rem 0;padding:.8rem 1.1rem;border-left:4px solid #c4572e;background:rgba(196,87,46,.07);font-style:italic}.timeline{list-style:none;padding:0}.timeline li{margin:.7rem 0;padding-left:.9rem;border-left:2px solid #c4572e}.gcards img{width:100%;height:130px;object-fit:cover;object-position:50% 30%;display:block}.gcards .ph{height:130px;display:flex;align-items:center;justify-content:center;font-size:44px;background:var(--dark)}.gcards span{display:block;padding:10px 12px;font-weight:600}
 .about{border-top:1px solid var(--line);margin-top:2em;padding-top:1em}
 @media(max-width:620px){.pl.two{columns:1}}
 .ask{margin:2rem 0;padding:1.1rem 1.2rem;border:1px solid var(--gold);border-radius:12px;background:var(--bg2)}.ask h2{margin-top:0}

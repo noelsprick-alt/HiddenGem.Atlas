@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://hiddengematlas.com/</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://hiddengematlas.com/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://hiddengematlas.com/de/land/vereinigte-arabische-emirate/</loc><xhtml:link rel="alternate" hreflang="de" href="https://hiddengematlas.com/de/land/vereinigte-arabische-emirate/"/><xhtml:link rel="alternate" hreflang="en" href="https://hiddengematlas.com/en/country/united-arab-emirates/"/></url>
 <url><loc>https://hiddengematlas.com/de/stadt/vereinigte-arabische-emirate/dubai/</loc><xhtml:link rel="alternate" hreflang="de" href="https://hiddengematlas.com/de/stadt/vereinigte-arabische-emirate/dubai/"/><xhtml:link rel="alternate" hreflang="en" href="https://hiddengematlas.com/en/city/united-arab-emirates/dubai/"/></url>
 <url><loc>https://hiddengematlas.com/de/unesco/afghanistan/</loc><xhtml:link rel="alternate" hreflang="de" href="https://hiddengematlas.com/de/unesco/afghanistan/"/><xhtml:link rel="alternate" hreflang="en" href="https://hiddengematlas.com/en/unesco/afghanistan/"/></url>
@@ -684,5 +684,7 @@
 <url><loc>https://hiddengematlas.com/en/guide/vienna/</loc><lastmod>2026-11-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://hiddengematlas.com/en/guide/vienna/"/><xhtml:link rel="alternate" hreflang="de" href="https://hiddengematlas.com/de/guide/wien/"/></url>
 <url><loc>https://hiddengematlas.com/en/guide/zugspitze/</loc><lastmod>2026-11-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://hiddengematlas.com/en/guide/zugspitze/"/><xhtml:link rel="alternate" hreflang="de" href="https://hiddengematlas.com/de/guide/zugspitze/"/></url>
 <url><loc>https://hiddengematlas.com/en/guide/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hiddengematlas.com/en/guide/"/><xhtml:link rel="alternate" hreflang="de" href="https://hiddengematlas.com/de/guide/"/></url>
+<url><loc>https://hiddengematlas.com/de/ueber-mich/</loc><xhtml:link rel="alternate" hreflang="de" href="https://hiddengematlas.com/de/ueber-mich/"/><xhtml:link rel="alternate" hreflang="en" href="https://hiddengematlas.com/en/about/"/></url>
+<url><loc>https://hiddengematlas.com/en/about/</loc><xhtml:link rel="alternate" hreflang="en" href="https://hiddengematlas.com/en/about/"/><xhtml:link rel="alternate" hreflang="de" href="https://hiddengematlas.com/de/ueber-mich/"/></url>
 <url><loc>https://hiddengematlas.com/quiz/</loc></url>
 </urlset>
