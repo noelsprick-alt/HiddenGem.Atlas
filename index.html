@@ -2268,6 +2268,35 @@ body.sr-lock{overflow:hidden}
 @media print{.nav,.nav-mobile,.nav-mobile-menu,footer,#crumb,.pl-form,.pl-head,.next-sec{display:none!important}.pl-sec{background:#fff}.pl-block,.pl-day{border-color:#ccc}.pl-res-city,.pl-place-t,.pl-block-h{color:#111!important}.pl-place-s,.pl-note,.pl-res-meta{color:#333!important}}
 
 </style>
+<style id="app-look">
+/* App-Look 21.12.2026 (Noels Wahl aus der Design-Vorschau): Karten, Pillen, DM-Sans-Ueberschriften, Tab-Leiste am Handy.
+   Rueckgaengig: diesen Style-Block und <nav id="app-tabbar"> entfernen. */
+:root{--rl:20px;--app-accent:#1f6f5f;--app-shadow:0 2px 10px rgba(26,18,8,.07)}
+.hero h1,.hub-hdr h2,.sec-hd h2,.page-hdr h2,.ab-l h2,.why-hd h2,.collab h2,.nl h2,.mt-inner h2,.tr-hdr h2,.ev-hdr h2,.rc-hdr h2,.quiz-hdr h2,.pack-hdr h2,.pl-head h2,.rp-hdr h2,.mp-hdr h2,.pt-hdr h2,.md-hd h2,.kk-left h2,.member-left h2,.brand-hdr h2,.cause-text h2,.soc-wall h2,.gy-l h2,.an-header h2,.gh-title,.dt-title,.hub-card.big .hub-t,.bc-title,.br-hd h3,.brand-cta-box h3,.ev-ruhr-hd h3,.gs-head h3,.my-hd h3,.rt-hd h3,.mf-title,.ms-title,.re-t,.ex-t,.rt-c-t,.rt-d-t,.mp-grp-t,.pl-tip-t{font-family:'DM Sans',sans-serif!important;font-weight:700!important;letter-spacing:-.025em}
+.hero h1{font-size:clamp(40px,6.6vw,78px)!important;line-height:1.02!important}
+.hub-hdr h2,.sec-hd h2,.page-hdr h2,.ab-l h2,.why-hd h2,.collab h2,.nl h2,.mt-inner h2,.tr-hdr h2,.ev-hdr h2,.rc-hdr h2,.quiz-hdr h2,.pack-hdr h2,.pl-head h2,.rp-hdr h2,.mp-hdr h2,.pt-hdr h2,.md-hd h2,.kk-left h2,.member-left h2,.brand-hdr h2,.cause-text h2,.soc-wall h2,.gy-l h2,.an-header h2,.gh-title{font-size:clamp(26px,3.2vw,38px)!important;line-height:1.12!important}
+.hero h1 em,.hub-hdr h2 em,.sec-hd h2 em,.page-hdr h2 em,.ab-l h2 em,.why-hd h2 em,.collab h2 em,.nl h2 em,.mt-inner h2 em,.tr-hdr h2 em,.ev-hdr h2 em,.rc-hdr h2 em,.quiz-hdr h2 em,.pack-hdr h2 em,.pl-head h2 em,.rp-hdr h2 em,.mp-hdr h2 em,.pt-hdr h2 em,.md-hd h2 em,.kk-left h2 em,.member-left h2 em,.brand-hdr h2 em,.cause-text h2 em,.soc-wall h2 em,.gy-l h2 em,.an-header h2 em,.gh-title em{font-style:normal!important}
+.hub-card,.bc,.gh-grid>a{background:#fff!important;border:0!important;border-radius:20px!important;box-shadow:var(--app-shadow)!important}
+.hub-card:hover,.bc:hover{box-shadow:0 6px 20px rgba(26,18,8,.12)!important}
+.btn-g,.btn-o,.rc-filter,.pack-filter,.rp-chip{border-radius:999px!important}
+#app-tabbar{display:none}
+@media(max-width:860px){
+#app-tabbar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;top:auto;gap:0;justify-content:stretch;align-items:stretch;backdrop-filter:none;border-bottom:0;z-index:950;background:#fff;border-top:1px solid var(--border);padding:6px 0 calc(6px + env(safe-area-inset-bottom));box-shadow:0 -4px 20px rgba(26,18,8,.06)}
+#app-tabbar a,#app-tabbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:48px;background:none;border:0;padding:0;font:500 11.5px 'DM Sans',sans-serif;color:#6b5d4f;text-decoration:none;cursor:pointer}
+#app-tabbar [aria-current="page"]{color:var(--app-accent);font-weight:700}
+#app-tabbar svg{width:22px;height:22px}
+body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+body.menu-open #app-tabbar{display:none}
+#scroll-top{bottom:calc(150px + env(safe-area-inset-bottom))!important}
+#analytics-btn{bottom:calc(206px + env(safe-area-inset-bottom))!important}
+.my-pill,#cookie,#hg-dock,#adm-tog{bottom:calc(84px + env(safe-area-inset-bottom))!important}
+#adm-panel{bottom:calc(136px + env(safe-area-inset-bottom))!important}
+#hg-bar{bottom:calc(80px + env(safe-area-inset-bottom))!important}
+#time-toast,#edit-bar,#edit-toggle{bottom:calc(90px + env(safe-area-inset-bottom))!important}
+}
+.hsn,.soc-st,.why-c strong,.rp-stat b,.brand-stat-n,.an-stat-n,.ms-num,.mp-count strong{font-family:'DM Sans',sans-serif!important;font-weight:700!important;letter-spacing:-.02em}
+@media print{#app-tabbar{display:none!important}}
+</style>
 </head>
 <body class="hg-loading">
 <!-- OWNER-WERKZEUGE (nur sichtbar nach einmaligem Aufruf mit ?edit) -->
@@ -3686,7 +3715,7 @@ const I18N = {
 "grp_inspo_h":["Wohin als <em>Nächstes?</em>","Where <em>next?</em>"],
 "grp_inspo_sub":["Der Gem-Matcher findet dein Reiseziel, das Trend-Radar zeigt, was gerade kommt - und der Reality Check, was der Hype verschweigt.","The Gem Matcher finds your destination, the Trend Radar shows what is coming next - and the Reality Check what the hype keeps quiet."],
 "nav_map":["Karte","Map"],
-"nav_guides":["Reise-Guides","Travel guides"],
+"nav_guides":["Reise-Guides","Travel guides"], "tab_home":["Start","Home"], "tab_guides":["Guides","Guides"], "tab_map":["Karte","Map"], "tab_search":["Suche","Search"], "tab_menu":["Menü","Menu"],
 "grp_community":["Über HiddenGem","About"],
 "grp_community_h":["Wer dahinter <em>steckt.</em>","Who is <em>behind it.</em>"],
 "grp_community_sub":["Über mich, meine Projekte, die Hidden Gem Society, Kooperationen, soziale Projekte und der Shop.","About me, my projects, the Hidden Gem Society, collaborations, social projects and the shop."],
@@ -9322,6 +9351,16 @@ function hgStart(){
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', hgStart); else hgStart();
 
+</script>
+<nav id="app-tabbar" aria-label="App">
+<a href="#/" data-tab=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span data-i18n="tab_home">Start</span></a>
+<a href="#/blog" data-tab="blog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg><span data-i18n="tab_guides">Guides</span></a>
+<a href="#/momente" data-tab="momente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span data-i18n="tab_map">Karte</span></a>
+<button type="button" onclick="srOpen()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span data-i18n="tab_search">Suche</span></button>
+<button type="button" onclick="openMobileMenu()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span data-i18n="tab_menu">Menü</span></button>
+</nav>
+<script>
+(function(){function u(){var h=(location.hash||'').replace(/^#\/?/,'').split(/[\/?]/)[0];var l=document.querySelectorAll('#app-tabbar a[data-tab]');for(var k=0;k<l.length;k++){if(l[k].getAttribute('data-tab')===h)l[k].setAttribute('aria-current','page');else l[k].removeAttribute('aria-current');}}window.addEventListener('hashchange',u);u();})();
 </script>
 </body>
 </html>

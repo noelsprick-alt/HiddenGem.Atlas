@@ -45,3 +45,21 @@ footer{border-top:1px solid var(--line);padding:24px 16px;text-align:center;font
 .stk{display:none}
 @media (max-width:760px){.stk{display:flex;position:fixed;left:8px;right:8px;bottom:8px;z-index:50;align-items:center;gap:8px;padding:8px 10px;border-radius:12px;background:#16140f;color:#f3ead7;box-shadow:0 6px 24px rgba(0,0,0,.35);font-size:13px}.stk a{flex:1;color:#f3c64a;font-weight:600;text-decoration:none}.stk .ad{font-size:9px;opacity:.6;margin:0;text-transform:uppercase}.stk button{border:0;border-radius:8px;padding:6px 8px;background:#f3c64a;color:#16140f;font-weight:700;font-size:11px}body{padding-bottom:64px}}
 @media print{.stk,.ask{display:none!important}}
+/* App-Look (21.12.2026): Karten, Pillen, DM-Sans-Ueberschriften, heller Kopf, Tab-Leiste am Handy */
+:root{--card:#fff;--accent:#1f6f5f;--shadow:0 2px 10px rgba(26,18,8,.07)}
+@media(prefers-color-scheme:dark){:root{--card:#211910;--accent:#5fb8a2;--shadow:0 2px 10px rgba(0,0,0,.45)}}
+.top{background:var(--bg);border-bottom:1px solid var(--line)}.logo{color:var(--text)}.top nav a{color:var(--text)}.top nav a:hover{color:var(--gold)}
+h1,h2{font-family:'DM Sans',system-ui,sans-serif;font-weight:700;letter-spacing:-.02em}h1{font-size:clamp(28px,6vw,40px);line-height:1.15}h2{font-size:22px;line-height:1.25}
+.spot,.spot.gem{background:var(--card);border:0;border-radius:20px;padding:14px 18px;box-shadow:var(--shadow)}
+.facts div,.toc,.sbox,.freebox,.mapsbox,.gcards a{background:var(--card);border:0;border-radius:20px;box-shadow:var(--shadow)}
+.deal,.gyg,.ask,.gcta{background:var(--card);border-radius:20px}
+.chips a,.usp .chip,.badge{background:var(--card);border-radius:999px}.btn{border-radius:999px}
+.spot .tip{border-radius:14px}.guide .hero img,.gal img,.media img,.media video,.gmap{border-radius:20px}
+.disc{border-left:0;background:var(--bg2);border-radius:14px;padding:10px 14px}
+.tabbar{display:none}
+@media(max-width:760px){.top nav a:not(.lang){display:none}.top nav{gap:8px}
+.tabbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);border-top:1px solid var(--line);padding:6px 0 calc(6px + env(safe-area-inset-bottom));box-shadow:0 -4px 20px rgba(26,18,8,.06)}
+.tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:48px;font-size:11.5px;font-weight:500;color:var(--text2);text-decoration:none}
+.tabbar a[aria-current]{color:var(--accent);font-weight:700}.tabbar svg{width:22px;height:22px}
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}.stk{bottom:calc(70px + env(safe-area-inset-bottom))}body:has(.stk){padding-bottom:calc(140px + env(safe-area-inset-bottom))}}
+@media print{.tabbar{display:none!important}}

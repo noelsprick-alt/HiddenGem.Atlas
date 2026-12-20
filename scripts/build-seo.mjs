@@ -127,7 +127,7 @@ const SM_KEEP = new Set((rj('data/seo-keep.json').pages) || []);
 // Gilt nur für Unterseiten unter de/ und en/ (keine Guides, keine Über-mich-Seite, keine Übersichtsseiten). Die Seiten bleiben online und auf der Karte.
 const IMPR = new Set((rj('data/seo-impressions.json').pages) || []);
 const THIN_WORDS = 300;
-const wordCount = (html) => html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+const wordCount = (html) => html.replace(/<nav class="tabbar"[\s\S]*?<\/nav>/, ' ').replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
 const autoThin = (p, html) => { const seg = p.split('/').filter(Boolean); return (seg[0] === 'de' || seg[0] === 'en') && seg.length >= 3 && !['guide', 'ueber-mich', 'about'].includes(seg[1]) && !IMPR.has(p) && wordCount(html) < THIN_WORDS; };
 // Dünne Seiten (wenig eigener Inhalt) bleiben erreichbar, werden aber nicht indexiert und nicht in die Sitemap geschrieben.
 const THIN = { n: 0, sm: 0, auto: 0 };
@@ -150,6 +150,20 @@ function padDesc(d, lang) {
   return d;
 }
 
+// App-Look (21.12.2026): Tab-Leiste unten am Handy, wie in der Design-Vorschau „App“.
+const TABS = { de: { home: 'Start', guides: 'Guides', map: 'Karte', countries: 'Länder', nav: 'App-Navigation' }, en: { home: 'Home', guides: 'Guides', map: 'Map', countries: 'Countries', nav: 'App navigation' } };
+const SVG = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+function tabbar(lang, p, U) {
+  const L = TABS[lang], cur = ' aria-current="page"';
+  const g = /\/(guide|blog)\//.test(p), c = !g && !/\/(ueber-mich|about)\//.test(p);
+  return `<nav class="tabbar" aria-label="${L.nav}">`
+    + `<a href="${U}index.html">${SVG('<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>')}<span>${L.home}</span></a>`
+    + `<a href="${U}${lang}/guide/"${g ? cur : ''}>${SVG('<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/>')}<span>${L.guides}</span></a>`
+    + `<a href="${U}index.html#/momente">${SVG('<path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>')}<span>${L.map}</span></a>`
+    + `<a href="${U}${PATHS[lang].hub}"${c ? cur : ''}>${SVG('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>')}<span>${L.countries}</span></a>`
+    + `</nav>`;
+}
+
 function page({ lang, p, title, desc, h1, lead, body, crumbs, ld = [], alt, type = 'website', image, lastmod, noindex = false, inSitemap = true }) {
   const U = up(p), t = TX[lang]; desc = padDesc(desc, lang);
   { const SFX = ' | HiddenGem.Atlas'; let core = title.endsWith(SFX) ? title.slice(0, -SFX.length) : title; const max = 68 - SFX.length;
@@ -168,7 +182,7 @@ function page({ lang, p, title, desc, h1, lead, body, crumbs, ld = [], alt, type
 <link rel="canonical" href="${url}">
 ${altTags}
 <meta property="og:type" content="${type}"><meta property="og:site_name" content="HiddenGem.Atlas"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${img}"><meta property="og:locale" content="${lang === 'de' ? 'de_DE' : 'en_GB'}">
-<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1a0e04">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#fdf8f0">
 <link rel="preload" href="${U}fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${U}seo.css">
 <script type="application/ld+json">${JSON.stringify(ldAll)}</script>
@@ -182,6 +196,7 @@ ${body}
 </main>
 <footer><p>${t.foot}</p><p><a href="${U}${PATHS[lang].hub}">${t.allC}</a> · <a href="${U}${PATHS[lang].unesco}">${t.allU}</a> · <a href="${U}${PATHS[lang].routes}">${t.allR}</a></p>
 <p><a href="${U}${ABOUT_P[lang]}">${lang === 'en' ? 'About me' : 'Über mich'}</a> · <a href="${U}index.html#/impressum">${t.impressum}</a> · <a href="${U}index.html#/datenschutz">${t.privacy}</a> · <a href="https://www.instagram.com/hiddengem.atlas/" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@howtotravel_guide" rel="noopener">TikTok</a> · <a href="https://www.youtube.com/@HiddengemAtlas-byNoel" rel="noopener">YouTube</a></p></footer>
+${tabbar(lang, p, U)}
 <script data-goatcounter="https://${GOAT}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>`;
   let html = out;
@@ -436,6 +451,24 @@ footer{border-top:1px solid var(--line);padding:24px 16px;text-align:center;font
 .stk{display:none}
 @media (max-width:760px){.stk{display:flex;position:fixed;left:8px;right:8px;bottom:8px;z-index:50;align-items:center;gap:8px;padding:8px 10px;border-radius:12px;background:#16140f;color:#f3ead7;box-shadow:0 6px 24px rgba(0,0,0,.35);font-size:13px}.stk a{flex:1;color:#f3c64a;font-weight:600;text-decoration:none}.stk .ad{font-size:9px;opacity:.6;margin:0;text-transform:uppercase}.stk button{border:0;border-radius:8px;padding:6px 8px;background:#f3c64a;color:#16140f;font-weight:700;font-size:11px}body{padding-bottom:64px}}
 @media print{.stk,.ask{display:none!important}}
+/* App-Look (21.12.2026): Karten, Pillen, DM-Sans-Ueberschriften, heller Kopf, Tab-Leiste am Handy */
+:root{--card:#fff;--accent:#1f6f5f;--shadow:0 2px 10px rgba(26,18,8,.07)}
+@media(prefers-color-scheme:dark){:root{--card:#211910;--accent:#5fb8a2;--shadow:0 2px 10px rgba(0,0,0,.45)}}
+.top{background:var(--bg);border-bottom:1px solid var(--line)}.logo{color:var(--text)}.top nav a{color:var(--text)}.top nav a:hover{color:var(--gold)}
+h1,h2{font-family:'DM Sans',system-ui,sans-serif;font-weight:700;letter-spacing:-.02em}h1{font-size:clamp(28px,6vw,40px);line-height:1.15}h2{font-size:22px;line-height:1.25}
+.spot,.spot.gem{background:var(--card);border:0;border-radius:20px;padding:14px 18px;box-shadow:var(--shadow)}
+.facts div,.toc,.sbox,.freebox,.mapsbox,.gcards a{background:var(--card);border:0;border-radius:20px;box-shadow:var(--shadow)}
+.deal,.gyg,.ask,.gcta{background:var(--card);border-radius:20px}
+.chips a,.usp .chip,.badge{background:var(--card);border-radius:999px}.btn{border-radius:999px}
+.spot .tip{border-radius:14px}.guide .hero img,.gal img,.media img,.media video,.gmap{border-radius:20px}
+.disc{border-left:0;background:var(--bg2);border-radius:14px;padding:10px 14px}
+.tabbar{display:none}
+@media(max-width:760px){.top nav a:not(.lang){display:none}.top nav{gap:8px}
+.tabbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);border-top:1px solid var(--line);padding:6px 0 calc(6px + env(safe-area-inset-bottom));box-shadow:0 -4px 20px rgba(26,18,8,.06)}
+.tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:48px;font-size:11.5px;font-weight:500;color:var(--text2);text-decoration:none}
+.tabbar a[aria-current]{color:var(--accent);font-weight:700}.tabbar svg{width:22px;height:22px}
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}.stk{bottom:calc(70px + env(safe-area-inset-bottom))}body:has(.stk){padding-bottom:calc(140px + env(safe-area-inset-bottom))}}
+@media print{.tabbar{display:none!important}}
 `);
 console.log(`Dünne Seiten (noindex, nicht in Sitemap): ${THIN.n} · schwache Seiten (index, nicht in Sitemap): ${THIN.sm} · davon automatisch dünn (0 Impressionen): ${THIN.auto}`);
 if (process.env.GM) console.log(GUIDE_MATCH.join(" | "));
