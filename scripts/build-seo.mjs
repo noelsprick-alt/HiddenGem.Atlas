@@ -123,8 +123,14 @@ const sitemap = [];
 // Sitemap nur mit starken Seiten (Crawl-Budget): schwache Massenseiten bleiben online und indexierbar, stehen aber nicht in der Sitemap
 const SM_MIN = { country: 15, city: 8, unesco: 4 };
 const SM_KEEP = new Set((rj('data/seo-keep.json').pages) || []);
+// Dünne Seiten automatisch auf noindex (Entscheidung Noel 20.12.2026): unter 300 Wörter UND keine Impression in der Search Console.
+// Gilt nur für Unterseiten unter de/ und en/ (keine Guides, keine Über-mich-Seite, keine Übersichtsseiten). Die Seiten bleiben online und auf der Karte.
+const IMPR = new Set((rj('data/seo-impressions.json').pages) || []);
+const THIN_WORDS = 300;
+const wordCount = (html) => html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+const autoThin = (p, html) => { const seg = p.split('/').filter(Boolean); return (seg[0] === 'de' || seg[0] === 'en') && seg.length >= 3 && !['guide', 'ueber-mich', 'about'].includes(seg[1]) && !IMPR.has(p) && wordCount(html) < THIN_WORDS; };
 // Dünne Seiten (wenig eigener Inhalt) bleiben erreichbar, werden aber nicht indexiert und nicht in die Sitemap geschrieben.
-const THIN = { n: 0, sm: 0 };
+const THIN = { n: 0, sm: 0, auto: 0 };
 const up = (p) => '../'.repeat(p.split('/').filter(Boolean).length);
 
 // Bing: Meta-Descriptions unter ~120 Zeichen gelten als zu kurz -> mit passendem, wahrem Zusatz auf 120-158 Zeichen auffüllen.
@@ -178,7 +184,9 @@ ${body}
 <p><a href="${U}${ABOUT_P[lang]}">${lang === 'en' ? 'About me' : 'Über mich'}</a> · <a href="${U}index.html#/impressum">${t.impressum}</a> · <a href="${U}index.html#/datenschutz">${t.privacy}</a> · <a href="https://www.instagram.com/hiddengem.atlas/" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@howtotravel_guide" rel="noopener">TikTok</a> · <a href="https://www.youtube.com/@HiddengemAtlas-byNoel" rel="noopener">YouTube</a></p></footer>
 <script data-goatcounter="https://${GOAT}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>`;
-  OUT.push({ path: p + 'index.html', html: out });
+  let html = out;
+  if (!noindex && autoThin(p, out)) { html = out.replace('<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex, follow">'); noindex = true; THIN.auto++; }
+  OUT.push({ path: p + 'index.html', html });
   if (noindex) THIN.n++; else if (!inSitemap && !SM_KEEP.has(p)) THIN.sm++; else sitemap.push({ p, alt: alt ? { [lang]: p, [other(lang)]: alt } : null, lang, lastmod });
 }
 
@@ -429,7 +437,7 @@ footer{border-top:1px solid var(--line);padding:24px 16px;text-align:center;font
 @media (max-width:760px){.stk{display:flex;position:fixed;left:8px;right:8px;bottom:8px;z-index:50;align-items:center;gap:8px;padding:8px 10px;border-radius:12px;background:#16140f;color:#f3ead7;box-shadow:0 6px 24px rgba(0,0,0,.35);font-size:13px}.stk a{flex:1;color:#f3c64a;font-weight:600;text-decoration:none}.stk .ad{font-size:9px;opacity:.6;margin:0;text-transform:uppercase}.stk button{border:0;border-radius:8px;padding:6px 8px;background:#f3c64a;color:#16140f;font-weight:700;font-size:11px}body{padding-bottom:64px}}
 @media print{.stk,.ask{display:none!important}}
 `);
-console.log(`Dünne Seiten (noindex, nicht in Sitemap): ${THIN.n} · schwache Seiten (index, nicht in Sitemap): ${THIN.sm}`);
+console.log(`Dünne Seiten (noindex, nicht in Sitemap): ${THIN.n} · schwache Seiten (index, nicht in Sitemap): ${THIN.sm} · davon automatisch dünn (0 Impressionen): ${THIN.auto}`);
 if (process.env.GM) console.log(GUIDE_MATCH.join(" | "));
 console.log(`Stadtseiten mit Guide (noindex + Link zum Guide): ${GUIDE_MATCH.length} – ohne Treffer: ${GUIDES.filter((g) => !GUIDE_HIT.has(g.slug)).map((g) => g.slug).join(', ') || 'keine'}`);
 console.log(`Seiten: ${OUT.length} (Länder ${countries.length}×2, Blog ${blogN}, Guides ${guideN}) · Sitemap-URLs: ${sitemap.length + 1} · Basis ${BASE}`);

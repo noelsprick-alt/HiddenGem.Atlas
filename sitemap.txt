@@ -18,18 +18,13 @@ https://hiddengematlas.com/de/blog/vietnam-von-nord-nach-sued-meine-route/
 https://hiddengematlas.com/en/blog/vietnam-north-to-south-my-route/
 https://hiddengematlas.com/de/blog/thailand-inseln-kajak-und-kalkfelsen/
 https://hiddengematlas.com/en/blog/thailand-islands-kayaks-and-limestone-cliffs/
-https://hiddengematlas.com/de/blog/seoul-palaeste-maerkte-und-neon/
 https://hiddengematlas.com/en/blog/seoul-palaces-markets-and-neon/
-https://hiddengematlas.com/de/blog/barcelona-der-morgen-der-alles-veraenderte/
 https://hiddengematlas.com/en/blog/barcelona-the-morning-that-changed-everything/
 https://hiddengematlas.com/de/blog/mallorca-abseits-der-partymeile/
 https://hiddengematlas.com/en/blog/mallorca-beyond-the-party-strip/
-https://hiddengematlas.com/de/blog/gran-canaria-duenen-berge-ewiger-fruehling/
 https://hiddengematlas.com/en/blog/gran-canaria-dunes-mountains-eternal-spring/
 https://hiddengematlas.com/de/blog/albanien-europas-letztes-geheimnis/
 https://hiddengematlas.com/en/blog/albania-europe-s-last-secret/
-https://hiddengematlas.com/de/blog/ljubljana-die-gruenste-hauptstadt-europas/
-https://hiddengematlas.com/en/blog/ljubljana-europe-s-greenest-capital/
 https://hiddengematlas.com/de/blog/budapest-baeder-ruinenbars-und-donaublick/
 https://hiddengematlas.com/en/blog/budapest-baths-ruin-bars-and-danube-views/
 https://hiddengematlas.com/de/blog/bratislava-die-unterschaetzte-hauptstadt/
@@ -40,8 +35,6 @@ https://hiddengematlas.com/de/blog/oesterreich-staedte-und-berge-in-einem-trip/
 https://hiddengematlas.com/en/blog/austria-cities-and-mountains-in-one-trip/
 https://hiddengematlas.com/de/blog/pula-roemisches-erbe-an-der-adria/
 https://hiddengematlas.com/en/blog/pula-roman-heritage-on-the-adriatic/
-https://hiddengematlas.com/de/blog/kopenhagen-hygge-design-und-fahrrad/
-https://hiddengematlas.com/en/blog/copenhagen-hygge-design-and-bikes/
 https://hiddengematlas.com/de/blog/luxemburg-festung-ueber-der-schlucht/
 https://hiddengematlas.com/en/blog/luxembourg-a-fortress-above-the-gorge/
 https://hiddengematlas.com/de/blog/belgien-gent-and-antwerpen-grachten-graffiti-waffeln/
@@ -56,7 +49,6 @@ https://hiddengematlas.com/de/blog/marrakesch-souks-farben-sinnesueberladung/
 https://hiddengematlas.com/en/blog/marrakech-souks-colours-sensory-overload/
 https://hiddengematlas.com/de/blog/norddeutschland-hansestaedte-und-ostsee/
 https://hiddengematlas.com/en/blog/northern-germany-hanseatic-cities-and-the-baltic/
-https://hiddengematlas.com/de/blog/berlin-geschichte-an-jeder-ecke/
 https://hiddengematlas.com/en/blog/berlin-history-on-every-corner/
 https://hiddengematlas.com/de/blog/vom-schwarzwald-bis-zur-zugspitze/
 https://hiddengematlas.com/en/blog/from-the-black-forest-to-the-zugspitze/
