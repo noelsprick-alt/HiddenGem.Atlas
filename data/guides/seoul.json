@@ -282,5 +282,15 @@
    "a_en": "Three to four days."
   }
  ],
- "hero": "images/photos/seoul-palast.webp"
+ "hero": "images/photos/seoul-palast.webp",
+ "traps": [
+  {
+   "h": "Die Seilbahn auf den Namsan",
+   "h_en": "The cable car up Namsan",
+   "trap": "Du zahlst für eine Fahrt, die du nicht brauchst.",
+   "trap_en": "You pay for a ride you don’t need.",
+   "dos": "Spar dir die Seilbahn und lauf hoch, am besten abends, wenn die Stadt zu leuchten beginnt.",
+   "dos_en": "Skip the cable car and walk up, ideally in the evening when the city starts to glow."
+  }
+ ]
 }

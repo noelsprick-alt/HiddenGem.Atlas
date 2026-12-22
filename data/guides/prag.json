@@ -538,5 +538,23 @@
    "a": "<p>Die Uhr selbst ja, die Show zur vollen Stunde ist kurz und der Platz überfüllt. Besser: Uhr und Ring morgens früh oder abends ansehen und die Show nur mitnehmen, wenn du ohnehin dort bist.</p>",
    "a_en": "<p>The clock itself yes; the show on the hour is short and the square is packed. Better: see the clock and the square early in the morning or in the evening and catch the show only if you are there anyway.</p>"
   }
+ ],
+ "traps": [
+  {
+   "h": "Der Schinken am Altstädter Ring",
+   "h_en": "The ham on Old Town Square",
+   "trap": "Der Preis auf dem Schild gilt pro 100 g. Bezahlt wird, was abgeschnitten wird, und eine Portion hat schnell 200 g oder mehr.",
+   "trap_en": "The price on the sign is per 100 g. You pay for whatever they cut, and a portion is easily 200 g or more.",
+   "dos": "Sag die Grammzahl, bevor geschnitten wird. 150 g reichen locker.",
+   "dos_en": "Say the grams before they cut. 150 g is plenty."
+  },
+  {
+   "h": "Die Karlsbrücke, wenn die Gruppen kommen",
+   "h_en": "Charles Bridge once the groups arrive",
+   "trap": "Später am Tag schiebst du dich mit den Reisegruppen über die Brücke.",
+   "trap_en": "Later in the day you shuffle across with the tour groups.",
+   "dos": "Um 7 Uhr rüber und sofort in die Seitengassen der Kleinseite.",
+   "dos_en": "Cross at 7 am and turn straight into the side streets of Malá Strana."
+  }
  ]
 }

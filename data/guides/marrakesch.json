@@ -245,5 +245,15 @@
    "a": "Meist ja, aber in der Medina gibt es Taschendiebe und aufdringliche Händler; sei aufmerksam und lehne Angebote höflich ab. Aktuelle Reisehinweise vorher prüfen.",
    "a_en": "Mostly yes, but in the medina there are pickpockets and pushy vendors; stay alert and decline offers politely. Check current travel advice beforehand."
   }
+ ],
+ "traps": [
+  {
+   "h": "Der Hotelklotz am Stadtrand",
+   "h_en": "The big hotel on the edge of town",
+   "trap": "Weit weg von der Medina und ohne das, was Marrakesch ausmacht.",
+   "trap_en": "Far from the medina and without what makes Marrakech special.",
+   "dos": "Schlaf im Riad: draußen tobt die Medina, drinnen Pool, Fliesen und Stille.",
+   "dos_en": "Sleep in a riad: the medina roars outside, inside it is pool, tiles and silence."
+  }
  ]
 }

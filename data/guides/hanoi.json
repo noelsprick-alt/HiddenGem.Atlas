@@ -257,5 +257,15 @@
    "a_en": "Mostly yes; watch for pickpockets and traffic. Check current travel advice beforehand."
   }
  ],
- "hero": "images/photos/hanoi-st-joseph-kathedrale.webp"
+ "hero": "images/photos/hanoi-st-joseph-kathedrale.webp",
+ "traps": [
+  {
+   "h": "Pho im Restaurant",
+   "h_en": "Pho in a restaurant",
+   "trap": "Die beste Pho gibt es nicht am gedeckten Tisch.",
+   "trap_en": "The best pho is not served at a laid table.",
+   "dos": "Pho um 6 Uhr morgens auf einem Plastikstuhl. Abends ein Bia Hơi in der Altstadt, frisch gebraut und für Kleingeld.",
+   "dos_en": "Pho at 6 am on a plastic stool. In the evening a bia hơi in the Old Quarter, freshly brewed and dirt cheap."
+  }
+ ]
 }

@@ -225,5 +225,15 @@
    "a": "<p>Ja, per Bus oder Zug mit Bus in etwa einer Stunde. Wer die Morgenstille will, übernachtet vor Ort.</p>",
    "a_en": "<p>Yes, by bus or train plus bus in about an hour. If you want the morning stillness, stay overnight.</p>"
   }
+ ],
+ "traps": [
+  {
+   "h": "Der See zur Busankunft",
+   "h_en": "The lake when the buses arrive",
+   "trap": "Wer erst mit den Bussen kommt, teilt den See mit allen.",
+   "trap_en": "Arrive with the buses and you share the lake with everyone.",
+   "dos": "Vor den ersten Bussen hin, dann hoch zum Aussichtspunkt Ojstrica und erst danach frühstücken.",
+   "dos_en": "Go before the first buses, walk up to the Ojstrica viewpoint and only then have breakfast."
+  }
  ]
 }

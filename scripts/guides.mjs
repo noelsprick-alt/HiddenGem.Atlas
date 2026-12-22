@@ -17,7 +17,7 @@ export function loadGuides(root) {
 const GT = {
   de: { hub: 'Stadt-Guides', back: '← Alle Stadt-Guides', by: 'Von Noel', upd: 'aktualisiert', toc: 'Inhaltsverzeichnis', facts: 'Auf einen Blick',
     disc: 'Dieser Guide enthält Werbe-Links (GetYourGuide, Omio, travelData.shop). Wenn du darüber buchst, bekomme ich eine kleine Provision – du zahlst keinen Cent mehr.',
-    story: (c) => `Meine Story in ${c}`, gem: 'Hidden Gem', tip: 'Tipp', maps: 'In Google Maps öffnen & speichern', itin: 'Dein Plan', day: 'Tag', faq: 'Häufige Fragen', more: 'Weitere Guides',
+    story: (c) => `Meine Story in ${c}`, trapH: 'Die Touristenfalle', trapIs: 'Die Falle:', trapDo: 'Mach stattdessen:', trapAll: 'Alle Fallen auf der Karte →', gem: 'Hidden Gem', tip: 'Tipp', maps: 'In Google Maps öffnen & speichern', itin: 'Dein Plan', day: 'Tag', faq: 'Häufige Fragen', more: 'Weitere Guides',
     check: 'Preise und Öffnungszeiten ändern sich – vor dem Besuch kurz prüfen.', hours: 'Zeiten', price: 'Preis',
     about: 'Über Noel', aboutP: 'Ich bin Noel, arbeite Vollzeit und reise mit wenig Urlaub und viel Neugier. Ich sammle Orte, die 99 % verpassen – ehrlich, mit echten Kosten und ohne Hype. Alle Spots dieses Guides findest du auch auf meiner Karte.',
     tix: 'Tickets & Touren mit 5 % Rabatt', stkT: (c) => `Touren in ${c}: 5 % Rabatt`, stkC: 'Code kopieren',
@@ -35,7 +35,7 @@ const GT = {
     kml: 'Alle Pins für Google Maps (KML)', kmlP: 'Ein Klick → in Google My Maps importieren → alle Orte als eigene Karte in deiner Google-Maps-App.', how: 'So geht’s', print: 'Als PDF speichern / drucken', more2: 'Zum Ort im Guide', uspMap: 'Interaktive Karte' },
   en: { hub: 'City guides', back: '← All city guides', by: 'By Noel', upd: 'updated', toc: 'Table of contents', facts: 'At a glance',
     disc: 'This guide contains affiliate links (GetYourGuide, Omio, travelData.shop). If you book through them I earn a small commission – you never pay a cent more.',
-    story: (c) => `My story in ${c}`, gem: 'Hidden gem', tip: 'Tip', maps: 'Open & save in Google Maps', itin: 'Your plan', day: 'Day', faq: 'FAQ', more: 'More guides',
+    story: (c) => `My story in ${c}`, trapH: 'The tourist trap', trapIs: 'The trap:', trapDo: 'Do this instead:', trapAll: 'All traps on the map →', gem: 'Hidden gem', tip: 'Tip', maps: 'Open & save in Google Maps', itin: 'Your plan', day: 'Day', faq: 'FAQ', more: 'More guides',
     check: 'Prices and opening hours change – double-check before you go.', hours: 'Hours', price: 'Price',
     about: 'About Noel', aboutP: 'I am Noel. I work full time and travel on little holiday and a lot of curiosity. I collect places 99% of people miss – honest, with real costs and no hype. Every spot in this guide is also on my map.',
     tix: 'Tickets & tours with 5% off', stkT: (c) => `Tours in ${c}: 5% off`, stkC: 'Copy code',
@@ -131,6 +131,8 @@ export function renderGuides(ctx) {
       main += `<aside class="deal" id="deal"><span class="ad">${lang === 'de' ? 'Werbung' : 'Ad'}</span><h2>${T.dealH}</h2><p>${T.dealP(esc(city))}</p><p><button class="btn copy" type="button" data-code="HIDDENGEMATLAS5" data-ok="${T.copied}">${T.copy}: HIDDENGEMATLAS5</button> <a class="btn alt" href="${esc(gygUrl(g.gyg_q || city, g.cc))}" rel="sponsored noopener" target="_blank">${esc(T.dealB(city))} ↗</a></p></aside>`;
       // Gratis-Box
       if (freeSpots.length) main += `<section class="freebox" id="free"><h2>${T.freeH}</h2><p>${esc(T.freeP(freeSpots.length, city))}</p><ul>${freeSpots.map((x) => `<li><a href="#${sid(x)}">${esc(gv(x, 'name', lang))}</a></li>`).join('')}</ul></section>`;
+      // Touristenfalle (nur aus Noels eigenen Reisen; gleiche Daten wie die Karte auf der Startseite #fallen)
+      if ((g.traps || []).length) main += `<section class="trapbox" id="falle"><h2>${T.trapH}</h2>${g.traps.map((x) => `<div class="trap1"><h3>${esc(gv(x, 'h', lang))}</h3><p><b>${T.trapIs}</b> ${esc(gv(x, 'trap', lang))}</p><p class="do"><b>${T.trapDo}</b> ${esc(gv(x, 'dos', lang))}</p></div>`).join('')}<p class="meta"><a href="${U}#fallen">${T.trapAll}</a></p></section>`, toc.push(['falle', T.trapH]);
       if ((g.facts || []).length) main += `<h2 id="facts">${T.facts}</h2><div class="facts">${g.facts.map((f) => `<div><b>${esc(gv(f, 'k', lang))}</b>${esc(gv(f, 'v', lang))}</div>`).join('')}</div>`, toc.push(['facts', T.facts]);
 
       // Blöcke

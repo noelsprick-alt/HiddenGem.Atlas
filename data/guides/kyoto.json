@@ -266,5 +266,15 @@
    "a_en": "During cherry blossom (late March to early April) and in autumn (November) – but then it is very crowded. Spring and autumn early in the morning are best."
   }
  ],
- "hero": "images/photos/kyoto-kinkakuji.webp"
+ "hero": "images/photos/kyoto-kinkakuji.webp",
+ "traps": [
+  {
+   "h": "Fushimi Inari zur Hauptzeit",
+   "h_en": "Fushimi Inari at peak time",
+   "trap": "Zur besten Tageszeit stehst du unter den Toren nie allein.",
+   "trap_en": "At peak time you are never alone under the gates.",
+   "dos": "Um 6 Uhr morgens hin, danach nach Higashiyama, solange die Gassen ruhig sind.",
+   "dos_en": "Go at 6 am, then Higashiyama while the lanes are still quiet."
+  }
+ ]
 }

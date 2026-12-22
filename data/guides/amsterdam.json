@@ -259,5 +259,15 @@
    "a": "<p>Nein. Zug, Tram und Fähre reichen, Parken ist teuer.</p>",
    "a_en": "<p>No. Train, tram and ferry are enough, parking is expensive.</p>"
   }
+ ],
+ "traps": [
+  {
+   "h": "Die Grachten zur Mittagszeit",
+   "h_en": "The canals at midday",
+   "trap": "Mittags gehören die Grachten allen.",
+   "trap_en": "At midday the canals belong to everyone.",
+   "dos": "Früh in den Jordaan, wenn die Grachten noch dir gehören. Mittags in die Foodhallen in der alten Straßenbahn-Remise.",
+   "dos_en": "Go to the Jordaan early, while the canals are still yours. At noon, the food halls in the old tram depot."
+  }
  ]
 }

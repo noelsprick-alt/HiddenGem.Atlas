@@ -2297,6 +2297,37 @@ body.menu-open #app-tabbar{display:none}
 .hsn,.soc-st,.why-c strong,.rp-stat b,.brand-stat-n,.an-stat-n,.ms-num,.mp-count strong{font-family:'DM Sans',sans-serif!important;font-weight:700!important;letter-spacing:-.02em}
 @media print{#app-tabbar{display:none!important}}
 </style>
+<style id="tf-style">
+/* Touristenfallen-Karte + Brückentage auf der Startseite (22.12.2026). Rückgängig: diesen Block, #fallen, #home-bruecken und TF-Script entfernen */
+.tf-sec,.hbr-sec{padding:3.2rem 1.5rem;background:var(--bg)}
+.hbr-sec{padding-top:0}
+.tf-inner,.hbr-inner{max-width:1180px;margin:0 auto}
+.tf-hd{max-width:720px;margin-bottom:1.4rem}
+#fallen .tf-hd h2{font-family:'DM Sans',sans-serif;font-weight:700;letter-spacing:-.025em;font-size:clamp(26px,3.2vw,38px);line-height:1.1;margin:.35rem 0 .6rem;color:var(--text)}
+#fallen .tf-hd h2 em{font-style:normal;color:var(--terra)}
+.tf-hd p{font-size:14px;color:var(--text2);line-height:1.7}
+.tf-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:16px;align-items:start}
+.tf-map{height:540px;border-radius:20px;overflow:hidden;box-shadow:var(--app-shadow,0 2px 10px rgba(26,18,8,.07));background:var(--bg3);position:sticky;top:84px;z-index:1}
+.tf-list{display:grid;gap:10px;max-height:540px;overflow:auto;padding:2px 4px 2px 2px;scroll-behavior:smooth}
+.tf-c{background:#fff;border-radius:20px;box-shadow:var(--app-shadow,0 2px 10px rgba(26,18,8,.07));padding:1rem 1.1rem;border:2px solid transparent;cursor:pointer;transition:border-color .2s}
+.tf-c.on{border-color:var(--terra)}
+.tf-top{display:flex;justify-content:space-between;gap:8px;font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--terra)}
+.tf-top .tf-w{color:var(--text3);font-weight:700}
+.tf-c h3{font-family:'DM Sans',sans-serif;font-size:17px;font-weight:700;letter-spacing:-.01em;margin:.35rem 0 .5rem;line-height:1.3;color:var(--text)}
+.tf-row{font-size:13.5px;line-height:1.55;color:var(--text);margin:.3rem 0}
+.tf-row b{display:inline-block;min-width:0;margin-right:4px;color:var(--terra)}
+.tf-row.tf-do b{color:#2d7a4f}
+.tf-q{font-size:13px;font-style:italic;color:var(--text2);margin:.5rem 0 .1rem;padding-left:10px;border-left:3px solid var(--gold-light,rgba(201,122,42,.25))}
+.tf-act{display:flex;gap:8px;margin-top:.7rem;flex-wrap:wrap}
+.tf-act a,.tf-act button{font:600 12.5px 'DM Sans',sans-serif;border-radius:999px;padding:7px 13px;border:1px solid var(--border2);background:#fff;color:var(--text);text-decoration:none;cursor:pointer}
+.tf-act a{background:var(--text);color:#fff;border-color:var(--text)}
+.tf-pin{width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--terra);border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center}
+.tf-pin span{transform:rotate(45deg);color:#fff;font:800 12px 'DM Sans',sans-serif}
+.tf-pin.on{background:#1a1208}
+.br-more{display:inline-block;margin-top:1rem;font:700 14px 'DM Sans',sans-serif;color:var(--terra);text-decoration:none}
+@media(max-width:860px){.tf-grid{grid-template-columns:1fr}.tf-map{height:280px;position:relative;top:auto}.tf-list{display:flex;max-height:none;overflow-x:auto;overflow-y:visible;scroll-snap-type:x mandatory;gap:10px;padding:4px 2px 10px;-webkit-overflow-scrolling:touch}.tf-c{flex:0 0 86%;scroll-snap-align:start}.tf-sec,.hbr-sec{padding-left:1rem;padding-right:1rem}}
+@media print{.tf-map{display:none}}
+</style>
 </head>
 <body class="hg-loading">
 <!-- OWNER-WERKZEUGE (nur sichtbar nach einmaligem Aufruf mit ?edit) -->
@@ -2517,6 +2548,24 @@ body.menu-open #app-tabbar{display:none}
     <div class="why-cta">
       <a class="btn-g" href="https://www.instagram.com/hiddengem.atlas/" target="_blank" rel="noopener" data-lk="lk1" data-i18n="why_follow">Folgen, bevor's alle wissen →</a>
       <button type="button" class="btn-o" onclick="srOpen()" data-i18n="why_search">🔍 Alles durchsuchen</button>
+    </div>
+  </div>
+</section>
+
+<section class="hbr-sec" id="home-bruecken" data-page="home">
+  <div class="hbr-inner"><div class="br-box" id="br-box-home"></div></div>
+</section>
+
+<section class="tf-sec" id="fallen" data-page="home">
+  <div class="tf-inner">
+    <div class="tf-hd">
+      <div class="sec-lbl" data-i18n="tf_lbl">🪤 Touristenfallen-Karte</div>
+      <h2 data-i18n="tf_h2">Zahl nicht für den <em>Fehler.</em></h2>
+      <p data-i18n="tf_sub">10 Fallen aus meinen eigenen Reisen und Reels, jeweils mit dem, was ich stattdessen mache. Tippe auf eine Karte, dann zeigt dir die Karte, wo es ist.</p>
+    </div>
+    <div class="tf-grid">
+      <div class="tf-map" id="tf-map" role="region" aria-label="Touristenfallen-Karte"></div>
+      <div class="tf-list" id="tf-list"></div>
     </div>
   </div>
 </section>
@@ -3715,7 +3764,7 @@ const I18N = {
 "grp_inspo_h":["Wohin als <em>Nächstes?</em>","Where <em>next?</em>"],
 "grp_inspo_sub":["Der Gem-Matcher findet dein Reiseziel, das Trend-Radar zeigt, was gerade kommt - und der Reality Check, was der Hype verschweigt.","The Gem Matcher finds your destination, the Trend Radar shows what is coming next - and the Reality Check what the hype keeps quiet."],
 "nav_map":["Karte","Map"],
-"nav_guides":["Reise-Guides","Travel guides"], "tab_home":["Start","Home"], "tab_guides":["Guides","Guides"], "tab_map":["Karte","Map"], "tab_search":["Suche","Search"], "tab_menu":["Menü","Menu"],
+"nav_guides":["Reise-Guides","Travel guides"], "tab_home":["Start","Home"], "tab_guides":["Guides","Guides"], "tab_map":["Karte","Map"], "tab_search":["Suche","Search"], "tab_menu":["Menü","Menu"], "tf_lbl":["🪤 Touristenfallen-Karte", "🪤 Tourist trap map"], "tf_h2":["Zahl nicht für den <em>Fehler.</em>", "Don’t pay for the <em>mistake.</em>"], "tf_sub":["10 Fallen aus meinen eigenen Reisen und Reels, jeweils mit dem, was ich stattdessen mache. Tippe auf eine Karte, dann zeigt dir die Karte, wo es ist.", "10 traps from my own trips and Reels, each with what I do instead. Tap a card and the map shows you where it is."], "tf_trap":["Die Falle:", "The trap:"], "tf_do":["Mach stattdessen:", "Do this instead:"], "tf_guide":["Zum Guide →", "Open the guide →"], "tf_share":["Teilen", "Share"], "tf_copied":["Link kopiert", "Link copied"], "hbr_all":["Alle Brückentage und Events 2027 →", "All bridge days and events 2027 →"],
 "grp_community":["Über HiddenGem","About"],
 "grp_community_h":["Wer dahinter <em>steckt.</em>","Who is <em>behind it.</em>"],
 "grp_community_sub":["Über mich, meine Projekte, die Hidden Gem Society, Kooperationen, soziale Projekte und der Shop.","About me, my projects, the Hidden Gem Society, collaborations, social projects and the shop."],
@@ -8137,7 +8186,8 @@ function brPlan(y, st){
 }
 function brFmt(d, opt){ return d.toLocaleDateString(evLoc(), opt || {weekday: 'short', day: 'numeric', month: 'numeric'}); }
 function brRender(){
-  const el = document.getElementById('br-box'); if (!el) return;
+  const boxes = [['br-box', 0], ['br-box-home', 6]].map(b => [document.getElementById(b[0]), b[1]]).filter(b => b[0]);
+  if (!boxes.length) return;
   const pl = brPlan(brS.y, brS.st);
   const opt = (v, l, s) => '<option value="' + v + '"' + (String(s) === String(v) ? ' selected' : '') + '>' + l + '</option>';
   const holsIn = c => pl.H.filter(h => h.d >= c.s && h.d <= c.e).map(h => lang === 'de' ? h.de : h.en);
@@ -8149,18 +8199,128 @@ function brRender(){
       (vdays ? '<div class="br-vd">' + t('br_take') + ' ' + esc(vdays) + '</div>' : '') +
       '<button type="button" class="br-ics" onclick="brIcs(\'' + brKey(c.s) + '\',\'' + brKey(c.e) + '\')">📅 ' + t('br_ics') + '</button></div>';
   };
+  const today = new Date();
+  boxes.forEach(([el, max]) => {
+  const rows = max ? pl.out.filter(c => c.s >= today).slice(0, max) : pl.out;
   el.innerHTML = '<div class="br-hd"><div><div class="sec-lbl">' + t('br_lbl') + '</div><h3>' + t('br_h3') + '</h3><p>' + t('br_sub') + '</p></div>' +
       '<div class="br-sel"><label><span>' + t('br_state') + '</span><select onchange="brS.st=this.value;brRender()">' + Object.keys(BR_STATES).map(k => opt(k, BR_STATES[k], brS.st)).join('') + '</select></label>' +
       '<label><span>' + t('br_year') + '</span><select onchange="brS.y=+this.value;brRender()">' + [2027, 2028].map(y => opt(y, y, brS.y)).join('') + '</select></label></div></div>' +
-    '<div class="br-list">' + pl.out.map(row).join('') + '</div>' +
-    (pl.lost.length ? '<p class="br-lost">😬 ' + t('br_lost') + ' ' + esc(pl.lost.map(h => (lang === 'de' ? h.de : h.en) + ' (' + brFmt(h.d, {weekday: 'short'}) + ')').join(', ')) + '</p>' : '') +
-    '<p class="br-note">' + t('br_note') + '</p>';
+    '<div class="br-list">' + rows.map(row).join('') + '</div>' +
+    (max ? '<a class="br-more" href="#/events" onclick="HG._scrollTo=\'br-box\'">' + t('hbr_all') + '</a>' : (pl.lost.length ? '<p class="br-lost">😬 ' + t('br_lost') + ' ' + esc(pl.lost.map(h => (lang === 'de' ? h.de : h.en) + ' (' + brFmt(h.d, {weekday: 'short'}) + ')').join(', ')) + '</p>' : '') +
+    '<p class="br-note">' + t('br_note') + '</p>');
+  });
 }
 function brIcs(s, e){
   const end = evDate(e); end.setDate(end.getDate() + 1);
   hgDownload('brueckentage-' + s + '.ics', icsBuild(stripTags(t('br_lbl')), [{uid: 'br-' + s + '-' + e, allDay: true, start: s.replace(/-/g, ''), end: hgYmd(end).replace(/-/g, ''), summary: '✈️ ' + stripTags(t('br_cal_sum')), desc: 'HiddenGem.Atlas · ' + BR_STATES[brS.st]}]));
 }
 HG.onRender(brRender);
+
+// ╔════════════════════════════════════════════════════╗
+// ║  TOURISTENFALLEN-KARTE (Startseite #fallen)         ║
+// ║  Nur Fallen aus Noels eigenen Reisen/Reels.         ║
+// ╚════════════════════════════════════════════════════╝
+const TF = [
+ {ll:[50.0875,14.4213], g:['prag','prague'], c:['Prag','Prague'], w:'2024',
+  h:['Der Schinken am Altstädter Ring','The ham on Old Town Square'],
+  trap:['Der Preis auf dem Schild gilt pro 100 g. Bezahlt wird, was abgeschnitten wird, und eine Portion hat schnell 200 g oder mehr.','The price on the sign is per 100 g. You pay for whatever they cut, and a portion is easily 200 g or more.'],
+  dos:['Sag die Grammzahl, bevor geschnitten wird. 150 g reichen locker.','Say the grams before they cut. 150 g is plenty.']},
+ {ll:[50.0865,14.4114], g:['prag','prague'], c:['Prag','Prague'], w:'2024',
+  h:['Die Karlsbrücke, wenn die Gruppen kommen','Charles Bridge once the groups arrive'],
+  trap:['Später am Tag schiebst du dich mit den Reisegruppen über die Brücke.','Later in the day you shuffle across with the tour groups.'],
+  dos:['Um 7 Uhr rüber und sofort in die Seitengassen der Kleinseite.','Cross at 7 am and turn straight into the side streets of Malá Strana.'],
+  q:['Sobald du von der Karlsbrücke in die Seitengassen abbiegst, wird es ruhig.','The moment you turn off Charles Bridge into the side streets, it gets quiet.']},
+ {ll:[46.3636,14.0938], g:['bled','bled'], c:['Bled','Bled'], w:'2024',
+  h:['Der See zur Busankunft','The lake when the buses arrive'],
+  trap:['Wer erst mit den Bussen kommt, teilt den See mit allen.','Arrive with the buses and you share the lake with everyone.'],
+  dos:['Vor den ersten Bussen hin, dann hoch zum Aussichtspunkt Ojstrica und erst danach frühstücken.','Go before the first buses, walk up to the Ojstrica viewpoint and only then have breakfast.'],
+  q:['Mein Hidden Gem in Bled ist kein Ort, sondern eine Uhrzeit: der See im Morgennebel.','My hidden gem in Bled is not a place but a time of day: the lake in the morning mist.']},
+ {ll:[39.5290,2.7440], g:['mallorca','mallorca'], c:['Mallorca','Mallorca'], w:'2026',
+  h:['Mallorca nur vom Strand aus','Seeing Mallorca only from the beach'],
+  trap:['Eimer, Strohhalme, Partymeile: So lernst du die Insel nie kennen.','Buckets, straws, party strip: you never get to know the island.'],
+  dos:['Ins Inselinnere und in Buchten ohne Straße wie Cala Màrmols. Vor Ostern zur Prozession in Vilafranca.','Head inland and to coves without roads like Cala Màrmols. Before Easter, see the procession in Vilafranca.'],
+  q:['Das ist das Mallorca, das man vom Strand aus nie zu sehen bekommt.','That is the Mallorca you never get to see from the beach.']},
+ {ll:[52.3745,4.8810], g:['amsterdam','amsterdam'], c:['Amsterdam','Amsterdam'], w:'',
+  h:['Die Grachten zur Mittagszeit','The canals at midday'],
+  trap:['Mittags gehören die Grachten allen.','At midday the canals belong to everyone.'],
+  dos:['Früh in den Jordaan, wenn die Grachten noch dir gehören. Mittags in die Foodhallen in der alten Straßenbahn-Remise.','Go to the Jordaan early, while the canals are still yours. At noon, the food halls in the old tram depot.']},
+ {ll:[31.6295,-7.9868], g:['marrakesch','marrakech'], c:['Marrakesch','Marrakech'], w:'04/2025',
+  h:['Der Hotelklotz am Stadtrand','The big hotel on the edge of town'],
+  trap:['Weit weg von der Medina und ohne das, was Marrakesch ausmacht.','Far from the medina and without what makes Marrakech special.'],
+  dos:['Schlaf im Riad: draußen tobt die Medina, drinnen Pool, Fliesen und Stille.','Sleep in a riad: the medina roars outside, inside it is pool, tiles and silence.']},
+ {ll:[21.0340,105.8500], g:['hanoi','hanoi'], c:['Hanoi','Hanoi'], w:'02/2026',
+  h:['Pho im Restaurant','Pho in a restaurant'],
+  trap:['Die beste Pho gibt es nicht am gedeckten Tisch.','The best pho is not served at a laid table.'],
+  dos:['Pho um 6 Uhr morgens auf einem Plastikstuhl. Abends ein Bia Hơi in der Altstadt, frisch gebraut und für Kleingeld.','Pho at 6 am on a plastic stool. In the evening a bia hơi in the Old Quarter, freshly brewed and dirt cheap.'],
+  q:['Besser als jedes Restaurant.','Better than any restaurant.']},
+ {ll:[34.9671,135.7727], g:['kyoto','kyoto'], c:['Kyoto','Kyoto'], w:'',
+  h:['Fushimi Inari zur Hauptzeit','Fushimi Inari at peak time'],
+  trap:['Zur besten Tageszeit stehst du unter den Toren nie allein.','At peak time you are never alone under the gates.'],
+  dos:['Um 6 Uhr morgens hin, danach nach Higashiyama, solange die Gassen ruhig sind.','Go at 6 am, then Higashiyama while the lanes are still quiet.'],
+  q:['Um 6 Uhr morgens gehörten mir die tausend Tore fast allein.','At 6 am I had the thousand gates almost to myself.']},
+ {ll:[37.5512,126.9882], g:['seoul','seoul'], c:['Seoul','Seoul'], w:'',
+  h:['Die Seilbahn auf den Namsan','The cable car up Namsan'],
+  trap:['Du zahlst für eine Fahrt, die du nicht brauchst.','You pay for a ride you don\u2019t need.'],
+  dos:['Spar dir die Seilbahn und lauf hoch, am besten abends, wenn die Stadt zu leuchten beginnt.','Skip the cable car and walk up, ideally in the evening when the city starts to glow.']},
+ {ll:[40.7014,-74.0131], g:['new-york','new-york'], c:['New York','New York'], w:'',
+  h:['Die Bootstour zur Freiheitsstatue','The Statue of Liberty boat tour'],
+  trap:['Eine teure Bootstour nur für ein Foto der Freiheitsstatue.','An expensive boat tour just for a photo of the Statue of Liberty.'],
+  dos:['Nimm die kostenlose Staten Island Ferry. Abends lieber Williamsburg als Times Square.','Take the free Staten Island Ferry. In the evening, Williamsburg beats Times Square.']}
+];
+const tfS = {map: null, mk: [], on: -1};
+const tfL = a => (a && (lang === 'de' ? a[0] : a[1])) || '';
+function tfRender(){
+  const el = document.getElementById('tf-list'); if (!el) return;
+  el.innerHTML = TF.map((x, i) => {
+    const href = (lang === 'de' ? 'de/guide/' + x.g[0] : 'en/guide/' + x.g[1]) + '/';
+    return '<article class="tf-c' + (i === tfS.on ? ' on' : '') + '" id="tf-' + i + '" onclick="tfGo(' + i + ',1)">' +
+      '<div class="tf-top"><span>' + (i + 1) + ' · ' + esc(tfL(x.c)) + '</span><span class="tf-w">' + esc(x.w) + '</span></div>' +
+      '<h3>' + esc(tfL(x.h)) + '</h3>' +
+      '<p class="tf-row"><b>' + t('tf_trap') + '</b>' + esc(tfL(x.trap)) + '</p>' +
+      '<p class="tf-row tf-do"><b>' + t('tf_do') + '</b>' + esc(tfL(x.dos)) + '</p>' +
+      (x.q ? '<p class="tf-q">' + (lang === 'de' ? '„' : '“') + esc(tfL(x.q)) + (lang === 'de' ? '“' : '”') + '</p>' : '') +
+      '<div class="tf-act"><a href="' + href + '" onclick="event.stopPropagation()">' + t('tf_guide') + '</a>' +
+      '<button type="button" onclick="event.stopPropagation();tfShare(' + i + ')">↗ ' + t('tf_share') + '</button></div></article>';
+  }).join('');
+  if (tfS.map) tfS.mk.forEach((m, i) => m.setPopupContent(tfPop(i)));
+}
+function tfPop(i){ const x = TF[i]; return '<strong>' + esc(tfL(x.c)) + '</strong><br>' + esc(tfL(x.h)); }
+function tfIcon(i, on){ return L.divIcon({html: '<div class="tf-pin' + (on ? ' on' : '') + '"><span>' + (i + 1) + '</span></div>', className: '', iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28]}); }
+function tfMap(){
+  if (tfS.map || typeof L === 'undefined') return;
+  const el = document.getElementById('tf-map'); if (!el) return;
+  tfS.map = L.map(el, {scrollWheelZoom: false, worldCopyJump: true, attributionControl: false});
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 18}).addTo(tfS.map);
+  tfS.mk = TF.map((x, i) => L.marker(x.ll, {icon: tfIcon(i, false)}).addTo(tfS.map).bindPopup(tfPop(i)).on('click', () => tfGo(i, 0)));
+  tfS.map.fitBounds(L.latLngBounds(TF.map(x => x.ll)), {padding: [30, 30]});
+}
+function tfGo(i, fromCard){
+  tfS.on = i;
+  document.querySelectorAll('.tf-c').forEach((c, k) => c.classList.toggle('on', k === i));
+  if (tfS.map){
+    tfS.mk.forEach((m, k) => m.setIcon(tfIcon(k, k === i)));
+    tfS.map.flyTo(TF[i].ll, 13, {duration: .8}); tfS.mk[i].openPopup();
+    if (fromCard && window.innerWidth <= 860) document.getElementById('tf-map').scrollIntoView({behavior: 'smooth', block: 'nearest'});
+  }
+  if (!fromCard){ const c = document.getElementById('tf-' + i), list = document.getElementById('tf-list'); if (c && list){ if (window.innerWidth <= 860) list.scrollLeft = c.offsetLeft - list.offsetLeft - 2; else list.scrollTop = c.offsetTop - list.offsetTop - 4; } }
+}
+function tfShare(i){
+  const x = TF[i], url = location.origin + '/#fallen';
+  const text = tfL(x.c) + ': ' + tfL(x.h) + ' - ' + tfL(x.dos);
+  if (navigator.share) { navigator.share({title: stripTags(t('tf_lbl')), text: text, url: url}).catch(() => {}); return; }
+  try { navigator.clipboard.writeText(text + ' ' + url).then(() => hgToast(t('tf_copied'))); } catch(e) {}
+}
+(function tfInit(){
+  const go = () => { const el = document.getElementById('tf-map'); if (!el) return;
+    if ('IntersectionObserver' in window){
+      const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)){ io.disconnect(); const tryMap = () => { if (typeof L === 'undefined') return setTimeout(tryMap, 300); tfMap(); }; tryMap(); } }, {rootMargin: '300px'});
+      io.observe(el);
+    } else setTimeout(tfMap, 1500);
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+})();
+window.addEventListener('hg:route', () => { if (HG.route === '' && tfS.map) setTimeout(() => { try { tfS.map.invalidateSize(); } catch(e){} }, 90); });
+HG.onRender(tfRender);
 // ╔════════════════════════════════════════════════════╗
 // ║  STORY-HIGHLIGHTS (Über mich) - data/stories.json  ║
 // ╚════════════════════════════════════════════════════╝

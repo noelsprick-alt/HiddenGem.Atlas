@@ -414,5 +414,15 @@
    "a": "<p>Ensaïmada (Schmalzgebäck), Coca de Patata in Valldemossa, Oliven und Sardinen vom Markt und Paella – am besten selbst gekocht bei einem Kurs.</p>",
    "a_en": "<p>Ensaïmada (lard pastry), coca de patata in Valldemossa, olives and sardines from the market and paella – ideally cooked yourself in a class.</p>"
   }
+ ],
+ "traps": [
+  {
+   "h": "Mallorca nur vom Strand aus",
+   "h_en": "Seeing Mallorca only from the beach",
+   "trap": "Eimer, Strohhalme, Partymeile: So lernst du die Insel nie kennen.",
+   "trap_en": "Buckets, straws, party strip: you never get to know the island.",
+   "dos": "Ins Inselinnere und in Buchten ohne Straße wie Cala Màrmols. Vor Ostern zur Prozession in Vilafranca.",
+   "dos_en": "Head inland and to coves without roads like Cala Màrmols. Before Easter, see the procession in Vilafranca."
+  }
  ]
 }
