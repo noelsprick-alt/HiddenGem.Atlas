@@ -1,9 +1,23 @@
 {
-  "updated": "22.12.2026",
-  "generated": "2026-12-22T12:29:01.041Z",
+  "updated": "23.12.2026",
+  "generated": "2026-12-23T12:03:28.718Z",
   "maxAgeDays": 14,
-  "count": 4,
+  "count": 5,
   "items": [
+    {
+      "id": "auto-the-trouble-with-room-nights-as-a-measure-of-o",
+      "cat": "International",
+      "cat_en": "International",
+      "verdict": "watch",
+      "lang": "en",
+      "date": "2026-12-22",
+      "src": "Skift",
+      "url": "https://skift.com/2026/12/22/the-trouble-with-room-nights-as-a-measure-of-ota-momentum/",
+      "title_en": "The Trouble With Room Nights as a Measure of OTA Momentum",
+      "desc_en": "An online travel agency could report record room nights while its consumer businesses are losing competitive relevance. Agentic AI could accelerate a trend that the industry's most closely watched performance metric does little to ...",
+      "title": "Das Problem mit Übernachtungen als Maß für die OTA-Momentum",
+      "desc": "Ein Online-Reisebüro könnte Rekordübernachtungen vermelden, während seine Verbrauchergeschäfte an Wettbewerbsfähigkeit verlieren. Agentische KI könnte den Trend beschleunigen, dass die meistbeachtete Leistungsmetrik der Branche wenig dazu beiträgt ..."
+    },
     {
       "id": "auto-the-2027-travel-megatrends-ai-affordability-an",
       "cat": "International",
