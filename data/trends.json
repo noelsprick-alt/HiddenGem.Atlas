@@ -1,9 +1,23 @@
 {
-  "updated": "23.12.2026",
-  "generated": "2026-12-23T12:03:28.718Z",
+  "updated": "24.12.2026",
+  "generated": "2026-12-24T12:12:53.346Z",
   "maxAgeDays": 14,
-  "count": 5,
+  "count": 6,
   "items": [
+    {
+      "id": "auto-skift-megatrends-l-a-2027-the-premiere-lands-a",
+      "cat": "International",
+      "cat_en": "International",
+      "verdict": "watch",
+      "lang": "en",
+      "date": "2026-12-23",
+      "src": "Skift",
+      "url": "https://skift.com/2026/12/23/announcing-skift-megatrends-la-2027/",
+      "title_en": "Skift Megatrends L.A. 2027: The Premiere Lands at LAX",
+      "desc_en": "Skift Megatrends comes to Los Angeles on January 14. At LAX, Skift’s research team and the executives behind the trends will put the 2027 report to the test in front of travel leaders.",
+      "title": "Skift Megatrends L.A. 2027: Die Premiere landet am LAX",
+      "desc": "Skift Megatrends kommt am 14. Januar nach Los Angeles. Am LAX werden das Forschungsteam von Skift und die Führungskräfte hinter den Trends den Bericht 2027 vor Reiseführern auf die Probe stellen."
+    },
     {
       "id": "auto-the-trouble-with-room-nights-as-a-measure-of-o",
       "cat": "International",
