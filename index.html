@@ -9,6 +9,11 @@
 <meta name="author" content="Noel Sprick">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#1a0e04">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/images/app/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="HiddenGem">
 <link rel="canonical" href="https://hiddengematlas.com/">
 <link rel="alternate" hreflang="de" href="https://hiddengematlas.com/">
 <link rel="alternate" hreflang="x-default" href="https://hiddengematlas.com/">
@@ -9521,6 +9526,33 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
 </nav>
 <script>
 (function(){function u(){var h=(location.hash||'').replace(/^#\/?/,'').split(/[\/?]/)[0];var l=document.querySelectorAll('#app-tabbar a[data-tab]');for(var k=0;k<l.length;k++){if(l[k].getAttribute('data-tab')===h)l[k].setAttribute('aria-current','page');else l[k].removeAttribute('aria-current');}}window.addEventListener('hashchange',u);u();})();
+</script>
+<!-- App-Installation 26.12.2026. Rueckgaengig: diesen Block, die Manifest-Zeilen im head, manifest.webmanifest und images/app entfernen; sw.js durch eine Version ersetzen, die sich abmeldet. -->
+<style id="pwa-style">#pwa-card{position:fixed;left:12px;right:12px;bottom:calc(80px + env(safe-area-inset-bottom));z-index:960;background:#1a0e04;color:#fff;border-radius:18px;padding:12px 14px;display:flex;gap:12px;align-items:center;box-shadow:0 8px 28px rgba(0,0,0,.3);font:500 14px/1.35 'DM Sans',sans-serif}#pwa-card img{width:44px;height:44px;border-radius:11px}#pwa-card div{flex:1}#pwa-card button{border:0;border-radius:999px;cursor:pointer;font:700 13px 'DM Sans',sans-serif;min-height:40px}#pwa-go{background:#e8923a;color:#1a0e04;padding:0 16px}#pwa-x{background:none;color:#cdbfae;min-width:32px;font-size:20px!important}body.menu-open #pwa-card{display:none}@media print{#pwa-card{display:none}}</style>
+<script>
+(function(){
+  if('serviceWorker' in navigator) window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});
+  var ua=navigator.userAgent, ios=/iphone|ipad|ipod/i.test(ua), ask=null;
+  var app=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+  if(app||!window.matchMedia('(max-width:860px)').matches||/Instagram|FBAN|FBAV|TikTok|musical_ly|CriOS|FxiOS/i.test(ua)) return;
+  function gone(){try{return Date.now()-(+localStorage.getItem('hg-pwa-x')||0)<1209600000}catch(e){return false}}
+  function close(){var c=document.getElementById('pwa-card');if(c)c.remove();try{localStorage.setItem('hg-pwa-x',Date.now())}catch(e){}}
+  function show(){
+    if(gone()||document.getElementById('pwa-card')||(!ios&&!ask)) return;
+    var k=document.getElementById('cookie'); if(k&&k.offsetParent!==null&&getComputedStyle(k).visibility!=='hidden'){var r=k.getBoundingClientRect(); if(r.top<innerHeight&&r.height>0){setTimeout(show,8000);return;}}
+    var l=(document.documentElement.lang||'de').slice(0,2);
+    var t=l==='de'?['HiddenGem als App',ios?'Unten auf Teilen tippen, dann „Zum Home-Bildschirm“':'Kostenlos, ohne App Store','Installieren','Schließen']
+      :l==='es'?['HiddenGem como app',ios?'Toca Compartir y luego „Añadir a pantalla de inicio“':'Gratis, sin App Store','Instalar','Cerrar']
+      :['Get the HiddenGem app',ios?'Tap Share, then “Add to Home Screen”':'Free, no app store needed','Install','Close'];
+    var c=document.createElement('div');c.id='pwa-card';
+    c.innerHTML='<img src="/images/app/icon-192.png" alt=""><div><b>'+t[0]+'</b><br>'+t[1]+'</div>'+(ios?'':'<button type="button" id="pwa-go">'+t[2]+'</button>')+'<button type="button" id="pwa-x" aria-label="'+t[3]+'">×</button>';
+    document.body.appendChild(c);
+    document.getElementById('pwa-x').onclick=close;
+    var g=document.getElementById('pwa-go'); if(g) g.onclick=function(){ask.prompt();ask=null;close();};
+  }
+  window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();ask=e;setTimeout(show,6000);});
+  if(ios) setTimeout(show,12000);
+})();
 </script>
 </body>
 </html>

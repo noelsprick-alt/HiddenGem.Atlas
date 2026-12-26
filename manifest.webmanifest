@@ -1,0 +1,57 @@
+{
+ "id": "/",
+ "name": "HiddenGem.Atlas",
+ "short_name": "HiddenGem",
+ "description": "Kostenlose Stadt-Guides, Hidden Gems, Karte und Brückentage-Planer.",
+ "lang": "de",
+ "start_url": "/?ref=app",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#1a0e04",
+ "theme_color": "#1a0e04",
+ "categories": [
+  "travel"
+ ],
+ "icons": [
+  {
+   "src": "/images/app/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/images/app/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/images/app/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Guides",
+   "url": "/?ref=app#/blog",
+   "icons": [
+    {
+     "src": "/images/app/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Karte",
+   "url": "/?ref=app#/momente",
+   "icons": [
+    {
+     "src": "/images/app/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ]
+}
