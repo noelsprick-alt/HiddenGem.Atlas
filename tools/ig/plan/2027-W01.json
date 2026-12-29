@@ -1,0 +1,664 @@
+{
+ "week": "2027-W01",
+ "theme": "Belgium by train",
+ "posts": [
+  {
+   "id": "2027-01-01_swaps",
+   "date": "2027-01-01",
+   "style": "ed",
+   "label": "Travel 2027",
+   "trigger": "COMMENT",
+   "scenes": [
+    {
+     "kind": "hook",
+     "dur": 2.6,
+     "bg": "V:cala-marmols@0.2",
+     "title": "In 2027, stop booking the *obvious.*",
+     "sub": "4 swaps I’d make every time.",
+     "shade": "both"
+    },
+    {
+     "kind": "swap",
+     "n": 1,
+     "dur": 3.0,
+     "bg": "P:gent-graslei",
+     "focus": [
+      0.35,
+      0.5
+     ],
+     "old": "Bruges",
+     "title": "*Ghent.*",
+     "sub": "Same canals. A real city that stays awake after dinner."
+    },
+    {
+     "kind": "swap",
+     "n": 2,
+     "dur": 3.0,
+     "bg": "V:pula-arena-nacht@0",
+     "old": "The Colosseum",
+     "title": "*Pula.*",
+     "sub": "A Roman arena in Croatia. You walk around inside it freely.",
+     "grade": {
+      "lift": 0.16
+     }
+    },
+    {
+     "kind": "swap",
+     "n": 3,
+     "dur": 3.0,
+     "bg": "V:cala-marmols@1.7",
+     "old": "The party strip",
+     "title": "*Cala Màrmols.*",
+     "size": 132,
+     "tagb": 760,
+     "sub": "No road, no kiosk. 1 to 2 hours on foot, each way.",
+     "speed": 0.55
+    },
+    {
+     "kind": "swap",
+     "n": 4,
+     "dur": 3.0,
+     "bg": "V:lungau-grat@0",
+     "old": "Hallstatt",
+     "title": "*Lungau.*",
+     "sub": "Austria’s quiet side. Ridges, huts and cold lakes."
+    },
+    {
+     "kind": "cta",
+     "dur": 2.8,
+     "bg": "V:cala-almunia@0",
+     "title": "Which obvious trip is on *your* list?",
+     "ask": "Comment it. I’ll send a swap.",
+     "size": 128
+    }
+   ],
+   "cover": {
+    "bg": "V:cala-marmols@1.6",
+    "y": 330
+   }
+  },
+  {
+   "id": "2027-01-04_ghent-guide",
+   "date": "2027-01-04",
+   "style": "guide",
+   "banner": "Comment <b>“GHENT”</b> for the <b>FREE</b> guide",
+   "keyword": "GHENT",
+   "trigger": "COMMENT",
+   "scenes": [
+    {
+     "kind": "hook",
+     "dur": 2.7,
+     "bg": "V:gent-korenmarkt@0",
+     "title": "Don’t visit Ghent without knowing THIS first",
+     "sub": "Number 5 costs you a shoe.",
+     "size": 112
+    },
+    {
+     "kind": "spot",
+     "n": 1,
+     "dur": 2.5,
+     "bg": "P:gent-graslei",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "title": "The old harbour",
+     "sub": "Graslei. Medieval guild houses right on the water. Free."
+    },
+    {
+     "kind": "spot",
+     "n": 2,
+     "dur": 2.5,
+     "bg": "P:gent-nacht-tram",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "title": "One bridge, three towers",
+     "sub": "St Michael’s Bridge. After dark all three light up.",
+     "grade": {
+      "lift": 0.6
+     }
+    },
+    {
+     "kind": "spot",
+     "n": 3,
+     "dur": 2.5,
+     "bg": "P:gent-graffiti-gasse",
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "title": "A legal graffiti lane",
+     "sub": "Werregarenstraatje looks different almost every week."
+    },
+    {
+     "kind": "spot",
+     "n": 4,
+     "dur": 2.5,
+     "bg": "P:gent-rathaus",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "title": "One town hall, two faces",
+     "sub": "Gothic on one street, Renaissance on the other."
+    },
+    {
+     "kind": "spot",
+     "n": 5,
+     "dur": 3.0,
+     "bg": "P:gent-abend",
+     "focus": [
+      0.6,
+      0.6
+     ],
+     "title": "1.5 litres in a boot",
+     "sub": "Dulle Griet. Your shoe hangs from the ceiling as deposit.",
+     "grade": {
+      "lift": 0.18
+     }
+    },
+    {
+     "kind": "cta",
+     "dur": 3.2,
+     "bg": "V:gent-korenmarkt@1",
+     "city": "GHENT",
+     "flag": "🇧🇪",
+     "info": "20 spots · 11 free things\nHidden gems · Save to Google Maps",
+     "ask": "Comment “GHENT”",
+     "size": 232
+    }
+   ],
+   "cover": {
+    "bg": "V:gent-strassenmusik@1",
+    "y": 380
+   }
+  },
+  {
+   "id": "2027-01-06_brussels-hype",
+   "date": "2027-01-06",
+   "style": "ed",
+   "label": "Hype check",
+   "trigger": "SAVE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "dur": 2.6,
+     "bg": "P:bruessel-manneken-pis",
+     "focus": [
+      0.95,
+      0.5
+     ],
+     "title": "Is Brussels *worth* the hype?",
+     "sub": "5 stops. One honest word each.",
+     "size": 138
+    },
+    {
+     "kind": "spot",
+     "n": "Manneken Pis",
+     "dur": 2.5,
+     "bg": "P:bruessel-manneken-pis",
+     "focus": [
+      0.55,
+      0.2
+     ],
+     "zoom": [
+      1.5,
+      1.62
+     ],
+     "title": "*Overhyped.*",
+     "sub": "Smaller than you expect. Two minutes, then walk on."
+    },
+    {
+     "kind": "spot",
+     "n": "Atomium",
+     "dur": 2.5,
+     "bg": "P:bruessel-atomium",
+     "focus": [
+      0.55,
+      0.3
+     ],
+     "title": "*Worth it.*",
+     "sub": "Built for Expo 1958. Expect a queue at the lift."
+    },
+    {
+     "kind": "spot",
+     "n": "Grand-Place",
+     "dur": 2.5,
+     "bg": "P:bruessel-grand-place-nacht",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": [
+      1.12,
+      1.2
+     ],
+     "title": "Worth it *twice.*",
+     "sub": "Once by day. Once lit up at night.",
+     "grade": {
+      "lift": 0.45
+     }
+    },
+    {
+     "kind": "spot",
+     "n": "Marolles",
+     "dur": 2.5,
+     "bg": "P:bruessel-marolles-wandbild",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "title": "*Underrated.*",
+     "sub": "A flea market and murals away from the postcard centre."
+    },
+    {
+     "kind": "spot",
+     "n": "Sablon",
+     "dur": 2.5,
+     "bg": "P:bruessel-sablon-cafes",
+     "focus": [
+      0.55,
+      0.5
+     ],
+     "title": "*Underrated.*",
+     "sub": "Pralines, antiques and a slower pace."
+    },
+    {
+     "kind": "cta",
+     "dur": 2.8,
+     "bg": "P:bruessel-sablon-terrasse",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "title": "4 yes.\n*1 skip.*",
+     "icon": "🔖",
+     "ask": "Save it for your weekend",
+     "size": 170
+    }
+   ],
+   "cover": {
+    "y": 330,
+    "focus": [
+     1,
+     0.5
+    ]
+   }
+  },
+  {
+   "id": "2027-01-08_ghent-graffiti",
+   "date": "2027-01-08",
+   "style": "ed",
+   "label": "Ghent, Belgium",
+   "trigger": "COMMENT",
+   "scenes": [
+    {
+     "kind": "think",
+     "dur": 4.4,
+     "snap": 1.9,
+     "bg": "P:gent-streetart",
+     "focus": [
+      0.35,
+      0.55
+     ],
+     "old": "“That’s *vandalism.*”",
+     "title": "It’s the most *legal* wall in Ghent.",
+     "size": 128
+    },
+    {
+     "kind": "spot",
+     "n": "Werregarenstraatje",
+     "dur": 2.8,
+     "bg": "P:gent-graffiti-gasse",
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "title": "Repainted *non-stop.*",
+     "sub": "The walls look different almost every week."
+    },
+    {
+     "kind": "spot",
+     "dur": 2.8,
+     "bg": "P:gent-graffiti-wand",
+     "focus": [
+      0.14,
+      0.5
+     ],
+     "title": "This one is *probably gone.*",
+     "sub": "I took this in January 2026."
+    },
+    {
+     "kind": "cta",
+     "dur": 2.8,
+     "bg": "P:gent-streetart",
+     "focus": [
+      0.35,
+      0.55
+     ],
+     "zoom": [
+      1.25,
+      1.15
+     ],
+     "label": "One word only",
+     "title": "Art or *vandalism?*",
+     "ask": "Comment your answer",
+     "size": 150
+    }
+   ],
+   "cover": {
+    "title": "The most *legal* wall in Ghent",
+    "bg": "P:gent-streetart",
+    "focus": [
+     0.35,
+     0.55
+    ],
+    "y": 330,
+    "size": 136
+   }
+  },
+  {
+   "id": "2027-01-10_three-cities",
+   "date": "2027-01-10",
+   "style": "ed",
+   "label": "Weekend plan",
+   "trigger": "SHARE",
+   "scenes": [
+    {
+     "kind": "hook",
+     "dur": 2.6,
+     "bg": "P:antwerpen-grote-markt",
+     "focus": [
+      0.42,
+      0.5
+     ],
+     "title": "3 cities.\n1 weekend.\n*0 cars.*",
+     "sub": "You need this and one friend.",
+     "size": 140
+    },
+    {
+     "kind": "spot",
+     "n": "Friday night",
+     "dur": 2.8,
+     "bg": "V:gent-giebelhaeuser@0",
+     "title": "*Ghent*",
+     "size": 170,
+     "tagb": 800,
+     "sub": "Walk the quays when the lights come on.",
+     "grade": {
+      "lift": 0.3
+     }
+    },
+    {
+     "kind": "spot",
+     "n": "Saturday",
+     "dur": 2.8,
+     "bg": "P:antwerpen-grote-markt",
+     "focus": [
+      0.2,
+      0.3
+     ],
+     "zoom": [
+      1.2,
+      1.3
+     ],
+     "title": "*Antwerp*",
+     "size": 170,
+     "tagb": 800,
+     "sub": "MAS rooftop at sunset. 360° view, free."
+    },
+    {
+     "kind": "spot",
+     "n": "Sunday",
+     "dur": 2.8,
+     "bg": "P:bruessel-atomium-brunnen",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "title": "*Brussels*",
+     "size": 170,
+     "tagb": 800,
+     "sub": "Marolles flea market, then waffles."
+    },
+    {
+     "kind": "spot",
+     "n": "The trick",
+     "dur": 2.8,
+     "bg": "P:gent-waffel",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "title": "About *1 hour* by train",
+     "sub": "That’s Brussels to Ghent, and Brussels to Antwerp."
+    },
+    {
+     "kind": "cta",
+     "dur": 2.8,
+     "bg": "P:gent-aperol",
+     "focus": [
+      0.55,
+      0.5
+     ],
+     "title": "Who’s coming *with you?*",
+     "icon": "✈️",
+     "ask": "Send it to them",
+     "size": 146
+    }
+   ],
+   "cover": {
+    "y": 330
+   }
+  }
+ ],
+ "stories": [
+  {
+   "id": "2026-12-30_trend-radar",
+   "label": "Travel trend radar",
+   "title": "Gen Z wants wellness trips. *Without the spa.*",
+   "sub": "From this week’s travel news. Real trend or just hype?",
+   "bg": "V:lungau-gipfelkreuz@0.5",
+   "size": 138,
+   "suby": 820,
+   "sticker": "Umfrage: Real / Hype · Link",
+   "link": "https://hiddengematlas.com/?lang=en#/trends"
+  },
+  {
+   "id": "2026-12-31_matcher",
+   "label": "2 minutes, 4 questions",
+   "title": "Which hidden gem is *your* 2027?",
+   "sub": "Answer honestly. You get one place, not fifty.",
+   "bg": "P:pula-sonnenuntergang",
+   "suby": 820,
+   "sticker": "Link",
+   "link": "https://hiddengematlas.com/?lang=en#/gem-matcher"
+  },
+  {
+   "id": "2027-01-01_planner",
+   "label": "New on the site",
+   "title": "Plan your first trip of 2027 *today.*",
+   "sub": "Several cities, real dates, your budget. One free plan.",
+   "bg": "P:krabi-treppe",
+   "suby": 820,
+   "sticker": "Link",
+   "link": "https://hiddengematlas.com/?lang=en#/planer",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "id": "2027-01-02_gem-or-must-see",
+   "title": "Pula.\nPick *one.*",
+   "tiles": [
+    {
+     "bg": "P:pula-arena",
+     "label": "Must-see",
+     "title": "The Roman arena",
+     "focus": [
+      0.35,
+      0.6
+     ]
+    },
+    {
+     "bg": "P:pula-klosterhof",
+     "label": "Hidden gem",
+     "title": "The quiet cloister"
+    }
+   ],
+   "sticker": "Umfrage: Must-see / Hidden gem (mittig auf die Linie)",
+   "link": "https://hiddengematlas.com/?lang=en#/momente"
+  },
+  {
+   "id": "2027-01-03_captains-log",
+   "label": "Captain’s log, entry 1",
+   "title": "This year I’m learning to *steer the boat.*",
+   "sub": "I’m doing my boat licence. What should I know before day one?",
+   "bg": "P:pula-fischerboot",
+   "size": 138,
+   "suby": 800,
+   "sticker": "Fragen-Sticker: Tell me",
+   "link": ""
+  },
+  {
+   "id": "2027-01-04_passport",
+   "label": "The passport game",
+   "title": "How many countries can *you* stamp?",
+   "sub": "Collect every place you’ve been. Free, no sign-up.",
+   "bg": "P:budapest-kettenbruecke-nacht",
+   "suby": 820,
+   "sticker": "Link · Fragen-Sticker: My number",
+   "link": "https://hiddengematlas.com/?lang=en#/reisepass",
+   "grade": {
+    "lift": 0.25
+   }
+  },
+  {
+   "id": "2027-01-05_quiz-a",
+   "label": "Tuesday travel quiz",
+   "title": "1.5 litres of beer. What’s the *deposit?*",
+   "sub": "A real rule in a pub in Ghent. Yesterday’s reel gave it away.",
+   "bg": "P:gent-weinbar",
+   "size": 142,
+   "suby": 820,
+   "sticker": "Quiz: Your ID / One shoe ✓ / 50 euros",
+   "link": ""
+  },
+  {
+   "id": "2027-01-05_quiz-b",
+   "label": "The answer",
+   "title": "*One shoe.*",
+   "sub": "At Dulle Griet the beer comes in a boot-shaped glass. Your shoe hangs from the ceiling until the glass is back.",
+   "bg": "P:gent-abend",
+   "size": 190,
+   "suby": 560,
+   "sticker": "Link: 12,000+ more questions",
+   "link": "https://hiddengematlas.com/quiz/",
+   "grade": {
+    "lift": 0.15
+   }
+  },
+  {
+   "id": "2027-01-06_trend-radar",
+   "label": "Travel trend radar",
+   "title": "Travel gets *pricier* in 2027.",
+   "sub": "What do you do: travel less, or travel smarter?",
+   "bg": "P:prag-kleinseite-tram",
+   "suby": 820,
+   "sticker": "Umfrage: Less / Smarter · Link",
+   "link": "https://hiddengematlas.com/?lang=en#/trends"
+  },
+  {
+   "id": "2027-01-07_matcher",
+   "title": "Pick *one.*",
+   "size": 110,
+   "tiles": [
+    {
+     "bg": "P:gent-graslei",
+     "label": "A",
+     "title": "City",
+     "ty": 420,
+     "focus": [
+      0.5,
+      0.15
+     ]
+    },
+    {
+     "bg": "P:mallorca-bucht",
+     "label": "B",
+     "title": "Coast",
+     "ty": 420,
+     "focus": [
+      0.5,
+      0.25
+     ]
+    },
+    {
+     "bg": "V:lungau-gipfelkreuz@0.5",
+     "label": "C",
+     "title": "Mountains",
+     "ty": 330,
+     "focus": [
+      0.5,
+      0.75
+     ]
+    }
+   ],
+   "sticker": "Umfrage: City / Coast / Mountains · Link",
+   "link": "https://hiddengematlas.com/?lang=en#/gem-matcher"
+  },
+  {
+   "id": "2027-01-08_planner",
+   "label": "It’s Friday, 5 pm",
+   "title": "3 cities.\n3 days.\n*1 tap.*",
+   "sub": "Ghent, Antwerp, Brussels. The route is ready in the planner.",
+   "bg": "P:antwerpen-grote-markt",
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "size": 150,
+   "suby": 840,
+   "sticker": "Link",
+   "link": "https://hiddengematlas.com/?lang=en#/planer"
+  },
+  {
+   "id": "2027-01-09_gem-or-must-see",
+   "title": "Brussels.\nPick *one.*",
+   "tiles": [
+    {
+     "bg": "P:bruessel-grand-place-nacht",
+     "label": "Must-see",
+     "title": "Grand-Place at night",
+     "grade": {
+      "lift": 0.5
+     }
+    },
+    {
+     "bg": "P:bruessel-marolles-wandbild",
+     "label": "Hidden gem",
+     "title": "The Marolles",
+     "focus": [
+      0.6,
+      0.35
+     ]
+    }
+   ],
+   "sticker": "Umfrage: Must-see / Hidden gem (mittig auf die Linie)",
+   "link": "https://hiddengematlas.com/g/brussels/"
+  },
+  {
+   "id": "2027-01-10_ski",
+   "label": "January plan",
+   "title": "Ski holiday. *Skis or snowboard?*",
+   "sub": "One vote each. I’ll share the result.",
+   "bg": "V:lungau-grat@0",
+   "suby": 820,
+   "sticker": "Umfrage: Skis / Snowboard",
+   "link": ""
+  }
+ ]
+}

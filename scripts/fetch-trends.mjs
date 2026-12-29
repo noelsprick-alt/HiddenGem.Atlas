@@ -8,10 +8,13 @@ const MAX_ITEMS = 30;
 const FEEDS = [
   {url: 'https://www.travelbook.de/feed', src: 'TRAVELBOOK', cat: 'Reise', cat_en: 'Travel', lang: 'de'},
   {url: 'https://www.tourismuszukunft.de/feed/', src: 'Tourismuszukunft', cat: 'Trends', cat_en: 'Trends', lang: 'de'},
-  {url: 'https://skift.com/feed/', src: 'Skift', cat: 'International', cat_en: 'International', lang: 'en'}
+  {url: 'https://skift.com/feed/', src: 'Skift', cat: 'International', cat_en: 'International', lang: 'en'},
+  {url: 'https://www.theguardian.com/uk/travel/rss', src: 'The Guardian', cat: 'Reise', cat_en: 'Travel', lang: 'en'},
+  {url: 'https://www.euronews.com/rss?level=theme&name=travel', src: 'Euronews Travel', cat: 'Reise', cat_en: 'Travel', lang: 'en'}
 ];
-const KW = ['trend', 'hidden', 'geheimtipp', 'overtourism', 'slow travel', 'nachhaltig', 'insider', 'vietnam', 'albanien', 'albania', 'slowenien', 'slovenia', 'japan', 'balkan', 'reisetrend', 'visum', 'visa'];
-const BL = ['gewinnspiel', 'anzeige', 'sponsored', 'advertorial'];
+const KW = ['trend', 'hidden', 'geheimtipp', 'overtourism', 'slow travel', 'nachhaltig', 'insider', 'vietnam', 'albanien', 'albania', 'slowenien', 'slovenia', 'japan', 'balkan', 'reisetrend', 'visum', 'visa', 'nachtzug', 'night train', 'sleeper train', 'interrail', 'etias', 'tourist tax', 'touristensteuer', 'less crowded', 'underrated', 'unterschätzt', 'off-season', 'nebensaison', 'new route', 'neue strecke', 'cheapest', 'günstigste', 'malaysia', 'thailand', 'croatia', 'kroatien', 'greek island', 'griechische insel', 'mallorca', 'belgium', 'belgien', 'prague', 'budapest'];
+// Raus: Werbung, Branchen-Veranstaltungen und reine B2B-Themen
+const BL = ['gewinnspiel', 'anzeige', 'sponsored', 'advertorial', 'megatrends l.a', 'megatrends nyc', 'megatrends london', 'skiftflix', 'now streaming', 'ota momentum', 'room nights', 'earnings call'];
 
 const decode = s => s.replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16))).replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const strip = s => decode(s.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, ' ')).replace(/[–—]/g, '-').replace(/\s+/g, ' ').trim();
@@ -62,7 +65,7 @@ let items = [...byId.values()].map(x => {
   if (!x.lang) x.lang = 'de';
   if (!x.cat_en) x.cat_en = ({Reise: 'Travel'})[x.cat] || x.cat;
   return x;
-}).filter(x => ageDays(x.date) <= MAX_AGE_DAYS);
+}).filter(x => ageDays(x.date) <= MAX_AGE_DAYS && !BL.some(b => ((x.title_en || '') + ' ' + (x.title || '') + ' ' + (x.desc_en || '') + ' ' + (x.desc || '')).toLowerCase().includes(b)));
 const removed = byId.size - items.length;
 items.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
 items = items.slice(0, MAX_ITEMS);
