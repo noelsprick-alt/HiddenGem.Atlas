@@ -1,9 +1,23 @@
 {
-  "updated": "28.12.2026",
-  "generated": "2026-12-28T13:58:58.713Z",
+  "updated": "29.12.2026",
+  "generated": "2026-12-29T13:23:08.061Z",
   "maxAgeDays": 14,
-  "count": 6,
+  "count": 7,
   "items": [
+    {
+      "id": "auto-gen-z-has-a-different-take-on-wellness-and-it-",
+      "cat": "International",
+      "cat_en": "International",
+      "verdict": "watch",
+      "lang": "en",
+      "date": "2026-12-29",
+      "src": "Skift",
+      "url": "https://skift.com/2026/12/29/gen-z-has-a-different-take-on-wellness-and-it-doesnt-include-a-spa/",
+      "title_en": "Gen Z Has a Different Take on Wellness - And It Doesn’t Include a Spa",
+      "desc_en": "Wellness travel is no new trend: destinations, accommodations and tour operators have long been building products and services around relaxation and quiet restoration. But younger travelers are taking this trend in a new direction, ...",
+      "title": "Die Generation Z hat eine andere Sicht auf Wellness - und dazu gehört kein Spa",
+      "desc": "Wellnessreisen sind kein neuer Trend: Reiseziele, Unterkünfte und Reiseveranstalter entwickeln seit langem Produkte und Dienstleistungen rund um Entspannung und ruhige Erholung. Aber jüngere Reisende gehen diesen Trend in eine neue Richtung, ..."
+    },
     {
       "id": "auto-skift-megatrends-l-a-2027-the-premiere-lands-a",
       "cat": "International",
