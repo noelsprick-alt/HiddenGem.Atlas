@@ -288,15 +288,15 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem
 .qopts{display:grid;grid-template-columns:1fr 1fr;gap:10px;flex:1}
 .qopt{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:1rem 1.1rem;cursor:pointer;transition:all .2s;text-align:left;font-family:'DM Sans',sans-serif;color:var(--text2)}
 .qopt:hover{border-color:var(--gold-dim);color:var(--text);background:var(--bg3)}
-.qopt.correct{border-color:#4ade80;color:#4ade80;background:rgba(74,222,128,.08)}
-.qopt.wrong{border-color:#f87171;color:#f87171;background:rgba(248,113,113,.08)}
+.qopt.correct{border-color:#15803d;color:#14532d;background:#dcfce7;font-weight:600}
+.qopt.wrong{border-color:#b91c1c;color:#7f1d1d;background:#fee2e2}
 .qopt-f{font-size:20px;display:block;margin-bottom:5px}
 .qopt-t{font-size:13px;line-height:1.3;font-weight:500}
 .qopt-h{font-size:11px;color:var(--text3);margin-top:2px}
-.qfb{margin-top:1.5rem;padding:1rem 1.2rem;border-radius:var(--r);font-size:13px;line-height:1.6;display:none}
+.qfb{margin-top:1.5rem;padding:1rem 1.2rem;border-radius:var(--r);font-size:15px;line-height:1.6;display:none}
 .qfb.show{display:block}
-.qfb.ok{background:rgba(74,222,128,.08);border:1px solid rgba(74,222,128,.2);color:#4ade80}
-.qfb.nok{background:rgba(248,113,113,.08);border:1px solid rgba(248,113,113,.2);color:#f87171}
+.qfb.ok{background:#f0fdf4;border:1px solid #86efac;color:#14532d}
+.qfb.nok{background:#fef2f2;border:1px solid #fca5a5;color:#7f1d1d}
 .qnav{display:flex;justify-content:space-between;align-items:center;margin-top:1.5rem}
 .q-sc-b{font-size:12px;color:var(--gold);background:var(--gold-light);border:1px solid var(--gold-dim);padding:5px 14px;border-radius:20px}
 .qresult{text-align:center;padding:2rem;display:none}
@@ -2269,6 +2269,34 @@ body.sr-lock{overflow:hidden}
 .pl-place-links a:hover{text-decoration:underline}
 .pl-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:.3rem}
 .pl-disc{font-size:10.5px;color:rgba(247,236,216,.45);line-height:1.6;margin-top:.3rem}
+/* ── v14: Reiseplaner 2 ── */
+.pl-row .pl-l{display:block;font-size:10.5px;letter-spacing:1.3px;text-transform:uppercase;color:rgba(247,236,216,.62);margin-bottom:7px;font-weight:600}
+.pl-row input[type=date],.pl-row input[type=text]{width:100%;background:rgba(10,8,4,.5);border:1px solid rgba(255,255,255,.2);border-radius:var(--r);padding:11px 12px;font-size:13.5px;font-family:'DM Sans',sans-serif;color:#fdf8f0;outline:none;box-sizing:border-box;min-height:44px;color-scheme:dark;-webkit-appearance:none;appearance:none}
+.pl-row input::placeholder{color:rgba(247,236,216,.42)}
+.pl-two{display:grid;grid-template-columns:1fr 1fr;gap:12px 10px}.pl-two>div{min-width:0}
+.pl-tpls{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -1.5rem;padding:0 1.5rem 4px;scroll-snap-type:x proximity}.pl-tpls::-webkit-scrollbar{display:none}
+.pl-tpl{flex:0 0 132px;scroll-snap-align:start;scroll-margin-left:1.5rem;text-align:left;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:var(--r);padding:11px 12px;color:#fdf8f0;font:600 12.5px/1.35 'DM Sans',sans-serif;cursor:pointer}
+.pl-tpl:hover{border-color:var(--gold)}.pl-tpl span{display:block;font-size:20px;margin-bottom:5px}.pl-tpl small{display:block;font-weight:500;font-size:11px;color:rgba(247,236,216,.62);margin-top:4px}
+.pl-stop{background:rgba(10,8,4,.32);border:1px solid rgba(255,255,255,.13);border-radius:var(--r);padding:8px;margin-bottom:8px}
+.pl-stop-r{display:flex;align-items:center;gap:8px;margin-top:8px}.pl-stop-r b{font-size:13px;font-weight:600;color:#fdf8f0;min-width:58px;text-align:center}.pl-sp{flex:1}
+.plx-ic{width:40px;height:40px;flex:none;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:10px;color:#fdf8f0;font-size:16px;cursor:pointer;font-family:'DM Sans',sans-serif}.plx-ic:hover{border-color:var(--gold)}
+.plx-add{width:100%;min-height:44px;background:none;border:1px dashed rgba(255,255,255,.3);border-radius:var(--r);color:var(--gold2,var(--gold));font:600 13px 'DM Sans',sans-serif;cursor:pointer}.plx-add:hover{border-color:var(--gold)}.plx-add.sm{min-height:38px;font-size:12px;margin-top:.5rem}
+.pl-savedbox{margin:1.2rem 0 0}.pl-saved{display:flex;gap:8px;margin-bottom:6px}.pl-saved>button:first-child{flex:1;min-width:0;text-align:left;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:10px 12px;color:#fdf8f0;font:500 12.5px/1.35 'DM Sans',sans-serif;cursor:pointer}
+.pl-res-city{line-height:1.12}.pl-res-city i{font-style:normal;color:var(--gold);font-size:.7em}
+.pl-pto{display:inline-block;margin-top:.7rem;background:rgba(201,122,42,.2);border:1px solid rgba(201,122,42,.5);border-radius:100px;padding:6px 14px;font-size:12.5px;font-weight:600;color:#fdf8f0}
+.pl-result .btn-o{color:#fdf8f0;border-color:rgba(255,255,255,.3)}
+.pl-leg{padding:.7rem 0;border-top:1px solid rgba(255,255,255,.1)}.pl-leg:first-of-type{border-top:none;padding-top:0}.pl-leg-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;margin-bottom:.55rem;font-size:13.5px;color:#fdf8f0}.pl-leg-h span{font-size:12px;color:rgba(247,236,216,.62)}
+.pl-book small{font-size:10px;font-weight:600;opacity:.75;border:1px solid currentColor;border-radius:4px;padding:0 4px}button.pl-book{font-family:'DM Sans',sans-serif;cursor:pointer}
+.pl-cost div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;font-size:13px;color:rgba(247,236,216,.85);border-top:1px solid rgba(255,255,255,.08)}.pl-cost div:first-child{border-top:none}.pl-cost .sum{font-size:15px;color:#fdf8f0;font-weight:700}
+.pl-ev{padding:.5rem 0}.pl-ev b{display:block;font-size:14px;color:#fdf8f0}.pl-ev span{font-size:12px;color:rgba(247,236,216,.65)}
+.pl-city-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px}.pl-city-h h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:28px;color:#fdf8f0;line-height:1.15}.pl-city-h span{font-size:12.5px;color:rgba(247,236,216,.65)}
+.pl-city>.pl-tip,.pl-city>.pl-book-row,.pl-city>.pl-days{margin-top:.9rem}
+summary.pl-day-h{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;margin:0;cursor:pointer;list-style:none}summary.pl-day-h::-webkit-details-marker{display:none}summary.pl-day-h:after{content:'+';font-size:22px;font-weight:400;line-height:1;flex:none}.pl-day[open]>summary.pl-day-h:after{content:'−'}.pl-day-h small{display:block;margin-top:3px;font-size:12px;font-weight:500;letter-spacing:0;text-transform:none;color:rgba(247,236,216,.62);line-height:1.4}.pl-day[open] .pl-day-h small{display:none}.pl-dayroute{display:block;padding:9px 12px;margin:.2rem 0 .3rem;border-radius:10px;background:rgba(201,122,42,.16);color:var(--gold2,var(--gold));text-decoration:none;font-size:12.5px;font-weight:600}
+.pl-place-links{flex-wrap:wrap;gap:4px 14px}.pl-place-links button{background:none;border:none;padding:6px 0;color:rgba(247,236,216,.7);font:600 11.5px 'DM Sans',sans-serif;cursor:pointer}.pl-place-links a{padding:6px 0;font-size:11.5px}.pl-place-links button:hover{color:#fdf8f0}
+.pl-todo label{display:flex;align-items:flex-start;gap:11px;padding:10px 0;border-top:1px solid rgba(255,255,255,.08);font-size:13px;line-height:1.5;color:rgba(247,236,216,.9);cursor:pointer}.pl-todo label:first-child{border-top:none}.pl-todo input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--gold)}.pl-todo span{flex:1}.pl-todo em{font-style:normal;font-size:12px;font-weight:600;color:var(--gold2,var(--gold));white-space:nowrap}.pl-todo a{color:var(--gold2,var(--gold))}.pl-todo input:checked+span{opacity:.5;text-decoration:line-through}
+.pl-grid>*{min-width:0}
+@media(max-width:820px){.pl-grid{grid-template-columns:minmax(0,1fr)!important}.pl-row select,.pl-row input[type=number],.pl-row input[type=date],.pl-row input[type=text]{font-size:16px}.pl-days{grid-template-columns:1fr}.pl-actions>button{flex:1 1 44%}}
+@media print{.pl-actions,.plx-add,.pl-dayroute,.pl-place-links,.pl-book-row,.pl-code{display:none!important}.pl-result *{color:#222!important}.pl-days{display:block}.pl-day{break-inside:avoid;margin-bottom:8px}}
 @media(max-width:820px){.pl-sec{padding:2.5rem 1.25rem}.pl-grid{grid-template-columns:1fr}.pl-form{position:static}.pl-head h2{font-size:29px}}
 @media print{.nav,.nav-mobile,.nav-mobile-menu,footer,#crumb,.pl-form,.pl-head,.next-sec{display:none!important}.pl-sec{background:#fff}.pl-block,.pl-day{border-color:#ccc}.pl-res-city,.pl-place-t,.pl-block-h{color:#111!important}.pl-place-s,.pl-note,.pl-res-meta{color:#333!important}}
 
@@ -2948,11 +2976,11 @@ body.menu-open #app-tabbar{display:none}
     <div class="pl-head">
       <div class="sec-lbl" style="color:var(--gold)" data-i18n="pl_lbl">🧭 Reiseplaner</div>
       <h2 data-i18n="pl_h2">Plane deine <em>ganze Reise.</em></h2>
-      <p class="pl-sub" data-i18n="pl_sub">Wähle ein Ziel, sag mir wie du reist - und ich baue dir einen kompletten Plan: Anreise, Unterkunft, Touren und eine Tag-für-Tag-Route aus meinen persönlich besuchten Orten. Individuell auf dich zugeschnitten.</p>
+      <p class="pl-sub" data-i18n="pl_sub">Eine Stadt oder eine ganze Rundreise: Du sagst mir Ziele, Datum und Budget, ich baue dir den Plan. Tage nach Lage sortiert, mit Karte, Kosten, Urlaubstagen und Checkliste. Kostenlos und ohne Anmeldung.</p>
     </div>
     <div class="pl-grid">
       <div class="pl-form" id="pl-form"></div>
-      <div class="pl-out" id="pl-out"><div class="pl-empty" data-i18n="pl_placeholder">Wähle links dein Ziel und deine Interessen - dein persönlicher Reiseplan erscheint hier.</div></div>
+      <div class="pl-out" id="pl-out"><div class="pl-empty" data-i18n="pl_placeholder">Wähle eine fertige Route oder stell dir deine Reise selbst zusammen. Dein Plan erscheint hier.</div></div>
     </div>
   </div>
 </section>
@@ -4318,7 +4346,7 @@ const I18N = {
 "pl_activities":["Aktivitäten & Touren","Activities & tours"],
 "pl_day":["Tag {n}","Day {n}"],
 "pl_days":["Wie viele Tage?","How many days?"],
-"pl_dest":["Wohin geht's?","Where to?"],
+"pl_dest":["Deine Stationen","Your stops"],
 "pl_disclaimer":["Affiliate-Links (Omio, GetYourGuide) - für dich ohne Mehrkosten. Hotel- & Flug-Links sind neutrale, ehrliche Empfehlungen.","Affiliate links (Omio, GetYourGuide) - at no extra cost to you. Hotel & flight links are neutral, honest recommendations."],
 "pl_flights":["Flüge suchen","Search flights"],
 "pl_gems_here":["Meine Hidden Gems hier","My hidden gems here"],
@@ -4330,11 +4358,62 @@ const I18N = {
 "pl_lbl":["🧭 Reiseplaner","🧭 Trip planner"],
 "pl_map":["Alle Orte auf der Karte","All places on the map"],
 "pl_none":["Für dieses Ziel und deine Auswahl habe ich gerade keine Orte - probier andere Interessen oder ein anderes Ziel.","I have no places for this destination and selection right now - try other interests or another destination."],
+"pl_tpl":["Fertige Routen","Ready-made routes"],
+"pl_stop_n":["Station {n}","Stop {n}"],
+"pl_add":["Station hinzufügen","Add a stop"],
+"pl_less":["Ein Tag weniger","One day less"],
+"pl_more":["Ein Tag mehr","One day more"],
+"pl_up":["Nach oben","Move up"],
+"pl_del":["Entfernen","Remove"],
+"pl_day1":["1 Tag","1 day"],
+"pl_start":["Abreise","Departure"],
+"pl_ppl":["Personen","Travellers"],
+"pl_from":["Startort","Starting from"],
+"pl_from_ph":["z. B. Köln","e.g. London"],
+"pl_budget":["Budget / Tag","Budget / day"],
+"pl_budget_ph":["€ pro Person","€ per person"],
+"pl_saved":["Gespeicherte Reisen","Saved trips"],
+"pl_save":["Speichern","Save"],
+"pl_saved_ok":["Gespeichert. Du findest die Reise unter dem Formular.","Saved. You’ll find the trip below the form."],
+"pl_share":["Plan teilen","Share plan"],
+"pl_copied":["Link kopiert ✓","Link copied ✓"],
+"pl_ics":["In den Kalender","Add to calendar"],
+"pl_pto":["{n} Urlaubstage nötig (Feiertage nicht abgezogen)","{n} vacation days needed (public holidays not deducted)"],
+"pl_pto1":["1 Urlaubstag nötig (Feiertage nicht abgezogen)","1 vacation day needed (public holidays not deducted)"],
+"pl_ad":["Anzeige","Ad"],
+"pl_home":["Zuhause","Home"],
+"pl_air":["ca. {n} km Luftlinie","about {n} km as the crow flies"],
+"pl_conn":["Verbindung suchen","Find a connection"],
+"pl_cost":["Kosten vor Ort","Costs on the ground"],
+"pl_cost_pp":["Pro Person","Per person"],
+"pl_cost_all":["Für {n} Personen","For {n} travellers"],
+"pl_cost_note":["Richtwerte für Unterkunft, Essen, Transport und Aktivitäten. Ohne Anreise.","Rough values for stay, food, transport and activities. Getting there not included."],
+"pl_cost_miss":["Für Städte mit „–“ habe ich keine Richtwerte. Trag oben dein Budget pro Tag ein, dann rechne ich alles durch.","I have no reference values for cities marked “–”. Enter your daily budget above and I’ll calculate the rest."],
+"pl_cost_own":["Gerechnet mit deinem Budget pro Tag. Ohne Anreise.","Based on your own daily budget. Getting there not included."],
+"pl_events":["Während deiner Reise","During your trip"],
+"pl_guide":["Stadt-Guide","City guide"],
+"pl_swap":["Tauschen","Swap"],
+"pl_drop":["Entfernen","Remove"],
+"pl_addplace":["Ort hinzufügen","Add a place"],
+"pl_free":["Freier Tag: treiben lassen oder Ausflug machen.","Free day: drift around or take a day trip."],
+"pl_km":["ca. {n} km","about {n} km"],
+"pl_dayroute":["Tagesroute öffnen","Open day route"],
+"pl_todo":["Vor der Abreise","Before you leave"],
+"pl_by":["bis {d}","by {d}"],
+"pl_now":["jetzt","now"],
+"pl_pack_link":["Zur Packliste →","Packing list →"],
+"pl_td_doc":["Ausweis oder Reisepass gültig? Einreiseregeln für dein Ziel beim Auswärtigen Amt prüfen.","ID or passport valid? Check the official entry rules for your nationality."],
+"pl_td_go":["Anreise buchen","Book your way there"],
+"pl_td_bed":["Unterkünfte buchen, möglichst stornierbar","Book your stays, ideally with free cancellation"],
+"pl_td_ins":["Auslandskrankenversicherung prüfen","Check your travel health insurance"],
+"pl_td_tix":["Tickets mit Zeitfenster reservieren","Reserve timed-entry tickets"],
+"pl_td_sim":["Mobiles Internet fürs Ausland einrichten.","Sort out mobile data abroad."],
+"pl_td_pack":["Packen.","Pack."],
 "pl_omio":["Zug & Bus (Omio)","Train & bus (Omio)"],
 "pl_omio_code":["Code {c} - 12% Rabatt für Neukunden","Code {c} - 12% off for new users"],
 "pl_open_maps":["In Google Maps","In Google Maps"],
 "pl_per_day":["~{n} Stopps pro Tag","~{n} stops per day"],
-"pl_placeholder":["Wähle links dein Ziel und deine Interessen - dein persönlicher Reiseplan erscheint hier.","Pick your destination and interests on the left - your personal trip plan appears here."],
+"pl_placeholder":["Wähle eine fertige Route oder stell dir deine Reise selbst zusammen. Dein Plan erscheint hier.","Pick a ready-made route or build your own trip. Your plan appears here."],
 "pl_plan":["Dein Tag-für-Tag-Plan","Your day-by-day plan"],
 "pl_print":["Plan drucken / speichern","Print / save plan"],
 "pl_route":["Route","Directions"],
@@ -4347,7 +4426,7 @@ const I18N = {
 "pl_style_budget":["Backpacker","Backpacker"],
 "pl_style_comfort":["Komfort","Comfort"],
 "pl_style_normal":["Normal","Normal"],
-"pl_sub":["Wähle ein Ziel, sag mir wie du reist - und ich baue dir einen kompletten Plan: Anreise, Unterkunft, Touren und eine Tag-für-Tag-Route aus meinen persönlich besuchten Orten. Individuell auf dich zugeschnitten.","Pick a destination, tell me how you travel - and I'll build you a complete plan: travel, stay, tours and a day-by-day route from places I've personally visited. Tailored to you."],
+"pl_sub":["Eine Stadt oder eine ganze Rundreise: Du sagst mir Ziele, Datum und Budget, ich baue dir den Plan. Tage nach Lage sortiert, mit Karte, Kosten, Urlaubstagen und Checkliste. Kostenlos und ohne Anmeldung.","One city or a whole round trip: tell me your stops, dates and budget and I build the plan. Days grouped by area, with map, costs, vacation days and a checklist. Free, no sign-up."],
 "pl_transport":["Anreise & Transport","Getting there & transport"],
 "pl_transport_note":["Omio ist mein Partner (Zug & Bus, mit Rabatt-Code). Die Flug-Suche ist ein neutraler Link - daran verdiene ich nichts.","Omio is my partner (train & bus, with a discount code). The flight search is a neutral link - I earn nothing from it."],
 "pp_ft_sub":["Ich fotografiere mit einer Nikon D90 - ein Geschenk meiner Mutter. Ich lerne noch. Genau das macht die Bilder ehrlich.","I shoot with a Nikon D90 - a gift from my mum. I'm still learning. That's exactly what makes the pictures honest."],
@@ -4491,7 +4570,7 @@ const I18N = {
 "why_gy":["Warum gerade GetYourGuide?","Why GetYourGuide?"]
 };
 const T = {de: {}, en: {}, es: {}};
-async function hgLoadEs(){ if (T.es._ok) return; const d = await hgLoadJSON('data/i18n-es.json'); if (d) Object.assign(T.es, d.t || {}); T.es._ok = 1; }
+async function hgLoadEs(){ if (T.es._ok) return; const r = await Promise.all([hgLoadJSON('data/i18n-es.json'), hgLoadJSON('data/es-map.json')]); if (r[0]) Object.assign(T.es, r[0].t || {}); ES_MAP = (r[1] && r[1].m) || null; T.es._ok = 1; }
 for (const k in I18N){ T.de[k] = I18N[k][0]; T.en[k] = I18N[k][1]; }
 // Alte Editor-Namen → Schlüssel (nur für die einmalige Übernahme)
 const EDIT_MAP = {"hero-eyebrow":"h_eye","hero-h1":"h_h1","hero-sub":"h_sub","about-h2":"ab_h2","about-quote":"ab_q","about-p1":"ab_p1","about-p2":"ab_p2","about-p3":"ab_p3","pil-1t":"ab_hidden-gems","pil-1s":"ab_orte-die-kein-algorithmus","pil-2t":"ab_fotografie","pil-2s":"ab_echte-momente-kein-stock","pil-3t":"ab_travel-mindset","pil-3s":"ab_reisen-als-lebensschule","pil-4t":"grp_community","pil-4s":"ab_gemeinsam-entdecken","soc-h2":"sc_h2","dest-h2":"d_h2","gyg-h2":"gy_h2","gyg-p":"gy_p","blog-h2":"bl_h2","shop-h2":"sh_h2","shop-cal":"cal_d","shop-fk":"fk_d","shop-pre":"pre_d","shop-stk":"stk_d","cause-h2":"ca_h2","cause-p1":"ca_p1","cause-p2":"ca_p2","collab-h2":"co_h2","collab-sub":"co_sub","mem-h2":"mb_reisen-ist-keine-freizeitbes","mem-p1":"mb_die-hidden-gem-society","mem-p2":"mb_hier-treffen-sich-reisende","mem-form-title":"mb_deine-bewerbung","mem-form-sub":"mb_wir-nehmen-nicht-jeden","nl-h2":"nl_h2","nl-sub":"nl_sub"};
@@ -4562,10 +4641,17 @@ function t(k, vars){
   if (vars) Object.keys(vars).forEach(v => { s = s.split('{'+v+'}').join(vars[v]); });
   return s;
 }
-// Zweisprachiges Feld aus Datensätzen: item.title / item.title_en
+// Feld in der gewählten Sprache: item.title / item.title_en / item.title_es
+// Spanisch ohne eigenen Text: Übersetzungsliste data/es-map.json (Englisch → Spanisch, wächst jede Nacht automatisch)
+const ES_TOWN = {'Amsterdam':'Ámsterdam','Antwerpen':'Amberes','Brügge':'Brujas','Brüssel':'Bruselas','Gent':'Gante','Den Haag':'La Haya','Nijmegen':'Nimega','Luxemburg':'Luxemburgo','Berlin':'Berlín','Hamburg':'Hamburgo','Straßburg':'Estrasburgo','Freiburg':'Friburgo','Schwarzwald':'Selva Negra','Wien':'Viena','Salzburg':'Salzburgo','Prag':'Praga','Karlsbad':'Karlovy Vary','Ljubljana':'Liubliana','Vilnius':'Vilna','Kopenhagen':'Copenhague','Hanoi':'Hanói','Ho-Chi-Minh-Stadt':'Ciudad Ho Chi Minh','Kyoto':'Kioto','Tokyo':'Tokio','Seoul':'Seúl','New York':'Nueva York','Marrakesch':'Marrakech','Sousse':'Susa','Nikosia':'Nicosia','Tallinn':'Tallin','Paris':'París','Athen':'Atenas','Rom':'Roma','Vatikanstadt':'Ciudad del Vaticano','Lissabon':'Lisboa','Warschau':'Varsovia','Bukarest':'Bucarest','Moskau':'Moscú','Belgrad':'Belgrado','Stockholm':'Estocolmo','Bern':'Berna','Kyjiw':'Kiev','London':'Londres','Dublin':'Dublín','Peking':'Pekín','Neu-Delhi':'Nueva Delhi','Singapur':'Singapur','Kairo':'El Cairo','Havanna':'La Habana','Mexiko-Stadt':'Ciudad de México','Teheran':'Teherán','Tiflis':'Tiflis','Jerewan':'Ereván','Zugspitze / Garmisch':'Zugspitze / Garmisch'};
+let ES_MAP = null;
 function Lz(item, f){
   if (!item) return '';
-  if (lang === 'es') { const x = item[f+'_es']; if (x != null && String(x).trim() !== '') return x; }
+  if (lang === 'es') {
+    const x = item[f+'_es']; if (x != null && String(x).trim() !== '') return x;
+    if (f === 'town' && ES_TOWN[item.town]) return ES_TOWN[item.town];
+    if (ES_MAP){ const e = item[f+'_en'] || item[f]; if (e && ES_MAP[e]) return ES_MAP[e]; }
+  }
   if (lang !== 'de') { const e = item[f+'_en']; if (e != null && String(e).trim() !== '') return e; }
   const d = item[f]; return d == null ? '' : d;
 }
@@ -4893,6 +4979,9 @@ function trackSection(){ /* frühere lokale Statistik entfernt - Besucherzahlen 
 
 // ── START ───────────────────────────────────────────
 async function hgBoot(){
+  // Link mit fester Sprache, z. B. aus einer Story: ?lang=en#/quiz
+  const lq = new URLSearchParams(location.search), lp = lq.get('lang');
+  if (lp === 'de' || lp === 'en' || lp === 'es'){ safeLS.setItem('tll-lang', lp); lq.delete('lang'); const qs = lq.toString(); history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash); }
   const saved = safeLS.getItem('tll-lang');
   const nav = (navigator.language || 'de').slice(0, 2).toLowerCase();
   lang = saved === 'en' || saved === 'de' || saved === 'es' ? saved : (nav === 'de' ? 'de' : nav === 'es' ? 'es' : 'en');
@@ -6389,10 +6478,11 @@ function initPool(){
 }
 function qData(p){
   const it = QUIZ[p.i], d = it.de, e = lang !== 'de' ? it.en : it.de;
+  const L = x => (lang === 'es' && ES_MAP && ES_MAP[x]) || x;
   return {
-    q: e.q, fact: e.fact,
+    q: L(e.q), fact: L(e.fact),
     a: p.order.indexOf(d.a),
-    opts: p.order.map(j => ({f: d.opts[j].f, t: (e.opts[j] || d.opts[j]).t, h: (e.opts[j] || d.opts[j]).h}))
+    opts: p.order.map(j => ({f: d.opts[j].f, t: L((e.opts[j] || d.opts[j]).t), h: L((e.opts[j] || d.opts[j]).h)}))
   };
 }
 function rQ(){
@@ -8840,37 +8930,37 @@ HG.onRender(kkInit);
 // ║  HIDDEN-GEM-MATCHER (zweisprachig: [DE, EN])       ║
 // ╚════════════════════════════════════════════════════╝
 const MT_Q = [
-  {q:['Was zieht dich mehr an?','What draws you in more?'], opts:[
-    {ic:'🏙️',t:['Städte mit Geschichte und Gassen','Cities with history and little lanes'],s:{prag:3,tirana:2,ljubljana:2,kyoto:2}},
-    {ic:'🏔️',t:['Berge, Seen und klare Luft','Mountains, lakes and clear air'],s:{bled:3,gastein:3,ljubljana:1}},
-    {ic:'🍜',t:['Essen, Märkte, Straßenküchen','Food, markets, street kitchens'],s:{hanoi:3,hcmc:2,hoian:2,tokyo:1}},
-    {ic:'🌊',t:['Wasser, Küste und Sonne','Water, coast and sun'],s:{barcelona:3,hoian:2,tirana:1}}]},
-  {q:['Wie viel Budget hast du?','How much budget do you have?'], opts:[
-    {ic:'🎒',t:['Wenig - jeder Euro zählt','Little - every euro counts'],s:{tirana:3,hanoi:3,prag:2,hcmc:2}},
-    {ic:'💶',t:['Mittel - solide, aber nicht luxuriös','Medium - solid, but not luxurious'],s:{ljubljana:2,prag:2,bled:2,hoian:2,barcelona:1}},
-    {ic:'💎',t:['Genug - Erlebnis vor Preis','Enough - experience over price'],s:{kyoto:3,tokyo:3,gastein:2,barcelona:1}}]},
-  {q:['Wie weit willst du reisen?','How far do you want to travel?'], opts:[
-    {ic:'🚗',t:['Nah - Europa reicht mir','Close - Europe is enough for me'],s:{prag:3,ljubljana:3,bled:2,gastein:2,tirana:2,barcelona:2}},
-    {ic:'✈️',t:['Weit - Asien ruft','Far - Asia is calling'],s:{hanoi:3,hcmc:3,hoian:3,kyoto:2,tokyo:2}},
-    {ic:'🌍',t:['Egal - Hauptsache besonders','Doesn’t matter - as long as it’s special'],s:{tirana:2,hoian:2,kyoto:2,bled:1}}]},
-  {q:['Was suchst du auf dieser Reise?','What are you looking for on this trip?'], opts:[
-    {ic:'⚡',t:['Energie und Chaos','Energy and chaos'],s:{hcmc:3,hanoi:2,tokyo:2,barcelona:1}},
-    {ic:'🧘',t:['Ruhe und Klarheit','Calm and clarity'],s:{bled:3,gastein:3,kyoto:2}},
-    {ic:'🔍',t:['Orte bevor alle anderen kommen','Places before everyone else arrives'],s:{tirana:3,ljubljana:2,hoian:2}},
-    {ic:'📸',t:['Bilder die niemand sonst hat','Pictures nobody else has'],s:{kyoto:2,hoian:2,bled:2,tirana:1}}]}
+  {q:['Was zieht dich mehr an?','What draws you in more?','¿Qué te atrae más?'], opts:[
+    {ic:'🏙️',t:['Städte mit Geschichte und Gassen','Cities with history and little lanes','Ciudades con historia y callejuelas'],s:{prag:3,tirana:2,ljubljana:2,kyoto:2}},
+    {ic:'🏔️',t:['Berge, Seen und klare Luft','Mountains, lakes and clear air','Montañas, lagos y aire puro'],s:{bled:3,gastein:3,ljubljana:1}},
+    {ic:'🍜',t:['Essen, Märkte, Straßenküchen','Food, markets, street kitchens','Comida, mercados, puestos callejeros'],s:{hanoi:3,hcmc:2,hoian:2,tokyo:1}},
+    {ic:'🌊',t:['Wasser, Küste und Sonne','Water, coast and sun','Agua, costa y sol'],s:{barcelona:3,hoian:2,tirana:1}}]},
+  {q:['Wie viel Budget hast du?','How much budget do you have?','¿Qué presupuesto tienes?'], opts:[
+    {ic:'🎒',t:['Wenig - jeder Euro zählt','Little - every euro counts','Poco: cada euro cuenta'],s:{tirana:3,hanoi:3,prag:2,hcmc:2}},
+    {ic:'💶',t:['Mittel - solide, aber nicht luxuriös','Medium - solid, but not luxurious','Medio: cómodo, sin lujos'],s:{ljubljana:2,prag:2,bled:2,hoian:2,barcelona:1}},
+    {ic:'💎',t:['Genug - Erlebnis vor Preis','Enough - experience over price','Suficiente: la experiencia antes que el precio'],s:{kyoto:3,tokyo:3,gastein:2,barcelona:1}}]},
+  {q:['Wie weit willst du reisen?','How far do you want to travel?','¿Hasta dónde quieres viajar?'], opts:[
+    {ic:'🚗',t:['Nah - Europa reicht mir','Close - Europe is enough for me','Cerca: con Europa me basta'],s:{prag:3,ljubljana:3,bled:2,gastein:2,tirana:2,barcelona:2}},
+    {ic:'✈️',t:['Weit - Asien ruft','Far - Asia is calling','Lejos: Asia me llama'],s:{hanoi:3,hcmc:3,hoian:3,kyoto:2,tokyo:2}},
+    {ic:'🌍',t:['Egal - Hauptsache besonders','Doesn’t matter - as long as it’s special','Da igual, mientras sea especial'],s:{tirana:2,hoian:2,kyoto:2,bled:1}}]},
+  {q:['Was suchst du auf dieser Reise?','What are you looking for on this trip?','¿Qué buscas en este viaje?'], opts:[
+    {ic:'⚡',t:['Energie und Chaos','Energy and chaos','Energía y caos'],s:{hcmc:3,hanoi:2,tokyo:2,barcelona:1}},
+    {ic:'🧘',t:['Ruhe und Klarheit','Calm and clarity','Calma y claridad'],s:{bled:3,gastein:3,kyoto:2}},
+    {ic:'🔍',t:['Orte bevor alle anderen kommen','Places before everyone else arrives','Lugares antes de que lleguen los demás'],s:{tirana:3,ljubljana:2,hoian:2}},
+    {ic:'📸',t:['Bilder die niemand sonst hat','Pictures nobody else has','Fotos que no tiene nadie más'],s:{kyoto:2,hoian:2,bled:2,tirana:1}}]}
 ];
 const MT_RES = {
-  hanoi:{f:'🇻🇳',c:['Hanoi, Vietnam','Hanoi, Vietnam'],w:['Du suchst Leben, nicht Kulisse. Hanoi gibt dir beides gleichzeitig - Chaos auf der Straße und Ruhe im Tempel, oft nur eine Gasse voneinander entfernt. Mein Tipp: Die Pho zum Frühstück am Plastikstuhl, nicht im Restaurant.','You’re looking for life, not a backdrop. Hanoi gives you both at once - chaos on the street and calm in the temple, often just one lane apart. My tip: pho for breakfast on a plastic stool, not in a restaurant.'],g:'https://www.getyourguide.com/hanoi-l203/?partner_id=H0DWLVB'},
-  hcmc:{f:'🇻🇳',c:['Ho-Chi-Minh-Stadt','Ho Chi Minh City'],w:['Du willst Tempo. Saigon hört nie auf - und genau das ist der Reiz. Die Stadt zwingt dich, dich treiben zu lassen statt zu planen.','You want pace. Saigon never stops - and that’s exactly the appeal. The city forces you to drift instead of plan.'],g:'https://www.getyourguide.com/ho-chi-minh-city-l209/?partner_id=H0DWLVB'},
-  hoian:{f:'🇻🇳',c:['Hoi An, Vietnam','Hoi An, Vietnam'],w:['Der schönste Ort den ich in Vietnam gesehen habe. Autofreie Altstadt, tausende Laternen am Abend, UNESCO-Welterbe - und trotzdem noch echt, wenn du früh genug aufstehst.','The most beautiful place I saw in Vietnam. A car-free old town, thousands of lanterns in the evening, UNESCO World Heritage - and still real if you get up early enough.'],g:'https://www.getyourguide.com/hoi-an-l1091/?partner_id=H0DWLVB'},
-  tirana:{f:'🇦🇱',c:['Tirana, Albanien','Tirana, Albania'],w:['Du willst dahin, bevor alle anderen kommen. Genau das ist Albanien gerade - und das Zeitfenster schließt sich. Bunk\'Art am Stadtrand war fast leer und beeindruckender als jedes Museum in Westeuropa.','You want to go before everyone else does. That’s exactly what Albania is right now - and the window is closing. Bunk\'Art on the outskirts was almost empty and more impressive than any museum in Western Europe.'],g:'https://www.getyourguide.com/tirana-l2468/?partner_id=H0DWLVB'},
-  prag:{f:'🇨🇿',c:['Prag, Tschechien','Prague, Czechia'],w:['Prag funktioniert, wenn du die Karlsbrücke schnell abhakst und dann in die Seitengassen verschwindest. Die Stadt ist zu Recht beliebt - du musst nur zur richtigen Zeit am richtigen Ort sein.','Prague works if you tick off Charles Bridge quickly and then disappear into the side streets. The city is popular for good reason - you just have to be in the right place at the right time.'],g:'https://www.getyourguide.com/prague-l26/?partner_id=H0DWLVB'},
-  ljubljana:{f:'🇸🇮',c:['Ljubljana, Slowenien','Ljubljana, Slovenia'],w:['Die grünste Hauptstadt Europas und immer noch unterschätzt. Autofreie Altstadt, alles zu Fuß erreichbar, und in einer Stunde bist du in den Bergen oder am Meer.','Europe’s greenest capital and still underrated. A car-free old town, everything within walking distance, and in an hour you’re in the mountains or by the sea.'],g:'https://www.getyourguide.com/ljubljana-l318/?partner_id=H0DWLVB'},
-  bled:{f:'🇸🇮',c:['Bled, Slowenien','Bled, Slovenia'],w:['Du suchst Ruhe. Der See im Morgennebel, bevor die Busse kommen, ist einer der Momente die hängen bleiben. Um 10 Uhr ist es ein anderer Ort - steh früh auf.','You’re looking for calm. The lake in the morning mist, before the buses arrive, is one of those moments that stay with you. At 10am it’s a different place - get up early.'],g:'https://www.getyourguide.com/bled-l1336/?partner_id=H0DWLVB'},
-  kyoto:{f:'🇯🇵',c:['Kyoto, Japan','Kyoto, Japan'],w:['Der Ort der mein Reisen verändert hat. Fushimi Inari um 6 Uhr morgens gehört dir alleine - dieselben Tore sind um 10 Uhr unerträglich. Kyoto belohnt Menschen die früh aufstehen.','The place that changed the way I travel. Fushimi Inari at 6am is all yours - the same gates are unbearable at 10am. Kyoto rewards people who get up early.'],g:'https://www.getyourguide.com/kyoto-l96826/?partner_id=H0DWLVB'},
-  tokyo:{f:'🇯🇵',c:['Tokyo, Japan','Tokyo, Japan'],w:['Eine Stadt die gleichzeitig überfordert und funktioniert. Perfekte Ordnung und totales Chaos in derselben Straße. Nimm dir mehr Zeit als du denkst.','A city that overwhelms you and works perfectly at the same time. Perfect order and total chaos in the same street. Give it more time than you think.'],g:'https://www.getyourguide.com/tokyo-l193/?partner_id=H0DWLVB'},
-  barcelona:{f:'🇪🇸',c:['Barcelona, Spanien','Barcelona, Spain'],w:['Der Ort an dem für mich alles angefangen hat - 7 Uhr morgens am Hafen, Postkarten schreiben. Barcelona ist touristisch, aber die frühen Stunden am Wasser gehören dir.','The place where it all began for me - 7am at the harbour, writing postcards. Barcelona is touristy, but the early hours by the water belong to you.'],g:'https://www.getyourguide.com/barcelona-l45/?partner_id=H0DWLVB'},
-  gastein:{f:'🇦🇹',c:['Bad Gastein, Österreich','Bad Gastein, Austria'],w:['Belle-Époque-Architektur, ein Wasserfall mitten im Ort und Thermalquellen. Ich habe dort gearbeitet - dieser Ort hat eine Melancholie die man nicht inszenieren kann.','Belle Époque architecture, a waterfall in the middle of town and thermal springs. I used to work there - this place has a melancholy you can’t stage.'],g:'https://www.getyourguide.com/bad-gastein-l93218/?partner_id=H0DWLVB'}
+  hanoi:{f:'🇻🇳',c:['Hanoi, Vietnam','Hanoi, Vietnam','Hanói, Vietnam'],w:['Du suchst Leben, nicht Kulisse. Hanoi gibt dir beides gleichzeitig - Chaos auf der Straße und Ruhe im Tempel, oft nur eine Gasse voneinander entfernt. Mein Tipp: Die Pho zum Frühstück am Plastikstuhl, nicht im Restaurant.','You’re looking for life, not a backdrop. Hanoi gives you both at once - chaos on the street and calm in the temple, often just one lane apart. My tip: pho for breakfast on a plastic stool, not in a restaurant.','Buscas vida, no decorado. Hanói te da las dos cosas a la vez: caos en la calle y calma en el templo, a menudo a una callejuela de distancia. Mi consejo: el pho para desayunar en un taburete de plástico, no en un restaurante.'],g:'https://www.getyourguide.com/hanoi-l203/?partner_id=H0DWLVB'},
+  hcmc:{f:'🇻🇳',c:['Ho-Chi-Minh-Stadt','Ho Chi Minh City','Ciudad Ho Chi Minh'],w:['Du willst Tempo. Saigon hört nie auf - und genau das ist der Reiz. Die Stadt zwingt dich, dich treiben zu lassen statt zu planen.','You want pace. Saigon never stops - and that’s exactly the appeal. The city forces you to drift instead of plan.','Quieres ritmo. Saigón nunca para, y ahí está su encanto. La ciudad te obliga a dejarte llevar en vez de planificar.'],g:'https://www.getyourguide.com/ho-chi-minh-city-l209/?partner_id=H0DWLVB'},
+  hoian:{f:'🇻🇳',c:['Hoi An, Vietnam','Hoi An, Vietnam','Hoi An, Vietnam'],w:['Der schönste Ort den ich in Vietnam gesehen habe. Autofreie Altstadt, tausende Laternen am Abend, UNESCO-Welterbe - und trotzdem noch echt, wenn du früh genug aufstehst.','The most beautiful place I saw in Vietnam. A car-free old town, thousands of lanterns in the evening, UNESCO World Heritage - and still real if you get up early enough.','El lugar más bonito que vi en Vietnam. Casco antiguo sin coches, miles de farolillos por la noche, Patrimonio de la Humanidad, y aun así auténtico si madrugas lo suficiente.'],g:'https://www.getyourguide.com/hoi-an-l1091/?partner_id=H0DWLVB'},
+  tirana:{f:'🇦🇱',c:['Tirana, Albanien','Tirana, Albania','Tirana, Albania'],w:['Du willst dahin, bevor alle anderen kommen. Genau das ist Albanien gerade - und das Zeitfenster schließt sich. Bunk\'Art am Stadtrand war fast leer und beeindruckender als jedes Museum in Westeuropa.','You want to go before everyone else does. That’s exactly what Albania is right now - and the window is closing. Bunk\'Art on the outskirts was almost empty and more impressive than any museum in Western Europe.','Quieres ir antes que los demás. Eso es Albania ahora mismo, y la ventana se está cerrando. Bunk’Art, a las afueras, estaba casi vacío y me impresionó más que cualquier museo de Europa occidental.'],g:'https://www.getyourguide.com/tirana-l2468/?partner_id=H0DWLVB'},
+  prag:{f:'🇨🇿',c:['Prag, Tschechien','Prague, Czechia','Praga, Chequia'],w:['Prag funktioniert, wenn du die Karlsbrücke schnell abhakst und dann in die Seitengassen verschwindest. Die Stadt ist zu Recht beliebt - du musst nur zur richtigen Zeit am richtigen Ort sein.','Prague works if you tick off Charles Bridge quickly and then disappear into the side streets. The city is popular for good reason - you just have to be in the right place at the right time.','Praga funciona si cruzas rápido el puente de Carlos y te pierdes por las callejuelas. La ciudad gusta con razón: solo hay que estar en el lugar adecuado a la hora adecuada.'],g:'https://www.getyourguide.com/prague-l26/?partner_id=H0DWLVB'},
+  ljubljana:{f:'🇸🇮',c:['Ljubljana, Slowenien','Ljubljana, Slovenia','Liubliana, Eslovenia'],w:['Die grünste Hauptstadt Europas und immer noch unterschätzt. Autofreie Altstadt, alles zu Fuß erreichbar, und in einer Stunde bist du in den Bergen oder am Meer.','Europe’s greenest capital and still underrated. A car-free old town, everything within walking distance, and in an hour you’re in the mountains or by the sea.','La capital más verde de Europa y aún infravalorada. Casco antiguo sin coches, todo a pie, y en una hora estás en la montaña o en el mar.'],g:'https://www.getyourguide.com/ljubljana-l318/?partner_id=H0DWLVB'},
+  bled:{f:'🇸🇮',c:['Bled, Slowenien','Bled, Slovenia','Bled, Eslovenia'],w:['Du suchst Ruhe. Der See im Morgennebel, bevor die Busse kommen, ist einer der Momente die hängen bleiben. Um 10 Uhr ist es ein anderer Ort - steh früh auf.','You’re looking for calm. The lake in the morning mist, before the buses arrive, is one of those moments that stay with you. At 10am it’s a different place - get up early.','Buscas calma. El lago con la niebla de la mañana, antes de que lleguen los autobuses, es uno de esos momentos que se quedan. A las 10 es otro lugar: madruga.'],g:'https://www.getyourguide.com/bled-l1336/?partner_id=H0DWLVB'},
+  kyoto:{f:'🇯🇵',c:['Kyoto, Japan','Kyoto, Japan','Kioto, Japón'],w:['Der Ort der mein Reisen verändert hat. Fushimi Inari um 6 Uhr morgens gehört dir alleine - dieselben Tore sind um 10 Uhr unerträglich. Kyoto belohnt Menschen die früh aufstehen.','The place that changed the way I travel. Fushimi Inari at 6am is all yours - the same gates are unbearable at 10am. Kyoto rewards people who get up early.','El lugar que cambió mi forma de viajar. Fushimi Inari a las 6 de la mañana es solo tuyo; las mismas puertas son insoportables a las 10. Kioto premia a quien madruga.'],g:'https://www.getyourguide.com/kyoto-l96826/?partner_id=H0DWLVB'},
+  tokyo:{f:'🇯🇵',c:['Tokyo, Japan','Tokyo, Japan','Tokio, Japón'],w:['Eine Stadt die gleichzeitig überfordert und funktioniert. Perfekte Ordnung und totales Chaos in derselben Straße. Nimm dir mehr Zeit als du denkst.','A city that overwhelms you and works perfectly at the same time. Perfect order and total chaos in the same street. Give it more time than you think.','Una ciudad que te desborda y funciona a la perfección al mismo tiempo. Orden absoluto y caos total en la misma calle. Dale más tiempo del que crees.'],g:'https://www.getyourguide.com/tokyo-l193/?partner_id=H0DWLVB'},
+  barcelona:{f:'🇪🇸',c:['Barcelona, Spanien','Barcelona, Spain','Barcelona, España'],w:['Der Ort an dem für mich alles angefangen hat - 7 Uhr morgens am Hafen, Postkarten schreiben. Barcelona ist touristisch, aber die frühen Stunden am Wasser gehören dir.','The place where it all began for me - 7am at the harbour, writing postcards. Barcelona is touristy, but the early hours by the water belong to you.','El lugar donde empezó todo para mí: las 7 de la mañana en el puerto, escribiendo postales. Barcelona es turística, pero las primeras horas junto al agua son tuyas.'],g:'https://www.getyourguide.com/barcelona-l45/?partner_id=H0DWLVB'},
+  gastein:{f:'🇦🇹',c:['Bad Gastein, Österreich','Bad Gastein, Austria','Bad Gastein, Austria'],w:['Belle-Époque-Architektur, ein Wasserfall mitten im Ort und Thermalquellen. Ich habe dort gearbeitet - dieser Ort hat eine Melancholie die man nicht inszenieren kann.','Belle Époque architecture, a waterfall in the middle of town and thermal springs. I used to work there - this place has a melancholy you can’t stage.','Arquitectura Belle Époque, una cascada en medio del pueblo y aguas termales. Trabajé allí: este lugar tiene una melancolía que no se puede escenificar.'],g:'https://www.getyourguide.com/bad-gastein-l93218/?partner_id=H0DWLVB'}
 };
 let mtIdx = 0, mtScore = {}, mtWin = null;
 function mtStart(){
@@ -8880,7 +8970,7 @@ function mtStart(){
   mtShow();
 }
 function mtShow(){
-  const li = lang !== 'de' ? 1 : 0;
+  const li = lang === 'de' ? 0 : lang === 'es' ? 2 : 1;
   const q = MT_Q[mtIdx];
   document.getElementById('mt-prog').style.width = (mtIdx / MT_Q.length * 100) + '%';
   document.getElementById('mt-q').textContent = q.q[li];
@@ -8893,7 +8983,7 @@ function mtShow(){
   });
 }
 function mtResult(){
-  const li = lang !== 'de' ? 1 : 0;
+  const li = lang === 'de' ? 0 : lang === 'es' ? 2 : 1;
   document.getElementById('mt-prog').style.width = '100%';
   if (!mtWin){ const win = Object.entries(mtScore).sort((a, b) => b[1] - a[1])[0]; mtWin = win ? win[0] : 'tirana'; }
   const r = MT_RES[mtWin] || MT_RES.tirana;
@@ -8908,64 +8998,138 @@ HG.onRender(() => { if (mtWin) mtResult(); else mtShow(); });
 
 
 // ╔════════════════════════════════════════════════════╗
-// ║  REISEPLANER (Self-Service)                        ║
-// ║  Ziel + Fragebogen → kompletter Plan aus MOMENTS   ║
-// ║  Transport (Omio), Hotel (ab 8/10), Touren (GYG),  ║
-// ║  Tag-für-Tag-Route mit Google-Maps-Links           ║
+// ║  REISEPLANER 2 (Self-Service)                      ║
+// ║  Mehrere Städte · Reisedatum & Urlaubstage ·       ║
+// ║  Budget · Tage nach Lage sortiert · Orte tauschen ·║
+// ║  Speichern, Teilen, Kalender, Checkliste           ║
 // ╚════════════════════════════════════════════════════╝
 const PL_OMIO = 'http://www.filify.co/SHmCa';   // Noels Omio-Affiliate (Zug/Bus)
 const PL_OMIO_CODE = 'xwjmj3nl';                 // 12% für Neukunden
 const PL_GYG_PARTNER = 'H0DWLVB';
-const plState = {town: '', style: 'normal', days: 5, cats: {}};
+const PL_ESIM = 'https://traveldata.shop/HIDDENGEMATLAS';
+const PL_MAX_STOPS = 8;
+const plState = {stops: [{town: '', days: 3}], style: 'normal', cats: {}, start: '', from: '', ppl: 1, budget: ''};
+let plPlan = null, plUrlDone = false, plOpen = {};
+const plL = a => a[lang === 'de' ? 0 : lang === 'es' ? 2 : 1];
+// Fertige Routen: nur Ziele, für die es Orte auf der Karte gibt
+const PL_TPL = [
+  {f: '🇧🇪', n: ['Belgien mit dem Zug', 'Belgium by train', 'Bélgica en tren'], s: [['Gent', 1], ['Antwerpen', 1], ['Brüssel', 1]]},
+  {f: '🏰', n: ['Prag, Wien, Budapest', 'Prague, Vienna, Budapest', 'Praga, Viena, Budapest'], s: [['Prag', 3], ['Wien', 2], ['Budapest', 3]]},
+  {f: '🇸🇮', n: ['Slowenien & Istrien', 'Slovenia & Istria', 'Eslovenia e Istria'], s: [['Ljubljana', 2], ['Bled', 2], ['Koper', 1], ['Pula', 2]]},
+  {f: '🇹🇭', n: ['Thailands Süden', 'Southern Thailand', 'Sur de Tailandia'], s: [['Bangkok', 3], ['Krabi', 4], ['Phuket', 3]]},
+  {f: '🇻🇳', n: ['Vietnam Nord nach Süd', 'Vietnam north to south', 'Vietnam de norte a sur'], s: [['Hanoi', 4], ['Hoi An', 4], ['Ho-Chi-Minh-Stadt', 3]]},
+  {f: '🇯🇵', n: ['Japan zum ersten Mal', 'Japan for the first time', 'Japón por primera vez'], s: [['Tokyo', 4], ['Kyoto', 4], ['Osaka', 2]]}
+];
+// Stadt auf der Karte → Kostenrechner bzw. Stadt-Guide [deutsch, englisch]
+const PL_KK = {'Hanoi': 'hanoi', 'Ho-Chi-Minh-Stadt': 'hcmc', 'Hoi An': 'hoian', 'Tirana': 'tirana', 'Kyoto': 'kyoto', 'Tokyo': 'tokyo', 'Prag': 'prag', 'Ljubljana': 'ljubljana', 'Bled': 'bled', 'Barcelona': 'barcelona', 'Bad Gastein': 'gastein', 'Düsseldorf': 'ddorf'};
+const PL_GUIDE = {'Amsterdam': ['amsterdam', 'amsterdam'], 'Antwerpen': ['antwerpen', 'antwerp'], 'Bad Gastein': ['bad-gastein', 'bad-gastein'], 'Barcelona': ['barcelona', 'barcelona'], 'Berlin': ['berlin', 'berlin'], 'Bled': ['bled', 'bled'], 'Bratislava': ['bratislava', 'bratislava'], 'Bremen': ['bremen', 'bremen'], 'Brüssel': ['bruessel', 'brussels'], 'Budapest': ['budapest', 'budapest'], 'Den Haag': ['den-haag', 'the-hague'], 'Düsseldorf': ['duesseldorf', 'duesseldorf'], 'Freiburg': ['freiburg', 'freiburg'], 'Gelsenkirchen': ['gelsenkirchen', 'gelsenkirchen'], 'Gent': ['gent', 'ghent'], 'Hamburg': ['hamburg', 'hamburg'], 'Hanoi': ['hanoi', 'hanoi'], 'Ho-Chi-Minh-Stadt': ['saigon', 'saigon'], 'Hoi An': ['hoi-an', 'hoi-an'], 'Kopenhagen': ['kopenhagen', 'copenhagen'], 'Koper': ['koper', 'koper'], 'Krabi': ['krabi', 'krabi'], 'Kyoto': ['kyoto', 'kyoto'], 'Ljubljana': ['ljubljana', 'ljubljana'], 'Lübeck': ['luebeck', 'luebeck'], 'Luxemburg': ['luxemburg', 'luxembourg'], 'Mallorca': ['mallorca', 'mallorca'], 'Marrakesch': ['marrakesch', 'marrakech'], 'New York': ['new-york', 'new-york'], 'Nijmegen': ['nijmegen', 'nijmegen'], 'Osaka': ['osaka', 'osaka'], 'Phuket': ['phuket', 'phuket'], 'Prag': ['prag', 'prague'], 'Pula': ['pula', 'pula'], 'Rügen': ['ruegen', 'ruegen'], 'Schwarzwald': ['schwarzwald', 'black-forest'], 'Seoul': ['seoul', 'seoul'], 'Sousse': ['sousse', 'sousse'], 'Straßburg': ['strassburg', 'strasbourg'], 'Tirana': ['tirana', 'tirana'], 'Tokyo': ['tokio', 'tokyo'], 'Venlo': ['venlo', 'venlo'], 'Vilnius': ['vilnius', 'vilnius'], 'Wien': ['wien', 'vienna'], 'Zugspitze / Garmisch': ['zugspitze', 'zugspitze']};
+const PL_ISLE = {'Mallorca': 1, 'Gran Canaria': 1, 'Reykjavík': 1, 'Valletta': 1, 'Nikosia': 1, 'Dublin': 1, 'Marrakesch': 1, 'Sousse': 1};
 
+let plTownsC = null, plTownsK = '';
 function plTowns(){
+  const src = mpAllMoments(), k = lang + '|' + src.length;
+  if (plTownsC && plTownsK === k) return plTownsC;
   const seen = {}, out = [];
-  mpAllMoments().forEach(m => {
+  src.forEach(m => {
     if (!m || !m.town || seen[m.town]) return; seen[m.town] = 1;
-    out.push({key: m.town, cc: m.cc, flag: m.flag || mpFlag(m.cc), label: stripTags(Lz(m, 'town')), label_en: (m.town_en || m.town)});
+    out.push({key: m.town, cc: m.cc, flag: m.flag || mpFlag(m.cc), label: stripTags(Lz(m, 'town')), label_en: (m.town_en || m.town), lat: +m.lat, lon: +m.lon});
   });
-  return out.sort((a, b) => a.label.localeCompare(b.label, lang));
+  plTownsK = k; plTownsC = out.sort((a, b) => a.label.localeCompare(b.label, lang));
+  return plTownsC;
 }
-function plCityEN(town){ const p = plTowns().find(x => x.key === town); return p ? p.label_en : town; }
+function plTown(key){ return plTowns().find(x => x.key === key) || {key: key, cc: '', flag: '📍', label: key, label_en: key}; }
+function plCityEN(town){ return plTown(town).label_en; }
 function plEnc(s){ return encodeURIComponent(s); }
 // Buchungs-Links (Affiliate: Omio + GYG; Hotel/Flug: neutrale Empfehlungen, vorgefiltert)
 function plGyg(town){ return 'https://www.getyourguide.com/s/?q=' + plEnc(plCityEN(town)) + '&partner_id=' + PL_GYG_PARTNER; }
-function plHotels(town){ return 'https://www.booking.com/searchresults.html?ss=' + plEnc(plCityEN(town)) + '&nflt=review_score%3D80%3Bht_id%3D204'; }
+function plHotels(town, a, b){ return 'https://www.booking.com/searchresults.html?ss=' + plEnc(plCityEN(town)) + '&nflt=review_score%3D80%3Bht_id%3D204' + (a && b && a !== b ? '&checkin=' + a + '&checkout=' + b : '') + '&group_adults=' + plState.ppl; }
 function plHostels(town){ return 'https://www.hostelworld.com/search?search_keywords=' + plEnc(plCityEN(town)); }
 function plAirbnb(town){ return 'https://www.airbnb.com/s/' + plEnc(plCityEN(town)) + '/homes'; }
-function plFlights(town){ return 'https://www.google.com/travel/flights?q=' + plEnc('Flug Düsseldorf ' + plCityEN(town)); }
+function plFlights(from, to, d){ return 'https://www.google.com/travel/flights?q=' + plEnc('Flights ' + (from ? 'from ' + from + ' ' : '') + 'to ' + to + (d ? ' on ' + d : '')); }
 
+// ── Datum ──
+function plIso(d){ return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+function plDate(i){ if (!/^\d{4}-\d{2}-\d{2}$/.test(plState.start)) return null; const a = plState.start.split('-').map(Number); const d = new Date(a[0], a[1] - 1, a[2] + i, 12); return isNaN(d) ? null : d; }
+function plFmt(d, o){ return d.toLocaleDateString(LOC[lang] || 'de-DE', o || {weekday: 'short', day: 'numeric', month: 'short'}); }
+function plTotal(){ return plState.stops.reduce((s, x) => s + x.days, 0); }
+
+// ── Entfernungen ──
+function plKm(a, b){ const r = Math.PI / 180, x = Math.sin((b.lat - a.lat) * r / 2), y = Math.sin((b.lon - a.lon) * r / 2); return 12742 * Math.asin(Math.sqrt(x * x + Math.cos(a.lat * r) * Math.cos(b.lat * r) * y * y)); }
+// Orte eines Tages in eine sinnvolle Reihenfolge bringen (immer zum nächsten)
+function plOrder(p){
+  if (p.length < 3) return p.slice();
+  const c = {lat: p.reduce((s, m) => s + +m.lat, 0) / p.length, lon: p.reduce((s, m) => s + +m.lon, 0) / p.length};
+  const rest = p.slice().sort((a, b) => plKm(b, c) - plKm(a, c)), out = [rest.shift()];
+  while (rest.length){ const l = out[out.length - 1]; let j = 0; rest.forEach((m, i) => { if (plKm(l, m) < plKm(l, rest[j])) j = i; }); out.push(rest.splice(j, 1)[0]); }
+  return out;
+}
+// Nachbarn auf denselben Tag legen: vom Rand nach innen Gruppen bilden
+function plCluster(pts, k){
+  const rest = pts.slice(), days = [];
+  for (let d = 0; d < k; d++){
+    if (!rest.length){ days.push([]); continue; }
+    const n = Math.ceil(rest.length / (k - d));
+    const c = {lat: rest.reduce((s, m) => s + +m.lat, 0) / rest.length, lon: rest.reduce((s, m) => s + +m.lon, 0) / rest.length};
+    const seed = rest.slice().sort((a, b) => plKm(b, c) - plKm(a, c))[0];
+    const grp = rest.slice().sort((a, b) => plKm(a, seed) - plKm(b, seed)).slice(0, n);
+    grp.forEach(m => rest.splice(rest.indexOf(m), 1)); days.push(plOrder(grp));
+  }
+  return days.reverse();   // zentral gelegene Tage zuerst, Ausflüge später
+}
+function plDayKm(b){ let s = 0; for (let i = 1; i < b.length; i++) s += plKm(b[i - 1], b[i]); return s * 1.25; }
+function plDayMap(b){
+  const pt = m => (+m.lat).toFixed(5) + ',' + (+m.lon).toFixed(5);
+  if (b.length < 2) return b.length ? mpDir(b[0]) : '';
+  return 'https://www.google.com/maps/dir/?api=1&origin=' + pt(b[0]) + '&destination=' + pt(b[b.length - 1]) + (b.length > 2 ? '&waypoints=' + plEnc(b.slice(1, -1).map(pt).join('|')) : '') + '&travelmode=' + (plDayKm(b) > 12 ? 'driving' : 'walking');
+}
+
+// ── Formular ──
 function plBuildForm(){
   const el = document.getElementById('pl-form'); if (!el) return;
-  const towns = plTowns();
-  if (!plState.town && towns.length) plState.town = (towns.find(x => x.key === 'Barcelona') || towns[0]).key;
+  const towns = plTowns(); if (!towns.length) return;
+  if (!plState.stops[0].town) plState.stops[0].town = (towns.find(x => x.key === 'Barcelona') || towns[0]).key;
   const cats = ['sight','food','cafe','bar','nature','view','beach','culture','shop'];
-  const styleBtn = (k, lbl) => `<button type="button" class="pl-style${plState.style === k ? ' active' : ''}" onclick="plSet('style','${k}',this)">${lbl}</button>`;
-  const catChip = c => `<button type="button" class="pl-chip${plState.cats[c] ? ' active' : ''}" onclick="plToggleCat('${c}',this)">${MP_CATS[c] || ''} ${t('cat_' + c)}</button>`;
+  const groups = MP_CONTS.map(c => ({l: esc(stripTags(t(c[2]))), xs: towns.filter(x => (MP_CONT[x.cc] || 'EU') === c[0])})).filter(g => g.xs.length);
+  const opts = sel => groups.map(g => `<optgroup label="${g.l}">` + g.xs.map(x => `<option value="${esc(x.key)}"${x.key === sel ? ' selected' : ''}>${esc(x.flag)} ${esc(x.label)}</option>`).join('') + '</optgroup>').join('');
+  const styleBtn = k => `<button type="button" class="pl-style${plState.style === k ? ' active' : ''}" onclick="plSet('style','${k}',this)">${t('pl_style_' + k)}</button>`;
+  const catChip = c => `<button type="button" class="pl-chip${plState.cats[c] ? ' active' : ''}" aria-pressed="${!!plState.cats[c]}" onclick="plToggleCat('${c}',this)">${MP_CATS[c] || ''} ${t('cat_' + c)}</button>`;
+  const n = plState.stops.length, saved = plSaved();
   el.innerHTML = `
     <div class="pl-row">
-      <label>${t('pl_dest')}</label>
-      <select id="pl-dest" onchange="plSet('town',this.value)">${MP_CONTS.map(c => { const xs = towns.filter(x => (MP_CONT[x.cc] || 'EU') === c[0]); return xs.length ? `<optgroup label="${esc(stripTags(t(c[2])))}">` + xs.map(x => `<option value="${esc(x.key)}"${x.key === plState.town ? ' selected' : ''}>${esc(x.flag || mpFlag(x.cc))} ${esc(x.label)}</option>`).join('') + '</optgroup>' : ''; }).join('')}</select>
+      <span class="pl-l">${t('pl_tpl')}</span>
+      <div class="pl-tpls">${PL_TPL.map((x, i) => `<button type="button" class="pl-tpl" onclick="plUseTpl(${i})"><span>${x.f}</span>${esc(plL(x.n))}<small>${t('pl_intro_days', {n: x.s.reduce((s, y) => s + y[1], 0)})}</small></button>`).join('')}</div>
     </div>
     <div class="pl-row">
-      <label>${t('pl_days')}</label>
-      <input type="number" id="pl-days" min="1" max="30" value="${plState.days}" oninput="plState.days=Math.max(1,Math.min(30,parseInt(this.value)||1))">
+      <span class="pl-l">${t('pl_dest')}</span>
+      <div class="pl-stops">${plState.stops.map((s, i) => `<div class="pl-stop">
+        <select aria-label="${esc(t('pl_stop_n', {n: i + 1}))}" onchange="plState.stops[${i}].town=this.value">${opts(s.town)}</select>
+        <div class="pl-stop-r"><button type="button" class="plx-ic" onclick="plDays(${i},-1)" aria-label="${esc(t('pl_less'))}">−</button><b id="pl-d${i}">${plDaysLbl(s.days)}</b><button type="button" class="plx-ic" onclick="plDays(${i},1)" aria-label="${esc(t('pl_more'))}">+</button>
+        ${n > 1 ? `<span class="pl-sp"></span>${i ? `<button type="button" class="plx-ic" onclick="plMove(${i})" aria-label="${esc(t('pl_up'))}">↑</button>` : ''}<button type="button" class="plx-ic" onclick="plDelStop(${i})" aria-label="${esc(t('pl_del'))}">✕</button>` : ''}</div>
+      </div>`).join('')}</div>
+      ${n < PL_MAX_STOPS ? `<button type="button" class="plx-add" onclick="plAddStop()">+ ${t('pl_add')}</button>` : ''}
     </div>
-    <div class="pl-row">
-      <label>${t('pl_style')}</label>
-      <div class="pl-styles">${styleBtn('budget', t('pl_style_budget'))}${styleBtn('normal', t('pl_style_normal'))}${styleBtn('comfort', t('pl_style_comfort'))}</div>
+    <div class="pl-row pl-two">
+      <div><label for="pl-start">${t('pl_start')}</label><input type="date" id="pl-start" value="${esc(plState.start)}" onchange="plState.start=this.value"></div>
+      <div><label for="pl-ppl">${t('pl_ppl')}</label><input type="number" id="pl-ppl" inputmode="numeric" min="1" max="12" value="${plState.ppl}" oninput="plState.ppl=Math.max(1,Math.min(12,parseInt(this.value)||1))"></div>
+      <div><label for="pl-from">${t('pl_from')}</label><input type="text" id="pl-from" maxlength="40" value="${esc(plState.from)}" placeholder="${esc(t('pl_from_ph'))}" oninput="plState.from=this.value"></div>
+      <div><label for="pl-budget">${t('pl_budget')}</label><input type="number" id="pl-budget" inputmode="numeric" min="0" max="5000" value="${esc(plState.budget)}" placeholder="${esc(t('pl_budget_ph'))}" oninput="plState.budget=this.value"></div>
     </div>
-    <div class="pl-row">
-      <label>${t('pl_interests')}</label>
-      <div class="pl-chips">${cats.map(catChip).join('')}</div>
-    </div>
-    <button class="pl-go" type="button" onclick="plGenerate()">${t('pl_go')}</button>`;
+    <div class="pl-row"><span class="pl-l">${t('pl_style')}</span><div class="pl-styles">${['budget', 'normal', 'comfort'].map(styleBtn).join('')}</div></div>
+    <div class="pl-row"><span class="pl-l">${t('pl_interests')}</span><div class="pl-chips">${cats.map(catChip).join('')}</div></div>
+    <button class="pl-go" type="button" onclick="plGenerate()">${t('pl_go')}</button>
+    ${saved.length ? `<div class="pl-row pl-savedbox"><span class="pl-l">${t('pl_saved')}</span>${saved.map((s, i) => `<div class="pl-saved"><button type="button" onclick="plOpenSaved(${i})">${esc(plName(s.q))}</button><button type="button" class="plx-ic" onclick="plDelSaved(${i})" aria-label="${esc(t('pl_del'))}">✕</button></div>`).join('')}</div>` : ''}`;
 }
+function plDaysLbl(n){ return n === 1 ? t('pl_day1') : t('pl_intro_days', {n: n}); }
 function plSet(key, val, btn){
   plState[key] = val;
   if (key === 'style'){ document.querySelectorAll('.pl-style').forEach(b => b.classList.remove('active')); if (btn) btn.classList.add('active'); }
 }
-function plToggleCat(c, btn){ plState.cats[c] = !plState.cats[c]; if (btn) btn.classList.toggle('active', plState.cats[c]); }
+function plToggleCat(c, btn){ plState.cats[c] = !plState.cats[c]; if (btn){ btn.classList.toggle('active', plState.cats[c]); btn.setAttribute('aria-pressed', plState.cats[c]); } }
+function plDays(i, d){ const s = plState.stops[i]; s.days = Math.max(1, Math.min(14, s.days + d)); const b = document.getElementById('pl-d' + i); if (b) b.textContent = plDaysLbl(s.days); }
+function plAddStop(){ const used = plState.stops.map(s => s.town), last = plTown(used[used.length - 1]); const next = plTowns().filter(x => used.indexOf(x.key) < 0 && x.lat && last.lat).sort((a, b) => plKm(a, last) - plKm(b, last)).find(x => plKm(x, last) > 40 && PL_GUIDE[x.key]) || plTowns().find(x => used.indexOf(x.key) < 0); if (next) plState.stops.push({town: next.key, days: 2}); plBuildForm(); }
+function plDelStop(i){ plState.stops.splice(i, 1); plBuildForm(); }
+function plMove(i){ const s = plState.stops; s.splice(i - 1, 0, s.splice(i, 1)[0]); plBuildForm(); }
+function plUseTpl(i){ plState.stops = PL_TPL[i].s.map(x => ({town: x[0], days: x[1]})); plBuildForm(); plGenerate(); }
 
 // Interessen etwas großzügiger auslegen (eine "Sehenswürdigkeit" ist oft als Kultur/Aussicht getaggt)
 const PL_EXPAND = {sight:['sight','culture','view'], food:['food','cafe'], cafe:['cafe','food'], bar:['bar'], nature:['nature','beach','view'], view:['view'], beach:['beach','nature'], culture:['culture','sight'], shop:['shop']};
@@ -8976,75 +9140,158 @@ function plPlacesFor(town){
   // Sortierung: eigene Hidden Gems zuerst, dann nach Bewertung
   return list.sort((a, b) => (a.kind === 'gem' ? -1 : 0) - (b.kind === 'gem' ? -1 : 0) || (+b.rating || 0) - (+a.rating || 0));
 }
-function plGenerate(){
-  const out = document.getElementById('pl-out'); if (!out) return;
-  const town = plState.town, days = Math.max(1, Math.min(30, plState.days | 0 || 5));
-  const tinfo = plTowns().find(x => x.key === town) || {flag: '📍', label: town, cc: ''};
-  const all = plPlacesFor(town);
-  const gems = all.filter(m => m.kind === 'gem');
-  if (!all.length){ out.innerHTML = `<div class="pl-empty">${t('pl_none')}</div>`; out.scrollIntoView({behavior: 'smooth', block: 'start'}); return; }
-  // pro Tag ~4 Stopps, sanft verteilt (Round-Robin für Abwechslung)
-  const perDay = plState.style === 'comfort' ? 3 : 4;
-  const picked = all.slice(0, days * perDay);
-  const dayBuckets = Array.from({length: days}, () => []);
-  picked.forEach((m, i) => dayBuckets[i % days].push(m));
-  const styleLbl = t('pl_style_' + plState.style);
-  const stayBtns = (plState.style === 'budget'
-      ? `<a class="pl-book" href="${plHostels(town)}" target="_blank" rel="noopener">🛏️ ${t('pl_stay_hostel')}</a><a class="pl-book" href="${plHotels(town)}" target="_blank" rel="noopener">⭐ ${t('pl_stay_hotels')}</a>`
-      : `<a class="pl-book" href="${plHotels(town)}" target="_blank" rel="noopener">⭐ ${t('pl_stay_hotels')}</a><a class="pl-book" href="${plAirbnb(town)}" target="_blank" rel="noopener">🏠 ${t('pl_stay_apart')}</a>`);
-  const place = m => {
-    const tags = `${MP_CATS[m.cat] || '📍'} ${t('cat_' + (m.cat || 'sight'))} ${m.rating ? ' · ' + mpStars(m.rating) : ''}${m.price && m.price !== '?' ? ' · ' + esc(mpPriceLabel(m.price)) : ''}`;
-    return `<div class="pl-place">
-      <div class="pl-place-h">${m.kind === 'gem' ? '<span class="pl-badge gem">💎</span>' : ''}<span class="pl-place-t">${esc(m.flag || '📍')} ${esc(stripTags(Lz(m, 'city')))}</span></div>
-      <div class="pl-place-meta">${tags}</div>
-      <div class="pl-place-s">${esc(stripTags(Lz(m, 'title')))}</div>
-      <div class="pl-place-links"><a href="${mpGoogle(m)}" target="_blank" rel="noopener">🗺️ ${t('pl_open_maps')}</a><a href="${mpDir(m)}" target="_blank" rel="noopener">🧭 ${t('pl_route')}</a></div>
-    </div>`;
+
+// ── Plan bauen ──
+function plGenerate(quiet){
+  const perDay = plState.style === 'comfort' ? 3 : 4, used = new Set(); plOpen = {};
+  plPlan = {perDay: perDay, stops: plState.stops.map(s => {
+    const all = plPlacesFor(s.town).filter(m => !used.has(m)), n = s.days * perDay, pick = all.slice(0, n);
+    pick.forEach(m => used.add(m));
+    return {town: s.town, days: plCluster(pick, s.days), pool: all.slice(n)};
+  })};
+  plDraw(quiet ? 0 : 1);
+}
+function plStopPlace(si, di, pi, mode){
+  const s = plPlan.stops[si], day = s.days[di];
+  if (mode === 'add'){ if (s.pool.length) day.push(s.pool.shift()); }
+  else { const old = day[pi]; if (mode === 'swap' && s.pool.length) day.splice(pi, 1, s.pool.shift()); else day.splice(pi, 1); s.pool.push(old); }
+  s.days[di] = plOrder(day); plDraw(0);
+}
+function plBudgetHtml(){
+  const own = parseFloat(plState.budget) || 0; let sum = 0, miss = 0;
+  const e = n => lang === 'en' ? '€' + nf(Math.round(n)) : nf(Math.round(n)) + ' €';
+  const rows = plState.stops.map(s => {
+    const k = KK_DEST.find(x => x.k === PL_KK[s.town]), c = k && k[plState.style], day = own || (c ? c.stay + c.food + c.transport + c.fun : 0);
+    if (!day){ miss++; return `<div><span>${esc(plTown(s.town).label)}</span><b>–</b></div>`; }
+    sum += day * s.days; return `<div><span>${esc(plTown(s.town).label)} · ${plDaysLbl(s.days)} × ${e(day)}</span><b>${e(day * s.days)}</b></div>`;
+  }).join('');
+  return `<div class="pl-block"><div class="pl-block-h">💶 ${t('pl_cost')}</div>
+    ${sum ? `<div class="pl-cost">${rows}<div class="sum"><span>${t('pl_cost_pp')}</span><b>${miss ? '≥ ' : '≈ '}${e(sum)}</b></div>${plState.ppl > 1 ? `<div class="sum"><span>${t('pl_cost_all', {n: plState.ppl})}</span><b>${miss ? '≥ ' : '≈ '}${e(sum * plState.ppl)}</b></div>` : ''}</div>` : ''}
+    <div class="pl-note">${t(own ? 'pl_cost_own' : miss ? 'pl_cost_miss' : 'pl_cost_note')}</div></div>`;
+}
+function plLegsHtml(){
+  const ad = `<small>${t('pl_ad')}</small>`, out = [], S = plState.stops; let day = 0;
+  const leg = (a, b, d) => {
+    const A = a.key ? a : null, km = A && a.lat && b.lat ? plKm(a, b) : 0, eu = (!A || MP_CONT[a.cc] === 'EU') && MP_CONT[b.cc] === 'EU';
+    const isle = PL_ISLE[b.key] || (A && PL_ISLE[a.key]), land = !isle && (!A || !b.key || km < 900), fly = isle || !A || !b.key || km > 450;
+    const na = A ? a.label_en : a.label, nb = b.key ? b.label_en : b.label;
+    out.push(`<div class="pl-leg"><div class="pl-leg-h"><b>${esc(a.label || '…')} → ${esc(b.label)}</b><span>${d ? plFmt(d) : ''}${km ? (d ? ' · ' : '') + t('pl_air', {n: nf(Math.round(km / 5) * 5 || 5)}) : ''}</span></div><div class="pl-book-row">
+      ${land && eu ? `<a class="pl-book aff" href="${PL_OMIO}" target="_blank" rel="noopener sponsored">🚆 ${t('pl_omio')} ${ad}</a>` : land && na ? `<a class="pl-book" href="https://www.google.com/maps/dir/?api=1&origin=${plEnc(na)}&destination=${plEnc(nb)}&travelmode=transit" target="_blank" rel="noopener">🚌 ${t('pl_conn')}</a>` : ''}
+      ${fly ? `<a class="pl-book" href="${plFlights(na, nb, d ? plIso(d) : '')}" target="_blank" rel="noopener">✈️ ${t('pl_flights')}</a>` : ''}</div></div>`);
   };
+  const home = {label: plState.from.trim(), label_en: plState.from.trim(), cc: ''};
+  leg(home.label ? home : {label: t('pl_home'), label_en: '', cc: ''}, plTown(S[0].town), plDate(0));
+  for (let i = 1; i < S.length; i++){ day += S[i - 1].days; if (S[i].town !== S[i - 1].town) leg(plTown(S[i - 1].town), plTown(S[i].town), plDate(day)); }
+  return out.join('');
+}
+// Events aus dem Kalender, die in die Reise fallen
+function plEventsHtml(){
+  if (!plDate(0)) return ''; let off = 0; const hits = [];
+  plState.stops.forEach(s => {
+    const a = plIso(plDate(off)), b = plIso(plDate(off + s.days - 1)), tn = plTown(s.town); off += s.days;
+    (HG.events || []).forEach(e => { if (e.date && e.date <= b && (e.end || e.date) >= a && [s.town, tn.label_en].some(n => (e.place + ' ' + (e.place_en || '')).indexOf(n) > -1) && hits.indexOf(e) < 0) hits.push(e); });
+  });
+  return hits.length ? `<div class="pl-block"><div class="pl-block-h">🎉 ${t('pl_events')}</div>${hits.map(e => `<div class="pl-ev"><b>${esc(stripTags(Lz(e, 'title')))}</b><span>${evRange(e)} · ${esc(Lz(e, 'place'))}</span></div>`).join('')}</div>` : '';
+}
+// Checkliste mit Fristen ab Reisedatum
+function plTodo(){
+  const eu = plState.stops.every(s => MP_CONT[plTown(s.town).cc] === 'EU');
+  return [['doc', 60], ['go', 56], ['bed', 42], eu ? null : ['ins', 30], ['tix', 21], eu ? null : ['sim', 3], ['pack', 2]].filter(Boolean);
+}
+function plTodoHtml(){
+  const done = plChecks(), now = new Date();
+  return `<div class="pl-block"><div class="pl-block-h">✅ ${t('pl_todo')}</div><div class="pl-todo">${plTodo().map(x => {
+    const d = plDate(-x[1]), due = d ? (d < now ? t('pl_now') : t('pl_by', {d: plFmt(d, {day: 'numeric', month: 'short'})})) : '';
+    const more = x[0] === 'sim' ? ` <a href="${PL_ESIM}" target="_blank" rel="noopener sponsored">eSIM -20% (${t('pl_ad')})</a>` : x[0] === 'pack' ? ` <a href="#/packliste">${t('pl_pack_link')}</a>` : '';
+    return `<label><input type="checkbox"${done[x[0]] ? ' checked' : ''} onchange="plCheck('${x[0]}',this.checked)"><span>${t('pl_td_' + x[0])}${more}</span>${due ? `<em>${due}</em>` : ''}</label>`;
+  }).join('')}</div></div>`;
+}
+function plDraw(scroll){
+  const out = document.getElementById('pl-out'); if (!out || !plPlan) return;
+  const total = plTotal(), d0 = plDate(0), d1 = plDate(total - 1); let day = 0, work = 0;
+  if (d0) for (let i = 0; i < total; i++){ const w = plDate(i).getDay(); if (w && w < 6) work++; }
+  const place = (m, si, di, pi) => `<div class="pl-place">
+      <div class="pl-place-h">${m.kind === 'gem' ? '<span class="pl-badge gem">💎</span>' : ''}<span class="pl-place-t">${esc(stripTags(Lz(m, 'city')))}</span></div>
+      <div class="pl-place-meta">${MP_CATS[m.cat] || '📍'} ${t('cat_' + (m.cat || 'sight'))}${m.price && m.price !== '?' ? ' · ' + esc(mpPriceLabel(m.price)) : ''}</div>
+      <div class="pl-place-s">${esc(stripTags(Lz(m, 'title')))}</div>
+      <div class="pl-place-links"><a href="${mpGoogle(m)}" target="_blank" rel="noopener">🗺️ ${t('pl_open_maps')}</a>${plPlan.stops[si].pool.length ? `<button type="button" onclick="plStopPlace(${si},${di},${pi},'swap')">🔄 ${t('pl_swap')}</button>` : ''}<button type="button" onclick="plStopPlace(${si},${di},${pi},'drop')">✕ ${t('pl_drop')}</button></div>
+    </div>`;
+  const stops = plPlan.stops.map((s, si) => {
+    const tn = plTown(s.town), a = plDate(day), b = plDate(day + s.days.length), g = PL_GUIDE[s.town];
+    const days = s.days.map((x, di) => {
+      const km = plDayKm(x), dd = plDate(day); day++;
+      const k = si + '.' + di; return `<details class="pl-day"${(k in plOpen ? plOpen[k] : di === 0) ? ' open' : ''} ontoggle="plOpen['${k}']=this.open"><summary class="pl-day-h"><span>${t('pl_day', {n: day})}${dd ? ' · ' + plFmt(dd) : ''}<small>${x.slice(0, 3).map(m => esc(stripTags(Lz(m, 'city')))).join(' · ')}</small></span></summary>${x.length > 1 ? `<a class="pl-dayroute" href="${plDayMap(x)}" target="_blank" rel="noopener">${km > 12 ? '🚆' : '🚶'} ${t('pl_km', {n: nf(km < 10 ? Math.round(km * 10) / 10 : Math.round(km))})} · ${t('pl_dayroute')} ↗</a>` : ''}${x.map((m, pi) => place(m, si, di, pi)).join('') || `<div class="pl-note">${t('pl_free')}</div>`}${s.pool.length ? `<button type="button" class="plx-add sm" onclick="plStopPlace(${si},${di},0,'add')">+ ${t('pl_addplace')}</button>` : ''}</details>`;
+    }).join('');
+    const bed = plState.style === 'budget' ? `<a class="pl-book" href="${plHostels(s.town)}" target="_blank" rel="noopener">🛏️ ${t('pl_stay_hostel')}</a>` : `<a class="pl-book" href="${plAirbnb(s.town)}" target="_blank" rel="noopener">🏠 ${t('pl_stay_apart')}</a>`;
+    return `<div class="pl-block pl-city"><div class="pl-city-h"><h3>${esc(tn.flag)} ${esc(tn.label)}</h3><span>${plDaysLbl(s.days.length)}${a ? ' · ' + plFmt(a) : ''}</span></div>
+      ${plTipHtml(s.town)}
+      <div class="pl-book-row"><a class="pl-book" href="${plHotels(s.town, a ? plIso(a) : '', b ? plIso(b) : '')}" target="_blank" rel="noopener">⭐ ${t('pl_stay_hotels')}</a>${bed}<a class="pl-book aff" href="${plGyg(s.town)}" target="_blank" rel="noopener sponsored">🎟️ ${t('pl_gyg')} <small>${t('pl_ad')}</small></a>${g ? `<a class="pl-book" href="${lang === 'de' ? 'de/guide/' + g[0] : 'en/guide/' + g[1]}/">📖 ${t('pl_guide')}</a>` : ''}<button type="button" class="pl-book" onclick="plShowOnMap('${esc(tn.cc)}','${jsq(s.town)}')">📍 ${t('pl_map')}</button></div>
+      <div class="pl-days">${days}</div></div>`;
+  }).join('');
   out.innerHTML = `
     <div class="pl-result">
       <div class="pl-res-head">
-        <div class="pl-res-city">${esc(tinfo.flag)} ${esc(tinfo.label)}</div>
-        <div class="pl-res-meta">${t('pl_intro_days', {n: days})} · ${esc(styleLbl)} · ${t('pl_per_day', {n: perDay})}</div>
+        <div class="pl-res-city">${plState.stops.map(s => esc(plTown(s.town).label)).join(' <i>→</i> ')}</div>
+        <div class="pl-res-meta">${plDaysLbl(total)}${d0 ? ' · ' + plFmt(d0) + ' – ' + plFmt(d1, {weekday: 'short', day: 'numeric', month: 'short', year: 'numeric'}) : ''} · ${esc(t('pl_style_' + plState.style))}</div>
+        ${d0 ? `<div class="pl-pto">🏖️ ${work === 1 ? t('pl_pto1') : t('pl_pto', {n: work})}</div>` : ''}
       </div>
-      ${plTipHtml(town)}
-
-      <div class="pl-block">
-        <div class="pl-block-h">🚆 ${t('pl_transport')}</div>
-        <div class="pl-book-row">
-          <a class="pl-book aff" href="${PL_OMIO}" target="_blank" rel="noopener sponsored">🚆 ${t('pl_omio')}</a>
-          <a class="pl-book" href="${plFlights(town)}" target="_blank" rel="noopener">✈️ ${t('pl_flights')}</a>
-        </div>
-        <div class="pl-code">🎟️ ${t('pl_omio_code', {c: PL_OMIO_CODE})}</div>
-        <div class="pl-note">${t('pl_transport_note')}</div>
-      </div>
-
-      <div class="pl-block">
-        <div class="pl-block-h">🛏️ ${t('pl_stay')}</div>
-        <div class="pl-book-row">${stayBtns}</div>
-        <div class="pl-note">${t('pl_stay_note')}</div>
-      </div>
-
-      <div class="pl-block">
-        <div class="pl-block-h">🎟️ ${t('pl_activities')}</div>
-        <div class="pl-book-row"><a class="pl-book aff" href="${plGyg(town)}" target="_blank" rel="noopener sponsored">✦ ${t('pl_gyg')}</a></div>
-      </div>
-
-      ${gems.length ? `<div class="pl-block pl-gems"><div class="pl-block-h">💎 ${t('pl_gems_here')}</div><div class="pl-note">${gems.map(g => esc(stripTags(Lz(g, 'city')))).join(' · ')}</div></div>` : ''}
-
-      <div class="pl-block">
-        <div class="pl-block-h">🗓️ ${t('pl_plan')}</div>
-        <div class="pl-days">${dayBuckets.map((b, i) => `<div class="pl-day"><div class="pl-day-h">${t('pl_day', {n: i + 1})}</div>${b.map(place).join('')}</div>`).join('')}</div>
-      </div>
-
       <div class="pl-actions">
-        <button class="btn-g" type="button" onclick="plShowOnMap('${esc(tinfo.cc)}','${jsq(town)}')">📍 ${t('pl_map')}</button>
-        <button class="btn-o" type="button" onclick="window.print()">🖨️ ${t('pl_print')}</button>
+        <button class="btn-g" type="button" onclick="plShare()">📤 ${t('pl_share')}</button>
+        <button class="btn-o" type="button" onclick="plSave()">💾 ${t('pl_save')}</button>
+        ${d0 ? `<button class="btn-o" type="button" onclick="plIcs()">🗓️ ${t('pl_ics')}</button>` : ''}
+        <button class="btn-o" type="button" onclick="plPrint()">🖨️ ${t('pl_print')}</button>
       </div>
+      <div class="pl-block"><div class="pl-block-h">🚆 ${t('pl_transport')}</div>${plLegsHtml()}<div class="pl-code">🎟️ ${t('pl_omio_code', {c: PL_OMIO_CODE})}</div></div>
+      ${plBudgetHtml()}${plEventsHtml()}
+      ${stops}
+      ${plTodoHtml()}
       <div class="pl-disc">${t('pl_disclaimer')}</div>
     </div>`;
-  out.scrollIntoView({behavior: 'smooth', block: 'start'});
+  if (scroll) out.scrollIntoView({behavior: 'smooth', block: 'start'});
 }
+
+// ── Teilen, Speichern, Kalender ──
+function plQuery(){
+  const c = Object.keys(plState.cats).filter(k => plState.cats[k]), q = new URLSearchParams();
+  q.set('plan', plState.stops.map(s => s.town + '~' + s.days).join('_'));
+  if (plState.style !== 'normal') q.set('st', plState.style);
+  if (c.length) q.set('c', c.join('.'));
+  if (plState.start) q.set('d', plState.start);
+  if (plState.from.trim()) q.set('v', plState.from.trim());
+  if (plState.ppl > 1) q.set('p', plState.ppl);
+  if (plState.budget) q.set('b', plState.budget);
+  return q.toString();
+}
+function plLoad(str){
+  const q = new URLSearchParams(str), ks = new Set(plTowns().map(x => x.key));
+  const stops = (q.get('plan') || '').split('_').map(x => { const a = x.split('~'); return {town: a[0], days: Math.max(1, Math.min(14, parseInt(a[1]) || 2))}; }).filter(s => ks.has(s.town)).slice(0, PL_MAX_STOPS);
+  if (!stops.length) return false;
+  plState.stops = stops; plState.style = ['budget', 'normal', 'comfort'].indexOf(q.get('st')) > -1 ? q.get('st') : 'normal';
+  plState.cats = {}; (q.get('c') || '').split('.').forEach(k => { if (PL_EXPAND[k]) plState.cats[k] = true; });
+  plState.start = /^\d{4}-\d{2}-\d{2}$/.test(q.get('d') || '') ? q.get('d') : ''; plState.from = (q.get('v') || '').slice(0, 40);
+  plState.ppl = Math.max(1, Math.min(12, parseInt(q.get('p')) || 1)); plState.budget = parseFloat(q.get('b')) > 0 ? String(parseFloat(q.get('b'))) : '';
+  return true;
+}
+function plName(q){ const p = new URLSearchParams(q), xs = (p.get('plan') || '').split('_').map(x => plTown(x.split('~')[0]).label); return xs.join(' → ') + (p.get('d') ? ' · ' + p.get('d').split('-').reverse().join('.') : ''); }
+function plSaved(){ try{ const a = JSON.parse(safeLS.getItem('hga-pl-saved') || '[]'); return Array.isArray(a) ? a : []; }catch(e){ return []; } }
+function plSave(){ const q = plQuery(), a = plSaved().filter(x => x.q !== q); a.unshift({q: q}); safeLS.setItem('hga-pl-saved', JSON.stringify(a.slice(0, 10))); plBuildForm(); hgToast(t('pl_saved_ok')); }
+function plOpenSaved(i){ const s = plSaved()[i]; if (s && plLoad(s.q)){ plBuildForm(); plGenerate(); } }
+function plDelSaved(i){ const a = plSaved(); a.splice(i, 1); safeLS.setItem('hga-pl-saved', JSON.stringify(a)); plBuildForm(); }
+function plCheckKey(){ return plState.stops.map(s => s.town).join('_') + '|' + plState.start; }
+function plChecks(){ try{ return (JSON.parse(safeLS.getItem('hga-pl-check') || '{}') || {})[plCheckKey()] || {}; }catch(e){ return {}; } }
+function plCheck(k, v){ let a = {}; try{ a = JSON.parse(safeLS.getItem('hga-pl-check') || '{}') || {}; }catch(e){} const c = a[plCheckKey()] || (a[plCheckKey()] = {}); c[k] = v ? 1 : 0; safeLS.setItem('hga-pl-check', JSON.stringify(a)); }
+async function plShare(){
+  const url = location.origin + location.pathname + '?' + plQuery() + '&lang=' + lang + '#/planer';
+  const title = plState.stops.map(s => plTown(s.town).label).join(' → ');
+  try{ if (navigator.share){ await navigator.share({title: title, url: url}); return; } }catch(e){ if (e && e.name === 'AbortError') return; }
+  try{ await navigator.clipboard.writeText(url); hgToast(t('pl_copied')); }catch(e){ window.prompt(t('pl_share'), url); }
+}
+function plIcs(){
+  const items = []; let day = 0;
+  plPlan.stops.forEach(s => s.days.forEach(x => { const a = plIso(plDate(day)); day++; items.push({uid: 'plan-' + a + '-' + day, allDay: true, start: a.replace(/-/g, ''), end: plIso(plDate(day)).replace(/-/g, ''), summary: plTown(s.town).label + ' · ' + t('pl_day', {n: day}), location: plTown(s.town).label, desc: x.map(m => stripTags(Lz(m, 'city'))).join('\n') + '\nHiddenGem.Atlas'}); }));
+  hgDownload('hiddengem-trip.ics', icsBuild(plState.stops.map(s => plTown(s.town).label).join(' - '), items));
+}
+function plPrint(){ document.querySelectorAll('#pl-out details').forEach(d => { d.open = true; }); setTimeout(() => window.print(), 80); }
 function plShowOnMap(cc, town){
   gTo('momente');
   setTimeout(() => {
@@ -9058,7 +9305,15 @@ function plShowOnMap(cc, town){
     }catch(e){}
   }, 220);
 }
-function renderPlanner(){ plBuildForm(); }
+function renderPlanner(){
+  // Geteilter Link: ?plan=… einmal laden, danach Adresse aufräumen
+  if (!plUrlDone && plTowns().length){
+    const q = new URLSearchParams(location.search);
+    if (!q.has('plan')) plUrlDone = true;
+    else if (plLoad(location.search)){ plUrlDone = true; history.replaceState(null, '', location.pathname + location.hash); plBuildForm(); plGenerate(true); return; }
+  }
+  plBuildForm(); if (plPlan) plDraw(0);
+}
 HG.onRender(renderPlanner);
 
 

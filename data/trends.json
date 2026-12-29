@@ -2,7 +2,7 @@
   "updated": "29.12.2026",
   "generated": "2026-12-29T13:23:08.061Z",
   "maxAgeDays": 14,
-  "count": 7,
+  "count": 4,
   "items": [
     {
       "id": "auto-gen-z-has-a-different-take-on-wellness-and-it-",
@@ -19,34 +19,6 @@
       "desc": "Wellnessreisen sind kein neuer Trend: Reiseziele, Unterkünfte und Reiseveranstalter entwickeln seit langem Produkte und Dienstleistungen rund um Entspannung und ruhige Erholung. Aber jüngere Reisende gehen diesen Trend in eine neue Richtung, ..."
     },
     {
-      "id": "auto-skift-megatrends-l-a-2027-the-premiere-lands-a",
-      "cat": "International",
-      "cat_en": "International",
-      "verdict": "watch",
-      "lang": "en",
-      "date": "2026-12-23",
-      "src": "Skift",
-      "url": "https://skift.com/2026/12/23/announcing-skift-megatrends-la-2027/",
-      "title_en": "Skift Megatrends L.A. 2027: The Premiere Lands at LAX",
-      "desc_en": "Skift Megatrends comes to Los Angeles on January 14. At LAX, Skift’s research team and the executives behind the trends will put the 2027 report to the test in front of travel leaders.",
-      "title": "Skift Megatrends L.A. 2027: Die Premiere landet am LAX",
-      "desc": "Skift Megatrends kommt am 14. Januar nach Los Angeles. Am LAX werden das Forschungsteam von Skift und die Führungskräfte hinter den Trends den Bericht 2027 vor Reiseführern auf die Probe stellen."
-    },
-    {
-      "id": "auto-the-trouble-with-room-nights-as-a-measure-of-o",
-      "cat": "International",
-      "cat_en": "International",
-      "verdict": "watch",
-      "lang": "en",
-      "date": "2026-12-22",
-      "src": "Skift",
-      "url": "https://skift.com/2026/12/22/the-trouble-with-room-nights-as-a-measure-of-ota-momentum/",
-      "title_en": "The Trouble With Room Nights as a Measure of OTA Momentum",
-      "desc_en": "An online travel agency could report record room nights while its consumer businesses are losing competitive relevance. Agentic AI could accelerate a trend that the industry's most closely watched performance metric does little to ...",
-      "title": "Das Problem mit Übernachtungen als Maß für die OTA-Momentum",
-      "desc": "Ein Online-Reisebüro könnte Rekordübernachtungen vermelden, während seine Verbrauchergeschäfte an Wettbewerbsfähigkeit verlieren. Agentische KI könnte den Trend beschleunigen, dass die meistbeachtete Leistungsmetrik der Branche wenig dazu beiträgt ..."
-    },
-    {
       "id": "auto-the-2027-travel-megatrends-ai-affordability-an",
       "cat": "International",
       "cat_en": "International",
@@ -59,20 +31,6 @@
       "desc_en": "Sarah Kopit is joined by Skift Managing Editor Lex Harris to break down the travel trends shaping 2027, from AI and the growing importance of trust to rising travel costs, creator-led content, and the changing economics of airlines and ...",
       "title": "Die Reise-Megatrends 2027: KI, Erschwinglichkeit und was als nächstes kommt",
       "desc": "Sarah Kopit wird von Skift-Chefredakteur Lex Harris begleitet, um die Reisetrends für das Jahr 2027 aufzuschlüsseln, von KI und der wachsenden Bedeutung von Vertrauen bis hin zu steigenden Reisekosten, von Erstellern geleiteten Inhalten und der sich ändernden Wirtschaftlichkeit von Fluggesellschaften und ..."
-    },
-    {
-      "id": "auto-skift-megatrends-nyc-2027-now-streaming-live-o",
-      "cat": "International",
-      "cat_en": "International",
-      "verdict": "watch",
-      "lang": "en",
-      "date": "2026-12-17",
-      "src": "Skift",
-      "url": "https://skift.com/2026/12/17/announcing-skift-megatrends-nyc-2027/",
-      "title_en": "Skift Megatrends NYC 2027: Now Streaming, Live on Stage",
-      "desc_en": "Megatrends 2027 are now streaming on Skiftflix. On January 19, Skift's research team and the executives behind the trends test them live in New York.",
-      "title": "Skift Megatrends NYC 2027: Jetzt im Stream, live auf der Bühne",
-      "desc": "Megatrends 2027 streamen jetzt auf Skiftflix. Am 19. Januar testen das Forschungsteam von Skift und die Führungskräfte hinter den Trends diese live in New York."
     },
     {
       "id": "auto-the-48-night-visitor-what-two-decades-of-selli",
