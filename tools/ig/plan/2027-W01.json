@@ -12,10 +12,11 @@
     {
      "kind": "hook",
      "dur": 2.6,
-     "bg": "V:cala-marmols@0.2",
+     "bg": "V:cala-marmols@0.9",
      "title": "In 2027, stop booking the *obvious.*",
      "sub": "4 swaps I’d make every time.",
-     "shade": "both"
+     "shade": "both",
+     "speed": 0.8
     },
     {
      "kind": "swap",
