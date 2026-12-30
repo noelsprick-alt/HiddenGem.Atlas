@@ -1,0 +1,169 @@
+{
+ "stories": [
+  {
+   "id": "2026-12-31_gem-matcher",
+   "day": "thu",
+   "small": "Answer 4 questions, get",
+   "big": "*your* 2027",
+   "after": "one hidden gem, not fifty",
+   "src": "P:pula-sonnenuntergang",
+   "sticker": "Link: Find mine",
+   "link": "https://hiddengematlas.com/?lang=en#/gem-matcher"
+  },
+  {
+   "id": "2027-01-01_trip-planner",
+   "day": "fri",
+   "small": "One trip beats",
+   "big": "10 *goals*",
+   "after": "plan it today, it’s free",
+   "src": "P:krabi-treppe",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "sticker": "Link: Plan it",
+   "link": "https://hiddengematlas.com/?lang=en#/planer"
+  },
+  {
+   "id": "2027-01-02_gem-or-must-see",
+   "day": "sat",
+   "small": "One hour left in",
+   "big": "Pula",
+   "after": "where do you go?",
+   "split": [
+    {
+     "src": "P:pula-arena",
+     "focus": [
+      0.35,
+      0.6
+     ],
+     "label": "The arena"
+    },
+    {
+     "src": "P:pula-klosterhof",
+     "label": "The quiet cloister"
+    }
+   ],
+   "sticker": "Umfrage: Must-see / Hidden gem",
+   "link": ""
+  },
+  {
+   "id": "2027-01-03_guest-book",
+   "day": "sun",
+   "small": "This year I learn to",
+   "big": "steer a *boat*",
+   "after": "what should I know on day one?",
+   "src": "P:pula-fischerboot",
+   "sticker": "Fragen-Sticker: Tell me",
+   "link": ""
+  },
+  {
+   "id": "2027-01-04_passport",
+   "day": "mon",
+   "small": "How many countries can",
+   "big": "*you* stamp?",
+   "after": "free passport game, no sign-up",
+   "src": "P:budapest-kettenbruecke-nacht",
+   "g": {
+    "lift": 0.25
+   },
+   "sticker": "Link: Get my passport · Fragen-Sticker: My number",
+   "link": "https://hiddengematlas.com/?lang=en#/reisepass"
+  },
+  {
+   "id": "2027-01-05_quiz-a",
+   "day": "tue",
+   "small": "You pay €100. The app keeps",
+   "big": "how *much?*",
+   "after": "yesterday’s reel gave it away",
+   "src": "P:marrakesch-riad-pool",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "sticker": "Quiz: Up to €5 / Up to €15 / Up to €25 ✓",
+   "link": ""
+  },
+  {
+   "id": "2027-01-05_quiz-b",
+   "day": "tue",
+   "sign": "The answer.",
+   "small": "The app keeps up to",
+   "big": "€25",
+   "after": "so call. ask for €90. you both win",
+   "src": "P:qanat-terrasse",
+   "drop": 230,
+   "sticker": "Link: 12,000+ more questions",
+   "link": "https://hiddengematlas.com/quiz/"
+  },
+  {
+   "id": "2027-01-06_trend-radar",
+   "day": "wed",
+   "small": "Travel gets pricier in 2027.",
+   "big": "less *or* smarter?",
+   "after": "real trend, honest vote",
+   "src": "P:prag-kleinseite-tram",
+   "sticker": "Umfrage: Travel less / Travel smarter · Link",
+   "link": "https://hiddengematlas.com/?lang=en#/trends"
+  },
+  {
+   "id": "2027-01-07_gem-matcher",
+   "day": "thu",
+   "small": "No thinking. You wake up at the",
+   "big": "sea *or* summit?",
+   "after": "I’ll tell you where",
+   "src": "V:cala-almunia@1",
+   "drop": 230,
+   "sticker": "Umfrage: Sea / Summit · Link",
+   "link": "https://hiddengematlas.com/?lang=en#/gem-matcher"
+  },
+  {
+   "id": "2027-01-08_trip-planner",
+   "day": "fri",
+   "small": "It’s Friday, 5 pm.",
+   "big": "3 cities, *1 tap*",
+   "after": "Ghent, Antwerp, Brussels by train",
+   "src": "P:antwerpen-grote-markt",
+   "focus": [
+    0.75,
+    0.5
+   ],
+   "drop": 330,
+   "sticker": "Link: Take the route",
+   "link": "https://hiddengematlas.com/?lang=en#/planer"
+  },
+  {
+   "id": "2027-01-09_gem-or-must-see",
+   "day": "sat",
+   "small": "One free day on",
+   "big": "Mallorca",
+   "after": "where do you go?",
+   "split": [
+    {
+     "src": "P:palma-kathedrale",
+     "label": "The cathedral"
+    },
+    {
+     "src": "P:cala-marmols-abstieg",
+     "label": "The beach without a road"
+    }
+   ],
+   "sticker": "Umfrage: Must-see / Hidden gem · Link",
+   "link": "https://hiddengematlas.com/g/mallorca/"
+  },
+  {
+   "id": "2027-01-10_guest-book",
+   "day": "sun",
+   "small": "Snow holiday. I take the",
+   "big": "skis *or* board?",
+   "after": "you vote, I live with it",
+   "src": "P:zugspitze-wetterstein-panorama",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sticker": "Umfrage: Skis / Snowboard",
+   "link": ""
+  }
+ ]
+}

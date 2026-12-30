@@ -1,0 +1,1701 @@
+{
+ "reels": [
+  {
+   "id": "2027-01-01_tell-no-one",
+   "k": "note",
+   "open": {
+    "small": "Don’t tell anyone",
+    "big": "your *goals*",
+    "after": "it’s ruining them"
+   },
+   "shots": [
+    {
+     "src": "P:zuhause-balkon",
+     "dur": 1.75,
+     "peek": [
+      0.56,
+      0.54,
+      1.25
+     ],
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "grade": {
+      "lift": 0.35
+     }
+    },
+    {
+     "src": "P:duesseldorf-rheinufer",
+     "dur": 0.8,
+     "focus": [
+      0.35,
+      0.6
+     ],
+     "drop": 330
+    },
+    {
+     "src": "P:gelsenkirchen-ruhrgebiet-noel",
+     "dur": 0.8,
+     "focus": [
+      0.72,
+      0.4
+     ],
+     "drop": 560
+    },
+    {
+     "src": "V:aonang-muay-thai@3.4",
+     "dur": 0.8,
+     "focus": [
+      0.7,
+      0.8
+     ],
+     "zoom": [
+      1.3,
+      1.36
+     ],
+     "drop": 400
+    },
+    {
+     "src": "V:krabi-roller@8.2",
+     "dur": 1.2,
+     "via": 1,
+     "tint": {
+      "s": 0.3,
+      "y0": 0.3,
+      "y1": 0.7
+     }
+    },
+    {
+     "src": "V:krabi-roller@11.7",
+     "dur": 1.2,
+     "tint": {
+      "s": 0.3,
+      "y0": 0.3,
+      "y1": 0.7
+     }
+    },
+    {
+     "src": "V:lungau-gipfelkreuz@3.2",
+     "dur": 1.1,
+     "via": 1
+    },
+    {
+     "src": "V:lungau-grat@1",
+     "dur": 1.1
+    },
+    {
+     "src": "P:zuhause-balkon",
+     "dur": 2.6,
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "peekout": [
+      0.56,
+      0.54,
+      1.25
+     ],
+     "grade": {
+      "lift": 0.35
+     }
+    }
+   ],
+   "texts": [
+    {
+     "small": "Once people know,",
+     "big": "you do *less*",
+     "after": "Gollwitzer, 2009",
+     "in": 1.75,
+     "out": 4.15
+    },
+    {
+     "small": "",
+     "big": "",
+     "after": "",
+     "in": 4.15,
+     "out": 6.55,
+     "card": "notes",
+     "y": 420,
+     "w": 860
+    },
+    {
+     "small": "Post it when",
+     "big": "it’s *done*",
+     "after": "no shame, no pressure",
+     "in": 6.55,
+     "out": 8.75
+    }
+   ],
+   "close": {
+    "small": "Send this to someone who",
+    "big": "won’t *shut up*",
+    "after": "in January",
+    "dur": 2.6
+   },
+   "bells": [
+    8.9
+   ]
+  },
+  {
+   "id": "2027-01-02_dont-book-bruges",
+   "k": "city",
+   "open": {
+    "small": "Don’t book",
+    "big": "Bruges",
+    "after": "you’re early for the wrong city"
+   },
+   "shots": [
+    {
+     "src": "P:gent-graslei",
+     "dur": 1.75,
+     "peek": [
+      0.33,
+      0.66,
+      1.3
+     ],
+     "focus": [
+      0.35,
+      0.5
+     ]
+    },
+    {
+     "src": "V:gent-giebelhaeuser@0",
+     "dur": 0.7,
+     "via": 1
+    },
+    {
+     "src": "V:gent-korenmarkt@1",
+     "dur": 0.7
+    },
+    {
+     "src": "P:gent-aperol",
+     "dur": 0.7,
+     "drop": 300
+    },
+    {
+     "src": "P:pula-arena",
+     "dur": 1.0666666666666667,
+     "via": 1,
+     "focus": [
+      0.8,
+      0.5
+     ],
+     "zoom": [
+      1.02,
+      1.08
+     ],
+     "drop": 330
+    },
+    {
+     "src": "V:pula-arena-nacht@0.3",
+     "dur": 1.033,
+     "grade": {
+      "lift": 0.35
+     }
+    },
+    {
+     "src": "V:lungau-gipfelkreuz@3.4",
+     "dur": 0.7,
+     "via": 1
+    },
+    {
+     "src": "V:lungau-grat@1",
+     "dur": 0.7
+    },
+    {
+     "src": "V:lungau-alm@1",
+     "dur": 0.7
+    },
+    {
+     "src": "V:cala-almunia@1",
+     "dur": 1.0666666666666667,
+     "via": 1,
+     "drop": 230
+    },
+    {
+     "src": "V:cala-almunia@2",
+     "dur": 1.033,
+     "drop": 230,
+     "zoom": [
+      1.3,
+      1.36
+     ]
+    },
+    {
+     "src": "P:gent-graslei",
+     "dur": 2.6,
+     "focus": [
+      0.35,
+      0.5
+     ],
+     "peekout": [
+      0.33,
+      0.66,
+      1.3
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "small": "Not Bruges.",
+     "big": "Ghent",
+     "after": "same canals, awake after dinner",
+     "in": 1.75,
+     "out": 3.85
+    },
+    {
+     "small": "Not the Colosseum.",
+     "big": "Pula",
+     "after": "a Roman arena by the sea",
+     "in": 3.85,
+     "out": 5.95
+    },
+    {
+     "small": "Not Hallstatt.",
+     "big": "Lungau",
+     "after": "Austria’s quiet side",
+     "in": 5.95,
+     "out": 8.05
+    },
+    {
+     "small": "Not the party beach.",
+     "big": "S’Almunia",
+     "after": "boat sheds instead of buckets",
+     "in": 8.05,
+     "out": 10.15
+    }
+   ],
+   "close": {
+    "small": "What did you book?",
+    "big": "I’ll *swap* it",
+    "after": "tell me in the comments",
+    "dur": 2.6
+   },
+   "bells": [
+    10.3
+   ]
+  },
+  {
+   "id": "2027-01-03_out-of-office",
+   "k": "off",
+   "open": {
+    "small": "If it’s urgent,",
+    "big": "ask *him*",
+    "after": "4 out-of-office replies"
+   },
+   "shots": [
+    {
+     "src": "P:krabi-affe",
+     "dur": 1.85,
+     "peek": [
+      0.755,
+      0.6,
+      2.2
+     ],
+     "focus": [
+      0.9,
+      0.6
+     ],
+     "tint": {
+      "s": 0.2,
+      "y0": 0.1,
+      "y1": 0.4
+     }
+    },
+    {
+     "src": "V:thailand-kajak@2.6",
+     "dur": 2.4,
+     "via": 1,
+     "tint": {
+      "s": 0.4,
+      "y0": 0.3,
+      "y1": 0.7
+     }
+    },
+    {
+     "src": "V:aonang-affen@6.1",
+     "dur": 1.0,
+     "via": 1,
+     "tint": {
+      "s": 0.2,
+      "y0": 0.1,
+      "y1": 0.4
+     },
+     "grade": {
+      "lift": 0.3
+     },
+     "speed": 0.8
+    },
+    {
+     "src": "V:aonang-affen@0",
+     "dur": 1.0,
+     "tint": {
+      "s": 0.2,
+      "y0": 0.1,
+      "y1": 0.4
+     },
+     "grade": {
+      "lift": 0.3
+     },
+     "speed": 0.55
+    },
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 2.2,
+     "via": 1,
+     "focus": [
+      0.55,
+      0.6
+     ],
+     "tint": {
+      "s": 0.4,
+      "y0": 0.3,
+      "y1": 0.6
+     }
+    },
+    {
+     "src": "V:phuket-sonnenuntergang@2",
+     "dur": 2.2,
+     "via": 1,
+     "tint": {
+      "s": 0.4,
+      "y0": 0.3,
+      "y1": 0.7
+     }
+    },
+    {
+     "src": "P:krabi-affe",
+     "dur": 2.7,
+     "focus": [
+      0.9,
+      0.6
+     ],
+     "tint": {
+      "s": 0.2,
+      "y0": 0.1,
+      "y1": 0.4
+     },
+     "peekout": [
+      0.755,
+      0.6,
+      2.2
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "small": "",
+     "big": "",
+     "after": "",
+     "in": 1.85,
+     "out": 4.25,
+     "card": "mail|1",
+     "y": 330,
+     "w": 880
+    },
+    {
+     "small": "",
+     "big": "",
+     "after": "",
+     "in": 4.25,
+     "out": 6.25,
+     "card": "mail|2",
+     "y": 1010,
+     "w": 880
+    },
+    {
+     "small": "",
+     "big": "",
+     "after": "",
+     "in": 6.25,
+     "out": 8.45,
+     "card": "mail|3",
+     "y": 330,
+     "w": 880
+    },
+    {
+     "small": "",
+     "big": "",
+     "after": "",
+     "in": 8.45,
+     "out": 10.65,
+     "card": "mail|4",
+     "y": 330,
+     "w": 880
+    }
+   ],
+   "close": {
+    "small": "Which one are you sending?",
+    "big": "1, 2, 3 *or* 4?",
+    "after": "he’s waiting",
+    "dur": 2.7
+   },
+   "bells": [
+    10.8
+   ]
+  },
+  {
+   "id": "2027-01-04_hotel-math",
+   "k": "figures",
+   "open": {
+    "small": "You pay €100. The hotel gets",
+    "big": "€75",
+    "after": "where did the 25 go?"
+   },
+   "shots": [
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 1.75,
+     "peek": [
+      0.6,
+      0.635,
+      1.75
+     ],
+     "focus": [
+      0.55,
+      0.6
+     ]
+    },
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 1.4666666666666666,
+     "tint": {
+      "s": 0.6,
+      "y0": 0.3,
+      "y1": 0.62
+     },
+     "focus": [
+      0.55,
+      0.75
+     ],
+     "zoom": [
+      1.1,
+      1.14
+     ]
+    },
+    {
+     "src": "P:marrakesch-riad-nacht",
+     "dur": 1.433,
+     "tint": {
+      "s": 0.6,
+      "y0": 0.3,
+      "y1": 0.62
+     },
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "src": "V:qanat-abendlicht@0.5",
+     "dur": 1.1333333333333333,
+     "via": 1,
+     "drop": 250
+    },
+    {
+     "src": "P:qanat-terrasse",
+     "dur": 1.167,
+     "drop": 250
+    },
+    {
+     "src": "P:wien-kaffeehaus",
+     "dur": 2.9,
+     "via": 1,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "tint": {
+      "s": 0.6,
+      "y0": 0.3,
+      "y1": 0.62
+     }
+    },
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 2.6,
+     "focus": [
+      0.55,
+      0.6
+     ],
+     "peekout": [
+      0.6,
+      0.635,
+      1.75
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "small": "",
+     "big": "",
+     "after": "",
+     "in": 1.75,
+     "out": 4.65,
+     "card": "bill|You pay the app;€100|The app keeps up to;−€25|=The hotel gets;€75",
+     "y": 300,
+     "w": 900
+    },
+    {
+     "small": "So call the hotel. Say",
+     "big": "“€90?”",
+     "after": "that’s the whole trick",
+     "in": 4.65,
+     "out": 6.95
+    },
+    {
+     "small": "",
+     "big": "",
+     "after": "",
+     "in": 6.95,
+     "out": 9.85,
+     "card": "bill|You save;€10|The hotel makes;+€15|=The app gets;€0",
+     "y": 300,
+     "w": 900
+    }
+   ],
+   "close": {
+    "small": "I’m a controller.",
+    "big": "*Trust* me",
+    "after": "save this before you book",
+    "dur": 2.6
+   },
+   "bells": [
+    10.0
+   ]
+  },
+  {
+   "id": "2027-01-05_never-ask",
+   "k": "room",
+   "open": {
+    "type": "door",
+    "num": "27",
+    "small": "Never ask for a",
+    "big": "free *upgrade*",
+    "after": "knock differently",
+    "y": 322,
+    "bg": 290,
+    "sm": 72,
+    "af": 52,
+    "fit": 830
+   },
+   "shots": [
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 2.15,
+     "focus": [
+      0.58,
+      0.72
+     ],
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "tint": {
+      "s": 0.3,
+      "y0": 0.1,
+      "y1": 0.5
+     }
+    },
+    {
+     "src": "P:marrakesch-riad-nacht",
+     "dur": 1.1333333333333333,
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "tint": {
+      "s": 0.96,
+      "y0": 0.36,
+      "y1": 0.6
+     }
+    },
+    {
+     "src": "P:wien-kaffeehaus",
+     "dur": 1.167,
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "drop": 260
+    },
+    {
+     "src": "V:qanat-abendlicht@1.2",
+     "dur": 1.5,
+     "via": 1,
+     "tint": {
+      "s": 0.5,
+      "y0": 0.3,
+      "y1": 0.7
+     }
+    },
+    {
+     "src": "P:qanat-terrasse",
+     "dur": 1.5,
+     "tint": {
+      "s": 0.5,
+      "y0": 0.3,
+      "y1": 0.7
+     }
+    },
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 2.1,
+     "via": 1,
+     "focus": [
+      0.55,
+      0.4
+     ]
+    },
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 2.6,
+     "focus": [
+      0.58,
+      0.72
+     ],
+     "peekout": [
+      0.6,
+      0.635,
+      1.75
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "small": "What the desk hears:",
+     "big": "yes *or* no?",
+     "after": "and no is easier",
+     "in": 2.15,
+     "out": 4.45
+    },
+    {
+     "small": "",
+     "big": "",
+     "after": "",
+     "in": 4.45,
+     "out": 7.45,
+     "card": "quote|Ask this instead:|Which room would *you* pick tonight?|132",
+     "y": 340,
+     "w": 900
+    },
+    {
+     "small": "Now it’s not a favour.",
+     "big": "It’s *advice*",
+     "after": "people love giving it",
+     "in": 7.45,
+     "out": 9.55
+    }
+   ],
+   "close": {
+    "small": "For your next check-in,",
+    "big": "*save* this",
+    "after": "from someone who stood there",
+    "dur": 2.6
+   },
+   "bells": [
+    9.7
+   ]
+  },
+  {
+   "id": "2027-01-05_never-ask_B",
+   "k": "room",
+   "open": {
+    "type": "door",
+    "num": "27",
+    "small": "I worked hotel reception.",
+    "big": "*stop* asking",
+    "after": "for a free upgrade",
+    "y": 322,
+    "bg": 290,
+    "sm": 72,
+    "af": 52,
+    "fit": 830
+   },
+   "shots": [
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 2.15,
+     "focus": [
+      0.58,
+      0.72
+     ],
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "tint": {
+      "s": 0.3,
+      "y0": 0.1,
+      "y1": 0.5
+     }
+    },
+    {
+     "src": "P:marrakesch-riad-nacht",
+     "dur": 1.1333333333333333,
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "tint": {
+      "s": 0.96,
+      "y0": 0.36,
+      "y1": 0.6
+     }
+    },
+    {
+     "src": "P:wien-kaffeehaus",
+     "dur": 1.167,
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "drop": 260
+    },
+    {
+     "src": "V:qanat-abendlicht@1.2",
+     "dur": 1.5,
+     "via": 1,
+     "tint": {
+      "s": 0.5,
+      "y0": 0.3,
+      "y1": 0.7
+     }
+    },
+    {
+     "src": "P:qanat-terrasse",
+     "dur": 1.5,
+     "tint": {
+      "s": 0.5,
+      "y0": 0.3,
+      "y1": 0.7
+     }
+    },
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 2.1,
+     "via": 1,
+     "focus": [
+      0.55,
+      0.4
+     ]
+    },
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 2.6,
+     "focus": [
+      0.58,
+      0.72
+     ],
+     "peekout": [
+      0.6,
+      0.635,
+      1.75
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "small": "What the desk hears:",
+     "big": "yes *or* no?",
+     "after": "and no is easier",
+     "in": 2.15,
+     "out": 4.45
+    },
+    {
+     "small": "",
+     "big": "",
+     "after": "",
+     "in": 4.45,
+     "out": 7.45,
+     "card": "quote|Ask this instead:|Which room would *you* pick tonight?|132",
+     "y": 340,
+     "w": 900
+    },
+    {
+     "small": "Now it’s not a favour.",
+     "big": "It’s *advice*",
+     "after": "people love giving it",
+     "in": 7.45,
+     "out": 9.55
+    }
+   ],
+   "close": {
+    "small": "For your next check-in,",
+    "big": "*save* this",
+    "after": "from someone who stood there",
+    "dur": 2.6
+   },
+   "bells": [
+    9.7
+   ]
+  },
+  {
+   "id": "2027-01-06_i-drank-for-a-living",
+   "k": "wine",
+   "open": {
+    "small": "I drank",
+    "big": "for a *living*",
+    "after": "junior sommelier. mostly work"
+   },
+   "shots": [
+    {
+     "src": "P:gelsenkirchen-ruhrgebiet-noel",
+     "dur": 2.0,
+     "peek": [
+      0.685,
+      0.455,
+      1.12
+     ],
+     "focus": [
+      0.8,
+      0.5
+     ],
+     "tint": {
+      "s": 0.25,
+      "y0": 0.05,
+      "y1": 0.3
+     }
+    },
+    {
+     "src": "P:barcelona-tapas",
+     "dur": 1.2,
+     "focus": [
+      0.8,
+      0.0
+     ],
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "drop": 640
+    },
+    {
+     "src": "P:gent-aperol",
+     "dur": 1.2,
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "drop": 420
+    },
+    {
+     "src": "P:gent-weinbar",
+     "dur": 1.2,
+     "via": 1,
+     "focus": [
+      0.0,
+      0.05
+     ],
+     "zoom": [
+      2.3,
+      2.4
+     ],
+     "drop": 300
+    },
+    {
+     "src": "P:gent-weinbar",
+     "dur": 1.2,
+     "focus": [
+      0.05,
+      0.2
+     ],
+     "zoom": [
+      2.9,
+      3.0
+     ],
+     "drop": 300
+    },
+    {
+     "src": "V:qanat-abendlicht@0.5",
+     "dur": 1.3333333333333333,
+     "via": 1,
+     "drop": 250
+    },
+    {
+     "src": "P:gelsenkirchen-ruhrgebiet-noel",
+     "dur": 1.367,
+     "focus": [
+      0.72,
+      0.4
+     ],
+     "drop": 560
+    },
+    {
+     "src": "P:gelsenkirchen-ruhrgebiet-noel",
+     "dur": 2.7,
+     "focus": [
+      0.8,
+      0.5
+     ],
+     "peekout": [
+      0.685,
+      0.455,
+      1.12
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "small": "Rule 1. The second cheapest",
+     "big": "is *fine*",
+     "after": "economists checked",
+     "in": 2.0,
+     "out": 4.4
+    },
+    {
+     "small": "Rule 2. Skip",
+     "big": "the *middle*",
+     "after": "highest mark-up on the list",
+     "in": 4.4,
+     "out": 6.8
+    },
+    {
+     "small": "Rule 3. Point at a",
+     "big": "*price*",
+     "after": "“something like this, please”",
+     "in": 6.8,
+     "out": 9.5
+    }
+   ],
+   "close": {
+    "small": "Send this to the friend who",
+    "big": "*swirls*",
+    "after": "tap water",
+    "dur": 2.7
+   },
+   "bells": [
+    9.65
+   ]
+  },
+  {
+   "id": "2027-01-06_i-drank-for-a-living_B",
+   "k": "wine",
+   "open": {
+    "small": "If you can read this,",
+    "big": "you’re *sober*",
+    "after": "good. three wine rules, quick",
+    "fx": "drunk",
+    "until": 1.7,
+    "sober": 1.35
+   },
+   "shots": [
+    {
+     "src": "P:gelsenkirchen-ruhrgebiet-noel",
+     "dur": 2.3,
+     "peek": [
+      0.685,
+      0.455,
+      1.12
+     ],
+     "focus": [
+      0.8,
+      0.5
+     ],
+     "tint": {
+      "s": 0.25,
+      "y0": 0.05,
+      "y1": 0.3
+     }
+    },
+    {
+     "src": "P:barcelona-tapas",
+     "dur": 1.2,
+     "focus": [
+      0.8,
+      0.0
+     ],
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "drop": 640
+    },
+    {
+     "src": "P:gent-aperol",
+     "dur": 1.2,
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "drop": 420
+    },
+    {
+     "src": "P:gent-weinbar",
+     "dur": 1.2,
+     "via": 1,
+     "focus": [
+      0.0,
+      0.05
+     ],
+     "zoom": [
+      2.3,
+      2.4
+     ],
+     "drop": 300
+    },
+    {
+     "src": "P:gent-weinbar",
+     "dur": 1.2,
+     "focus": [
+      0.05,
+      0.2
+     ],
+     "zoom": [
+      2.9,
+      3.0
+     ],
+     "drop": 300
+    },
+    {
+     "src": "V:qanat-abendlicht@0.5",
+     "dur": 1.3333333333333333,
+     "via": 1,
+     "drop": 250
+    },
+    {
+     "src": "P:gelsenkirchen-ruhrgebiet-noel",
+     "dur": 1.367,
+     "focus": [
+      0.72,
+      0.4
+     ],
+     "drop": 560
+    },
+    {
+     "src": "P:gelsenkirchen-ruhrgebiet-noel",
+     "dur": 2.7,
+     "focus": [
+      0.8,
+      0.5
+     ],
+     "peekout": [
+      0.685,
+      0.455,
+      1.12
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "small": "Rule 1. The second cheapest",
+     "big": "is *fine*",
+     "after": "economists checked",
+     "in": 2.3,
+     "out": 4.7
+    },
+    {
+     "small": "Rule 2. Skip",
+     "big": "the *middle*",
+     "after": "highest mark-up on the list",
+     "in": 4.7,
+     "out": 7.1
+    },
+    {
+     "small": "Rule 3. Point at a",
+     "big": "*price*",
+     "after": "“something like this, please”",
+     "in": 7.1,
+     "out": 9.8
+    }
+   ],
+   "close": {
+    "small": "Send this to the friend who",
+    "big": "*swirls*",
+    "after": "tap water",
+    "dur": 2.7
+   },
+   "bells": [
+    9.95
+   ]
+  },
+  {
+   "id": "2027-01-07_one-star",
+   "k": "off",
+   "open": {
+    "small": "My dog left me",
+    "big": "1 *star*",
+    "after": "I read the review"
+   },
+   "shots": [
+    {
+     "src": "V:zuhause-donna@0.2",
+     "dur": 1.75,
+     "peek": [
+      0.37,
+      0.585,
+      1.9
+     ],
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "speed": 0.8,
+     "tint": {
+      "s": 0.2,
+      "y0": 0.1,
+      "y1": 0.4
+     }
+    },
+    {
+     "src": "V:zuhause-donna@2.0",
+     "dur": 5.2,
+     "speed": 0.72,
+     "tint": {
+      "s": 0.3,
+      "y0": 0.1,
+      "y1": 0.5
+     }
+    },
+    {
+     "src": "V:zuhause-donna@4.5",
+     "dur": 2.6,
+     "speed": 0.4,
+     "tint": {
+      "s": 0.2,
+      "y0": 0.1,
+      "y1": 0.4
+     },
+     "peekout": [
+      0.56,
+      0.66,
+      1.25
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "card": "review|1",
+     "y": 300,
+     "w": 900,
+     "in": 1.75,
+     "out": 3.0
+    },
+    {
+     "card": "review|2",
+     "y": 300,
+     "w": 900,
+     "in": 3.0,
+     "out": 4.3
+    },
+    {
+     "card": "review|3",
+     "y": 300,
+     "w": 900,
+     "in": 4.3,
+     "out": 6.95
+    }
+   ],
+   "close": {
+    "small": "What would your pet",
+    "big": "*write?*",
+    "after": "be honest",
+    "dur": 2.6
+   },
+   "bells": [
+    7.1
+   ]
+  },
+  {
+   "id": "2027-01-08_your-shoe",
+   "k": "city",
+   "open": {
+    "small": "This city takes",
+    "big": "your *shoe*",
+    "after": "and hangs it from the ceiling"
+   },
+   "shots": [
+    {
+     "src": "P:duesseldorf-rheinufer",
+     "dur": 1.65,
+     "peek": [
+      0.775,
+      0.8,
+      2.5
+     ],
+     "focus": [
+      0.9,
+      0.88
+     ],
+     "zoom": [
+      2.0,
+      2.06
+     ],
+     "tint": {
+      "s": 0.3,
+      "y0": 0.05,
+      "y1": 0.4
+     }
+    },
+    {
+     "src": "P:gent-abend",
+     "dur": 1.2666666666666666,
+     "grade": {
+      "lift": 0.45
+     },
+     "focus": [
+      0.6,
+      0.8
+     ],
+     "zoom": [
+      1.05,
+      1.1
+     ]
+    },
+    {
+     "src": "P:gent-abend",
+     "dur": 1.233,
+     "grade": {
+      "lift": 0.45
+     },
+     "focus": [
+      0.75,
+      0.75
+     ],
+     "zoom": [
+      1.6,
+      1.68
+     ]
+    },
+    {
+     "src": "P:gent-graslei",
+     "dur": 0.8,
+     "via": 1,
+     "focus": [
+      0.35,
+      0.5
+     ]
+    },
+    {
+     "src": "V:gent-giebelhaeuser@0",
+     "dur": 0.8
+    },
+    {
+     "src": "P:gent-graffiti-gasse",
+     "dur": 0.8,
+     "via": 1,
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "drop": 400
+    },
+    {
+     "src": "P:gent-graffiti-wand",
+     "dur": 0.8,
+     "focus": [
+      0.2,
+      0.5
+     ],
+     "drop": 400
+    },
+    {
+     "src": "P:gent-waffel",
+     "dur": 1.5,
+     "via": 1,
+     "drop": 300
+    },
+    {
+     "src": "P:duesseldorf-rheinufer",
+     "dur": 2.8,
+     "focus": [
+      0.9,
+      0.88
+     ],
+     "zoom": [
+      2.0,
+      2.06
+     ],
+     "peekout": [
+      0.775,
+      0.8,
+      2.5
+     ],
+     "tint": {
+      "s": 0.3,
+      "y0": 0.05,
+      "y1": 0.4
+     }
+    }
+   ],
+   "texts": [
+    {
+     "small": "1.5 litres at Dulle Griet?",
+     "big": "shoe *off*",
+     "after": "it’s the deposit for the glass",
+     "in": 1.65,
+     "out": 4.15
+    },
+    {
+     "small": "The old harbour:",
+     "big": "*free*",
+     "after": "best when the lights come on",
+     "in": 4.15,
+     "out": 5.75
+    },
+    {
+     "small": "Graffiti lane:",
+     "big": "*legal*",
+     "after": "bring a can",
+     "in": 5.75,
+     "out": 7.35
+    },
+    {
+     "small": "The waffle:",
+     "big": "*yes*",
+     "after": "every cent",
+     "in": 7.35,
+     "out": 8.85
+    }
+   ],
+   "close": {
+    "small": "Comment",
+    "big": "Ghent",
+    "after": "for the free guide. 20 spots, 11 free",
+    "dur": 2.8
+   },
+   "bells": [
+    9.0
+   ]
+  },
+  {
+   "id": "2027-01-09_must-see-mallorca",
+   "k": "low",
+   "open": {
+    "small": "Must-see hidden gem in",
+    "big": "Mallorca",
+    "after": "your car can’t come"
+   },
+   "shots": [
+    {
+     "src": "V:cala-marmols@0.3",
+     "dur": 1.75,
+     "peek": [
+      0.32,
+      0.42,
+      1.4
+     ],
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "src": "P:cala-marmols-abstieg",
+     "dur": 1.5,
+     "focus": [
+      0.4,
+      0.6
+     ],
+     "drop": 330
+    },
+    {
+     "src": "P:cala-marmols-felsbogen",
+     "dur": 1.5,
+     "via": 1,
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "drop": 430
+    },
+    {
+     "src": "V:cala-marmols@2.4",
+     "dur": 2.0,
+     "via": 1,
+     "drop": 200
+    },
+    {
+     "src": "V:cala-marmols@2.9",
+     "dur": 2.7,
+     "speed": 0.6,
+     "peekout": [
+      0.42,
+      0.45,
+      1.3
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "small": "No",
+     "big": "*road*",
+     "after": "1 to 2 hours on foot, each way",
+     "in": 1.75,
+     "out": 3.25
+    },
+    {
+     "small": "No",
+     "big": "*kiosk*",
+     "after": "bring water. more than you think",
+     "in": 3.25,
+     "out": 4.75
+    },
+    {
+     "small": "No",
+     "big": "*problem*",
+     "after": "it’s called Cala Màrmols",
+     "in": 4.75,
+     "out": 6.75
+    }
+   ],
+   "close": {
+    "small": "Next hidden gem in",
+    "big": "*your city?*",
+    "after": "tell me where",
+    "dur": 2.7
+   },
+   "bells": [
+    6.9
+   ]
+  },
+  {
+   "id": "2027-01-10_all-good-liar",
+   "k": "change",
+   "open": {
+    "small": "“All good, thank you.”",
+    "big": "*Liar*",
+    "after": "I ran the restaurant. I knew."
+   },
+   "shots": [
+    {
+     "src": "V:palma-moltak-kochen@0.2",
+     "dur": 1.95,
+     "peek": [
+      0.31,
+      0.365,
+      1.5
+     ],
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "tint": {
+      "s": 0.3,
+      "y0": 0.05,
+      "y1": 0.3
+     }
+    },
+    {
+     "src": "P:den-haag-scheveningen-strandbar",
+     "dur": 1.2,
+     "focus": [
+      0.3,
+      0.9
+     ]
+    },
+    {
+     "src": "P:qanat-vorspeise",
+     "dur": 1.2,
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "drop": 380
+    },
+    {
+     "src": "P:qanat-dessert",
+     "dur": 1.1,
+     "via": 1,
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "drop": 260
+    },
+    {
+     "src": "P:marrakesch-riad-nacht",
+     "dur": 1.1,
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "src": "P:qanat-hauptgang",
+     "dur": 2.9,
+     "via": 1,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "drop": 300,
+     "tint": {
+      "s": 0.9
+     }
+    },
+    {
+     "src": "V:palma-moltak-kochen@0.2",
+     "dur": 2.7,
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "peekout": [
+      0.31,
+      0.365,
+      1.5
+     ],
+     "grade": {}
+    }
+   ],
+   "texts": [
+    {
+     "small": "Tell me at the table:",
+     "big": "I can *fix* it",
+     "after": "new plate, new table, dessert",
+     "in": 1.95,
+     "out": 4.35
+    },
+    {
+     "small": "Tell Google at midnight:",
+     "big": "I can say *sorry*",
+     "after": "that’s all that’s left",
+     "in": 4.35,
+     "out": 6.55
+    },
+    {
+     "small": "",
+     "big": "",
+     "after": "",
+     "in": 6.55,
+     "out": 9.45,
+     "card": "quote|Say this:|It’s not what I hoped for. *Can you help?*|128",
+     "y": 330,
+     "w": 900
+    }
+   ],
+   "close": {
+    "small": "When did you last say",
+    "big": "*“all good”*",
+    "after": "and lie?",
+    "dur": 2.7
+   },
+   "bells": [
+    9.6
+   ]
+  },
+  {
+   "id": "2027-01-10_all-good-liar_B",
+   "k": "change",
+   "open": {
+    "small": "Please",
+    "big": "complain",
+    "after": "I ran the restaurant"
+   },
+   "shots": [
+    {
+     "src": "P:qanat-hauptgang",
+     "dur": 1.75,
+     "peek": [
+      0.55,
+      0.47,
+      1.35
+     ],
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "src": "P:den-haag-scheveningen-strandbar",
+     "dur": 1.2,
+     "focus": [
+      0.3,
+      0.9
+     ]
+    },
+    {
+     "src": "P:qanat-vorspeise",
+     "dur": 1.2,
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "drop": 380
+    },
+    {
+     "src": "P:qanat-dessert",
+     "dur": 1.1,
+     "via": 1,
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "drop": 260
+    },
+    {
+     "src": "P:marrakesch-riad-nacht",
+     "dur": 1.1,
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "src": "P:qanat-hauptgang",
+     "dur": 2.9,
+     "via": 1,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "drop": 300,
+     "tint": {
+      "s": 0.9
+     }
+    },
+    {
+     "src": "P:qanat-hauptgang",
+     "dur": 2.7,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "peekout": [
+      0.55,
+      0.47,
+      1.35
+     ],
+     "grade": {}
+    }
+   ],
+   "texts": [
+    {
+     "small": "Tell me at the table:",
+     "big": "I can *fix* it",
+     "after": "new plate, new table, dessert",
+     "in": 1.75,
+     "out": 4.15
+    },
+    {
+     "small": "Tell Google at midnight:",
+     "big": "I can say *sorry*",
+     "after": "that’s all that’s left",
+     "in": 4.15,
+     "out": 6.35
+    },
+    {
+     "small": "",
+     "big": "",
+     "after": "",
+     "in": 6.35,
+     "out": 9.25,
+     "card": "quote|Say this:|It’s not what I hoped for. *Can you help?*|128",
+     "y": 330,
+     "w": 900
+    }
+   ],
+   "close": {
+    "small": "When did you last say",
+    "big": "*“all good”*",
+    "after": "and lie?",
+    "dur": 2.7
+   },
+   "bells": [
+    9.4
+   ]
+  }
+ ]
+}

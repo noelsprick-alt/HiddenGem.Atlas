@@ -397,11 +397,12 @@ for (const o of OUT) { const f = path.join(ROOT, o.path); fs.mkdirSync(path.dirn
 const urlTag = (s) => `<url><loc>${BASE}${s.p}</loc>${s.lastmod ? `<lastmod>${s.lastmod}</lastmod>` : ''}${s.alt ? Object.entries(s.alt).map(([l, ap]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${BASE}${ap}"/>`).join('') : ''}</url>`;
 const smWrap = (list, home) => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${home ? `<url><loc>${BASE}</loc><lastmod>${TODAY}</lastmod></url>\n` : ''}${list.map(urlTag).join('\n')}\n</urlset>\n`;
 sitemap.push({ p: 'quiz/' });
+sitemap.push({ p: 'safe/' });
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), smWrap(sitemap, true));
 // Eigene Sitemap nur mit Guides + Blog (die wichtigsten Seiten) – in der Search Console zuerst einreichen.
 fs.writeFileSync(path.join(ROOT, 'sitemap-guides.xml'), smWrap(sitemap.filter((x) => /\/(guide|blog)\//.test(x.p)), true));
 // Textversion (eine URL pro Zeile) – Ausweichlösung, falls die Search Console XML-Sitemaps auf GitHub Pages nicht abruft.
-fs.writeFileSync(path.join(ROOT, 'sitemap.txt'), [BASE, BASE + 'quiz/'].concat(sitemap.filter((x) => /\/(guide|blog)\//.test(x.p)).map((x) => BASE + x.p)).join('\n') + '\n');
+fs.writeFileSync(path.join(ROOT, 'sitemap.txt'), [BASE, BASE + 'quiz/', BASE + 'safe/'].concat(sitemap.filter((x) => /\/(guide|blog)\//.test(x.p)).map((x) => BASE + x.p)).join('\n') + '\n');
 fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /*.kml$\nDisallow: /*.csv$\n\nSitemap: ${BASE}sitemap.xml\nSitemap: ${BASE}sitemap-guides.xml\nSitemap: ${BASE}sitemap.txt\n`);
 
 fs.writeFileSync(path.join(ROOT, 'seo.css'), `@font-face{font-family:'DM Sans';font-weight:100 1000;font-display:swap;src:url(fonts/dm-sans-latin-wght-normal.woff2) format('woff2')}
