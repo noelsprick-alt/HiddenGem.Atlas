@@ -1,0 +1,530 @@
+{
+ "week": "2027-W02-W06-frontdesk",
+ "stories": [
+  {
+   "id": "2027-01-11_check-in",
+   "day": "mon",
+   "room": "1101",
+   "title": "This week we’re in *Prague.*",
+   "sub": "The pretty one, without the traps. Been there?",
+   "sticker": "Umfrage: Been / On my list",
+   "link": "",
+   "photo": "P:prag-kleinseite-tram",
+   "top": 400
+  },
+  {
+   "id": "2027-01-12_staff-only-a",
+   "day": "tue",
+   "room": "1201",
+   "title": "“Do not disturb” means *nobody comes in.*",
+   "sub": "True or false?",
+   "sticker": "Quiz: True / False ✓",
+   "link": "",
+   "size": 88
+  },
+  {
+   "id": "2027-01-12_staff-only-b",
+   "day": "tue",
+   "room": "1201",
+   "title": "*False.*",
+   "sub": "Leave the sign up for a day or two and many big hotels knock anyway. They want to know you’re okay.",
+   "sticker": "Frage: Your turn",
+   "link": "",
+   "kind": "open",
+   "bg": "P:marrakesch-riad-nacht",
+   "size": 190,
+   "suby": 580,
+   "grade": {
+    "lift": 0.2
+   }
+  },
+  {
+   "id": "2027-01-13_wake-up-call",
+   "day": "wed",
+   "room": "1301",
+   "title": "You’re not too busy. You’re *too polite.*",
+   "sub": "Say no to one thing this week.",
+   "sticker": "Umfrage: Guilty / Not me",
+   "link": ""
+  },
+  {
+   "id": "2027-01-14_room-service",
+   "day": "thu",
+   "room": "1401",
+   "title": "Lore-tripping: pick *the story,* not the city.",
+   "sub": "I’m hiding a key on Saturday. Want the story?",
+   "sticker": "Umfrage: Yes, order / Send it back",
+   "link": ""
+  },
+  {
+   "id": "2027-01-15_minibar",
+   "day": "fri",
+   "room": "1501",
+   "title": "Trains, *12 % off.*",
+   "sub": "Ad · New Omio customers, bookings up to €75. Code xwjmj3nl",
+   "sticker": "Link: Omio (als Anzeige kennzeichnen)",
+   "link": "https://hiddengematlas.com/?lang=en",
+   "sign": "MINIBAR"
+  },
+  {
+   "id": "2027-01-16_lost-and-found-a",
+   "day": "sat",
+   "room": "1601",
+   "title": "Where did I *lose this?*",
+   "sub": "",
+   "sticker": "Quiz: Prague ✓ / Porto / Florence",
+   "link": "",
+   "kind": "keyhole",
+   "bg": "P:prag-palastgarten",
+   "focus": [
+    0.5,
+    0.0
+   ],
+   "kx": -120,
+   "ky": 420,
+   "zoom": 1.15
+  },
+  {
+   "id": "2027-01-16_lost-and-found-b",
+   "day": "sat",
+   "room": "1601",
+   "title": "*Prague.*",
+   "sub": "A palace garden under the castle. Closed in winter, so put it on the April list.",
+   "sticker": "Link: The free guide",
+   "link": "https://hiddengematlas.com/g/prague/",
+   "kind": "open",
+   "bg": "P:prag-palastgarten",
+   "size": 150,
+   "suby": 600
+  },
+  {
+   "id": "2027-01-17_guest-book",
+   "day": "sun",
+   "room": "1701",
+   "title": "What did you do this week that *2026-you* wouldn’t?",
+   "sub": "Small counts.",
+   "sticker": "Fragen-Sticker: This week I …",
+   "link": "",
+   "size": 80
+  },
+  {
+   "id": "2027-01-18_check-in",
+   "day": "mon",
+   "room": "1801",
+   "title": "Blue Monday? We’re *open.*",
+   "sub": "This week: the Alps, snow and a waterfall in the middle of a town.",
+   "sticker": "Umfrage: Ski / Sauna",
+   "link": "",
+   "photo": "P:zugspitze-wetterstein-panorama",
+   "top": 400
+  },
+  {
+   "id": "2027-01-19_staff-only-a",
+   "day": "tue",
+   "room": "1901",
+   "title": "The minibar is where hotels *make their money.*",
+   "sub": "True or false?",
+   "sticker": "Quiz: True / False ✓",
+   "link": "",
+   "size": 88
+  },
+  {
+   "id": "2027-01-19_staff-only-b",
+   "day": "tue",
+   "room": "1901",
+   "title": "*False.*",
+   "sub": "Rooms make the money. Someone has to count, refill and check every little bottle.",
+   "sticker": "Frage: Your turn",
+   "link": "",
+   "kind": "open",
+   "bg": "P:palma-kathedrale",
+   "size": 190,
+   "suby": 580,
+   "grade": {
+    "lift": 0.1
+   }
+  },
+  {
+   "id": "2027-01-20_wake-up-call",
+   "day": "wed",
+   "room": "2001",
+   "title": "Nobody will remember your *best meeting.*",
+   "sub": "They’ll remember the hut with the bad coffee.",
+   "sticker": "Emoji-Slider ☕",
+   "link": ""
+  },
+  {
+   "id": "2027-01-21_room-service",
+   "day": "thu",
+   "room": "2101",
+   "title": "Gothic getaways: *old castles,* thick walls, no gym.",
+   "sub": "Trend of the week. Shall I bring it?",
+   "sticker": "Umfrage: Yes, order / Send it back",
+   "link": "",
+   "size": 84
+  },
+  {
+   "id": "2027-01-22_do-not-disturb",
+   "day": "fri",
+   "room": "2201",
+   "title": "4 days off. *10 days away.*",
+   "sub": "Take 22 to 25 March. Easter does the rest, if Good Friday and Monday are holidays where you live.",
+   "sticker": "Link: Plan it",
+   "link": "https://hiddengematlas.com/?lang=en#/planer",
+   "size": 100
+  },
+  {
+   "id": "2027-01-23_lost-and-found-a",
+   "day": "sat",
+   "room": "2301",
+   "title": "Where did I *lose this?*",
+   "sub": "",
+   "sticker": "Quiz: Austria ✓ / Norway / Scotland",
+   "link": "",
+   "kind": "keyhole",
+   "bg": "V:lungau-gipfelkreuz@1",
+   "zoom": 1.0,
+   "kx": 210,
+   "ky": 330
+  },
+  {
+   "id": "2027-01-23_lost-and-found-b",
+   "day": "sat",
+   "room": "2301",
+   "title": "Lungau, *Austria.*",
+   "sub": "A quiet corner of Salzburg. The summit cross is two branches and some rope.",
+   "sticker": "Link: The free guide",
+   "link": "https://hiddengematlas.com/?lang=en",
+   "kind": "open",
+   "bg": "V:lungau-grat@1",
+   "size": 140,
+   "suby": 700
+  },
+  {
+   "id": "2027-01-24_guest-book",
+   "day": "sun",
+   "room": "2401",
+   "title": "What’s your view *right now?*",
+   "sub": "Show me your window. Best one gets a door next week.",
+   "sticker": "Add Yours: My window today",
+   "link": ""
+  },
+  {
+   "id": "2027-01-25_check-in",
+   "day": "mon",
+   "room": "2501",
+   "title": "This week we’re in *Budapest.*",
+   "sub": "Baths in the morning, ruin bars at night.",
+   "sticker": "Umfrage: Bath / Bar",
+   "link": "",
+   "photo": "P:budapest-parlament-nacht",
+   "top": 400
+  },
+  {
+   "id": "2027-01-26_staff-only-a",
+   "day": "tue",
+   "room": "2601",
+   "title": "“Fully booked” means *every room is taken.*",
+   "sub": "True or false?",
+   "sticker": "Quiz: True / False ✓",
+   "link": "",
+   "size": 88
+  },
+  {
+   "id": "2027-01-26_staff-only-b",
+   "day": "tue",
+   "room": "2601",
+   "title": "*False.*",
+   "sub": "People cancel all day long. Call in the early evening and ask again.",
+   "sticker": "Frage: Your turn",
+   "link": "",
+   "kind": "open",
+   "bg": "P:bratislava-hauptplatz-abend",
+   "size": 190,
+   "suby": 580,
+   "grade": {
+    "lift": 0.15
+   }
+  },
+  {
+   "id": "2027-01-27_wake-up-call",
+   "day": "wed",
+   "room": "2701",
+   "title": "Rest is not a reward. *It’s maintenance.*",
+   "sub": "When was your last service?",
+   "sticker": "Emoji-Slider 🔧",
+   "link": ""
+  },
+  {
+   "id": "2027-01-28_room-service",
+   "day": "thu",
+   "room": "2801",
+   "title": "Deadzoning: a weekend *without signal.*",
+   "sub": "Trend of the week. Shall I bring it?",
+   "sticker": "Umfrage: Yes, order / Send it back",
+   "link": ""
+  },
+  {
+   "id": "2027-01-29_do-not-disturb",
+   "day": "fri",
+   "room": "2901",
+   "title": "Valentine’s is in *16 days.*",
+   "sub": "Skip the set menu. Plan 48 hours instead.",
+   "sticker": "Link: Plan it",
+   "link": "https://hiddengematlas.com/?lang=en#/planer"
+  },
+  {
+   "id": "2027-01-30_lost-and-found-a",
+   "day": "sat",
+   "room": "3001",
+   "title": "Where did I *lose this?*",
+   "sub": "",
+   "sticker": "Quiz: Budapest ✓ / Istanbul / Marrakech",
+   "link": "",
+   "kind": "keyhole",
+   "bg": "P:budapest-grosse-synagoge",
+   "focus": [
+    0.75,
+    0.4
+   ]
+  },
+  {
+   "id": "2027-01-30_lost-and-found-b",
+   "day": "sat",
+   "room": "3001",
+   "title": "*Budapest.*",
+   "sub": "The Great Synagogue, the largest in Europe. Go by day to see it from inside.",
+   "sticker": "Link: The free guide",
+   "link": "https://hiddengematlas.com/g/budapest/",
+   "kind": "open",
+   "bg": "P:budapest-grosse-synagoge",
+   "size": 140,
+   "suby": 600,
+   "focus": [
+    0.7,
+    0.4
+   ]
+  },
+  {
+   "id": "2027-01-31_guest-book",
+   "day": "sun",
+   "room": "3101",
+   "title": "First month done. *Anything in the safe?*",
+   "sub": "One goal reached? Open it. Nothing yet? Leave it locked, no problem.",
+   "sticker": "Link: Open the safe",
+   "link": "https://hiddengematlas.com/safe/?lang=en"
+  },
+  {
+   "id": "2027-02-01_check-in",
+   "day": "mon",
+   "room": "0102",
+   "title": "This week: *Mallorca* in winter.",
+   "sub": "The month nobody books.",
+   "sticker": "Umfrage: Tempted / Too cold",
+   "link": "",
+   "photo": "P:mallorca-bucht",
+   "top": 400
+  },
+  {
+   "id": "2027-02-02_staff-only-a",
+   "day": "tue",
+   "room": "0202",
+   "title": "The waiter’s tip is *yesterday’s fish.*",
+   "sub": "True or false?",
+   "sticker": "Quiz: True / False / Sometimes ✓",
+   "link": "",
+   "size": 88
+  },
+  {
+   "id": "2027-02-02_staff-only-b",
+   "day": "tue",
+   "room": "0202",
+   "title": "*Sometimes.*",
+   "sub": "Ask it differently: “What would you eat tonight?” You get a person, not a script.",
+   "sticker": "Frage: Your turn",
+   "link": "",
+   "kind": "open",
+   "bg": "P:gent-weinbar",
+   "size": 150,
+   "suby": 540,
+   "grade": {
+    "lift": 0.35
+   }
+  },
+  {
+   "id": "2027-02-03_wake-up-call",
+   "day": "wed",
+   "room": "0302",
+   "title": "A table for one is *the best seat.*",
+   "sub": "Nobody to share dessert with.",
+   "sticker": "Umfrage: Done it / Never",
+   "link": ""
+  },
+  {
+   "id": "2027-02-04_room-service",
+   "day": "thu",
+   "room": "0402",
+   "title": "Carnival: *join in* or escape?",
+   "sub": "Costume or cabin bag. Choose.",
+   "sticker": "Umfrage: Costume / Cabin bag",
+   "link": ""
+  },
+  {
+   "id": "2027-02-05_minibar",
+   "day": "fri",
+   "room": "0502",
+   "title": "Tours and classes, *5 % off.*",
+   "sub": "Ad · GetYourGuide with code HIDDENGEMATLAS5",
+   "sticker": "Link: GetYourGuide (als Anzeige kennzeichnen)",
+   "link": "https://hiddengematlas.com/?lang=en",
+   "sign": "MINIBAR"
+  },
+  {
+   "id": "2027-02-06_lost-and-found-a",
+   "day": "sat",
+   "room": "0602",
+   "title": "Where did I *lose this?*",
+   "sub": "",
+   "sticker": "Quiz: Mallorca ✓ / Sardinia / Algarve",
+   "link": "",
+   "kind": "keyhole",
+   "bg": "P:cala-marmols-felsbogen",
+   "focus": [
+    0.6,
+    0.3
+   ],
+   "kx": -60,
+   "ky": 250
+  },
+  {
+   "id": "2027-02-06_lost-and-found-b",
+   "day": "sat",
+   "room": "0602",
+   "title": "*Mallorca.*",
+   "sub": "Cala Màrmols. One to two hours on foot, each way. No kiosk, so bring water.",
+   "sticker": "Link: The free guide",
+   "link": "https://hiddengematlas.com/g/mallorca/",
+   "kind": "open",
+   "bg": "V:cala-marmols@1.5",
+   "size": 140,
+   "suby": 600
+  },
+  {
+   "id": "2027-02-07_guest-book",
+   "day": "sun",
+   "room": "0702",
+   "title": "Who deserves *more followers?*",
+   "sub": "Name one small account. I’ll visit every single one.",
+   "sticker": "Fragen-Sticker: You should know …",
+   "link": ""
+  },
+  {
+   "id": "2027-02-08_check-in",
+   "day": "mon",
+   "room": "0802",
+   "title": "Vienna and Bratislava, *1 hour apart.*",
+   "sub": "Two capitals this week. Been to both?",
+   "sticker": "Umfrage: Both / One / None",
+   "link": "",
+   "photo": "P:wien-schoenbrunn",
+   "top": 400
+  },
+  {
+   "id": "2027-02-09_staff-only-a",
+   "day": "tue",
+   "room": "0902",
+   "title": "Valentine’s is *the best night* to eat out.",
+   "sub": "True or false?",
+   "sticker": "Quiz: True / False ✓",
+   "link": "",
+   "size": 88
+  },
+  {
+   "id": "2027-02-09_staff-only-b",
+   "day": "tue",
+   "room": "0902",
+   "title": "*False.*",
+   "sub": "I ran a restaurant. One menu, two seatings, no time. Book Thursday instead.",
+   "sticker": "Frage: Your turn",
+   "link": "",
+   "kind": "open",
+   "bg": "P:wien-kaffeehaus",
+   "size": 190,
+   "suby": 580,
+   "grade": {
+    "lift": 0.15
+   }
+  },
+  {
+   "id": "2027-02-10_wake-up-call",
+   "day": "wed",
+   "room": "1002",
+   "title": "“Someday” isn’t a day. *Pick one.*",
+   "sub": "Put it in your calendar before lunch.",
+   "sticker": "Countdown: My someday",
+   "link": ""
+  },
+  {
+   "id": "2027-02-11_room-service",
+   "day": "thu",
+   "room": "1102",
+   "title": "Runcation: you fly there *to run.*",
+   "sub": "Trend of the week. Shall I bring it?",
+   "sticker": "Umfrage: Yes, order / Send it back",
+   "link": ""
+  },
+  {
+   "id": "2027-02-12_do-not-disturb",
+   "day": "fri",
+   "room": "1202",
+   "title": "Valentine’s: *48 hours,* zero roses.",
+   "sub": "It’s Friday, 5 pm. The plan takes one tap.",
+   "sticker": "Link: Take the plan",
+   "link": "https://hiddengematlas.com/?lang=en#/planer"
+  },
+  {
+   "id": "2027-02-13_lost-and-found-a",
+   "day": "sat",
+   "room": "1302",
+   "title": "Where did I *lose this?*",
+   "sub": "",
+   "sticker": "Quiz: Bratislava ✓ / Vienna / Prague",
+   "link": "",
+   "kind": "keyhole",
+   "bg": "P:bratislava-cumil",
+   "focus": [
+    0.95,
+    0.8
+   ],
+   "zoom": 1.0
+  },
+  {
+   "id": "2027-02-13_lost-and-found-b",
+   "day": "sat",
+   "room": "1302",
+   "title": "*Bratislava.*",
+   "sub": "Čumil, the bronze worker in the manhole. Half the town has taken a photo with him.",
+   "sticker": "Link: The free guide",
+   "link": "https://hiddengematlas.com/g/bratislava/",
+   "kind": "open",
+   "bg": "P:bratislava-cumil",
+   "size": 124,
+   "suby": 600,
+   "focus": [
+    0.85,
+    0.8
+   ]
+  },
+  {
+   "id": "2027-02-14_guest-book",
+   "day": "sun",
+   "room": "1402",
+   "title": "Send this to the person you’d *share a room with.*",
+   "sub": "Even if they take the window side.",
+   "sticker": "Teilen: Pfeil auf diese Tür",
+   "link": "",
+   "size": 84
+  }
+ ],
+ "reels": []
+}

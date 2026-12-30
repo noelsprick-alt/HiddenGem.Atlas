@@ -200,7 +200,7 @@
      "day": "tue",
      "room": "2",
      "sign": "STAFF ONLY",
-     "title": "Then I ran *the restaurant.*",
+     "title": "I also ran *the restaurant.*",
      "hold": 1.05,
      "room_in": {
       "dur": 2.3,
@@ -218,7 +218,7 @@
      "day": "fri",
      "room": "3",
      "sign": "DO NOT DISTURB",
-     "title": "Then I did *the numbers.*",
+     "title": "And I did *the numbers.*",
      "hold": 1.05,
      "room_in": {
       "dur": 2.3,

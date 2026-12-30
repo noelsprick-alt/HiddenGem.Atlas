@@ -50,7 +50,7 @@ def keyhole(s, sh, td):
 
 def story(s, out, sh, td):
     k = s.get('kind', 'hang')
-    if k == 'hang': sh.png(door(s['day'], s['room'], words(s['title'], s.get('sub', ''), s.get('size', 88), s.get('photo')), hang_top=s.get('top')), td + '/a.png', transparent=False); fr = cv2.imread(td + '/a.png')
+    if k == 'hang': sh.png(door(s['day'], s['room'], sign=s.get('sign'), body=words(s['title'], s.get('sub', ''), s.get('size', 88), s.get('photo')), hang_top=s.get('top')), td + '/a.png', transparent=False); fr = cv2.imread(td + '/a.png')
     elif k == 'keyhole': sh.png(keyhole(s, sh, td), td + '/a.png', transparent=False); fr = cv2.imread(td + '/a.png')
     else:   # open: Antwort oder Auflösung, Tür steht offen
         sh.png(door(s['day'], s['room'], '', sign='', knob=True), td + '/d.png', transparent=False)
