@@ -1,0 +1,356 @@
+{
+ "week": "2027-W01-frontdesk",
+ "stories": [
+  {
+   "id": "2026-12-30_wake-up-call",
+   "day": "wed",
+   "room": "3012",
+   "title": "You don’t need a new you. You need *10 days off.*",
+   "sub": "How badly?",
+   "sticker": "Emoji-Slider 🥱",
+   "link": ""
+  },
+  {
+   "id": "2026-12-31_room-service",
+   "day": "thu",
+   "room": "3112",
+   "title": "Everyone’s ordering *resolutions.*",
+   "sub": "We keep yours in a safe. Nobody sees it, not even me.",
+   "sticker": "Link: Open the safe",
+   "link": "https://hiddengematlas.com/safe/?lang=en"
+  },
+  {
+   "id": "2027-01-01_do-not-disturb",
+   "day": "fri",
+   "room": "0101",
+   "title": "Nobody needs you *today.*",
+   "sub": "Plan one trip instead of ten resolutions.",
+   "sticker": "Link: Plan it",
+   "link": "https://hiddengematlas.com/?lang=en#/planer"
+  },
+  {
+   "id": "2027-01-02_lost-and-found-a",
+   "day": "sat",
+   "room": "0201",
+   "kind": "keyhole",
+   "bg": "P:pula-arena",
+   "focus": [
+    0.8,
+    0.35
+   ],
+   "zoom": 1.0,
+   "title": "Where did I *lose this?*",
+   "sticker": "Quiz: Rome / Pula ✓ / Verona",
+   "link": ""
+  },
+  {
+   "id": "2027-01-02_lost-and-found-b",
+   "day": "sat",
+   "room": "0201",
+   "kind": "open",
+   "bg": "V:pula-arena-nacht@0.5",
+   "grade": {
+    "lift": 0.2
+   },
+   "title": "*Pula.* Croatia.",
+   "sub": "A Roman arena by the sea, almost 2,000 years old. It still hosts concerts.",
+   "size": 170,
+   "suby": 690,
+   "sticker": "Link: The free Pula guide",
+   "link": "https://hiddengematlas.com/g/pula/"
+  },
+  {
+   "id": "2027-01-03_guest-book",
+   "day": "sun",
+   "room": "0301",
+   "title": "Sign in, *please.*",
+   "sub": "Your name, your city and one place you’d show a friend.",
+   "size": 104,
+   "sticker": "Fragen-Sticker: Sign here",
+   "link": ""
+  },
+  {
+   "id": "2027-01-04_check-in",
+   "day": "mon",
+   "room": "0401",
+   "title": "This week we’re in *Belgium.*",
+   "sub": "Ghent, Brussels, Antwerp. Been there?",
+   "photo": "P:gent-rathaus",
+   "top": 400,
+   "sticker": "Umfrage: Been / On my list",
+   "link": ""
+  },
+  {
+   "id": "2027-01-05_staff-only-a",
+   "day": "tue",
+   "room": "0501",
+   "title": "The second-cheapest wine is *the rip-off.*",
+   "sub": "True or false?",
+   "sticker": "Quiz: True / False ✓",
+   "link": ""
+  },
+  {
+   "id": "2027-01-05_staff-only-b",
+   "day": "tue",
+   "room": "0501",
+   "kind": "open",
+   "bg": "P:gent-weinbar",
+   "grade": {
+    "lift": 0.35
+   },
+   "title": "*False.*",
+   "sub": "Researchers checked wine lists in London. The biggest mark-up sat in the middle of the list. Order the second-cheapest with pride.",
+   "size": 210,
+   "suby": 590,
+   "sticker": "Reaktion oder Frage: What do you order?",
+   "link": ""
+  },
+  {
+   "id": "2027-01-06_wake-up-call",
+   "day": "wed",
+   "room": "0601",
+   "title": "Your best trip of 2027 starts with *one boring email* to your boss.",
+   "size": 80,
+   "sub": "Sent it yet?",
+   "sticker": "Umfrage: Sent / Still scared",
+   "link": ""
+  },
+  {
+   "id": "2027-01-07_room-service",
+   "day": "thu",
+   "room": "0701",
+   "title": "Trend of the week: places *nobody posts.*",
+   "sub": "Shall I bring you one?",
+   "sticker": "Umfrage: Yes, order / Send it back",
+   "link": "https://hiddengematlas.com/?lang=en#/trends"
+  },
+  {
+   "id": "2027-01-08_do-not-disturb",
+   "day": "fri",
+   "room": "0801",
+   "title": "3 cities, 3 days, *1 tap.*",
+   "sub": "It’s Friday, 5 pm. Belgium by train is ready in the planner.",
+   "sticker": "Link: Take the route",
+   "link": "https://hiddengematlas.com/?lang=en#/planer"
+  },
+  {
+   "id": "2027-01-09_lost-and-found-a",
+   "day": "sat",
+   "room": "0901",
+   "kind": "keyhole",
+   "bg": "P:bruessel-atomium",
+   "focus": [
+    0.55,
+    0.2
+   ],
+   "zoom": 1.0,
+   "ky": 250,
+   "title": "Where did I *lose this?*",
+   "sticker": "Quiz: Brussels ✓ / Berlin / Vienna",
+   "link": ""
+  },
+  {
+   "id": "2027-01-09_lost-and-found-b",
+   "day": "sat",
+   "room": "0901",
+   "kind": "open",
+   "bg": "P:bruessel-atomium-brunnen",
+   "focus": [
+    0.7,
+    0.4
+   ],
+   "title": "*Brussels.*",
+   "sub": "The Atomium, built for Expo 1958. Expect a queue at the lift.",
+   "size": 150,
+   "suby": 560,
+   "sticker": "Link: The free Brussels guide",
+   "link": "https://hiddengematlas.com/g/brussels/"
+  },
+  {
+   "id": "2027-01-10_guest-book",
+   "day": "sun",
+   "room": "1001",
+   "title": "Late check-in, *tonight at 7:30.*",
+   "sub": "You give me your days and your budget. I plan your trip live.",
+   "sticker": "Countdown: Late check-in",
+   "link": ""
+  }
+ ],
+ "reels": [
+  {
+   "id": "2027-01-02_who-is-behind-the-desk",
+   "trigger": "FOLLOW",
+   "doors": [
+    {
+     "day": "sun",
+     "room": "2027",
+     "sign": "WHO WORKS HERE?",
+     "title": "I used to *check guests in.*",
+     "sub": "Now I check the world out.",
+     "size": 92,
+     "hold": 2.3,
+     "room_in": {
+      "dur": 2.5,
+      "bg": "P:zugspitze-wetterstein-panorama",
+      "title": "Front desk, *Bavaria.*",
+      "sub": "I know what we never told you at check-in."
+     }
+    },
+    {
+     "day": "tue",
+     "room": "2",
+     "sign": "STAFF ONLY",
+     "title": "Then I ran *the restaurant.*",
+     "hold": 1.05,
+     "room_in": {
+      "dur": 2.3,
+      "bg": "P:zuhause-balkon",
+      "focus": [
+       0.45,
+       0.6
+      ],
+      "title": "The Alps.\nFull house.",
+      "size": 128,
+      "sub": "I know which table you really want."
+     }
+    },
+    {
+     "day": "fri",
+     "room": "3",
+     "sign": "DO NOT DISTURB",
+     "title": "Then I did *the numbers.*",
+     "hold": 1.05,
+     "room_in": {
+      "dur": 2.3,
+      "bg": "V:palma-rooftop@0.2",
+      "title": "Hotel *controlling.*",
+      "sub": "I know what your room really costs."
+     }
+    },
+    {
+     "day": "thu",
+     "room": "4",
+     "sign": "CHECKED OUT",
+     "title": "Now I *travel.*",
+     "sub": "Next to a 9 to 5.",
+     "hold": 1.05,
+     "room_in": {
+      "dur": 2.6,
+      "bg": "V:krabi-roller@0.5",
+      "title": "Honest guides.\nReal prices.\n*Hotel secrets.*",
+      "size": 112,
+      "sub": "From someone who stood on the other side."
+     }
+    },
+    {
+     "day": "mon",
+     "room": "5",
+     "sign": "YOUR KEY",
+     "title": "Follow, and every door here is *open.*",
+     "size": 92,
+     "sub": "New guests: say hi in the comments.",
+     "hold": 2.6,
+     "ding": true
+    }
+   ]
+  },
+  {
+   "id": "2027-01-05_staff-only-1",
+   "trigger": "SHARE",
+   "doors": [
+    {
+     "day": "tue",
+     "room": "EP. 1",
+     "sign": "STAFF ONLY",
+     "title": "5 things the front desk *won’t say out loud*",
+     "sub": "Door 5 is the best one.",
+     "hold": 2.5,
+     "room_in": {
+      "dur": 3.3,
+      "bg": "P:marrakesch-riad-nacht",
+      "focus": [
+       0.5,
+       0.3
+      ],
+      "title": "“You paid *too much.*”",
+      "sub": "Booking sites take 10 to 25 % of the price. Call. Ask for the direct rate.",
+      "grade": {
+       "lift": 0.2
+      }
+     }
+    },
+    {
+     "day": "fri",
+     "room": "2",
+     "sign": "FULLY BOOKED",
+     "title": "…and then *some.*",
+     "hold": 1.0,
+     "room_in": {
+      "dur": 3.3,
+      "bg": "P:wien-kaffeehaus",
+      "title": "“We sold your room *twice.*”",
+      "size": 116,
+      "sub": "Hotels overbook on purpose. Late arrivals risk it first. Running late? Call."
+     }
+    },
+    {
+     "day": "wed",
+     "room": "3",
+     "sign": "SSSH",
+     "title": "The quiet room *exists.*",
+     "hold": 1.0,
+     "room_in": {
+      "dur": 3.0,
+      "bg": "P:bruessel-rathausturm-nacht",
+      "grade": {
+       "lift": 0.35
+      },
+      "title": "You just have to *say it.*",
+      "size": 120,
+      "sub": "“High floor, away from the lift, not above the bar, please.”"
+     }
+    },
+    {
+     "day": "sat",
+     "room": "4",
+     "sign": "UPGRADE",
+     "title": "Never ask for *an upgrade.*",
+     "hold": 1.0,
+     "room_in": {
+      "dur": 3.0,
+      "bg": "V:qanat-abendlicht@0.3",
+      "title": "Ask this *instead.*",
+      "size": 128,
+      "sub": "“Which room would you pick if you stayed here tonight?”"
+     }
+    },
+    {
+     "day": "mon",
+     "room": "5",
+     "sign": "THE BIG ONE",
+     "title": "The best restaurant is *not on our map.*",
+     "hold": 1.2,
+     "room_in": {
+      "dur": 3.1,
+      "bg": "P:gent-weinbar",
+      "grade": {
+       "lift": 0.35
+      },
+      "title": "“Where do you eat *after your shift?*”",
+      "size": 108,
+      "sub": "Works in every hotel, in every city."
+     }
+    },
+    {
+     "day": "tue",
+     "room": "CIAO",
+     "sign": "STAFF ONLY",
+     "title": "Send this to the friend who books *everything online.*",
+     "size": 84,
+     "hold": 2.4,
+     "ding": true
+    }
+   ]
+  }
+ ]
+}
