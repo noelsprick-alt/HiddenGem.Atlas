@@ -9,10 +9,16 @@ Stile: `guide` (gelbes FREE-GUIDE-Format, COMMENT-Keyword) und `ed` (Serifen-Hoo
 Regeln: Hook ab Bild 1, kein Text unter y 1450, kein Text auf Gesichtern, nichts erfinden, jedes Reel genau ein Auslöser (COMMENT, SAVE oder SHARE).
 Braucht: python3 mit opencv und playwright, ffmpeg, Chrome.
 
-## The Front Desk (ab 30.12.2026, festes Format)
-- `frontdesk.py stories plan/<woche>-frontdesk.json <ausgabe>`: Tür-Storys, `frontdesk.py reels … [id]`: Tür-Reels mit Ton
-- `doors.py`: Türen je Wochentag: Mo CHECK-IN, Di STAFF ONLY, Mi WAKE-UP CALL, Do ROOM SERVICE, Fr DO NOT DISTURB, Sa LOST & FOUND, So GUEST BOOK
-- Story-Arten: `hang` (Schild), `keyhole` (Rätselfoto), `open` (Tür offen, Auflösung)
-- `carousel.py <ausgabe>`: Karussell 1080x1350 im selben Look
-- Zimmernummer = Datum (TTMM). Titel höchstens 12 Wörter, Zusatz höchstens 14, immer ein Sticker.
-- `/safe/` = Ziele-Safe (Ziele bleiben verschlüsselt im Browser), `/keys/` + `data/keys.json` = 27 Keys. `keys/` ist auf noindex und nicht verlinkt, bis der erste Schlüssel liegt.
+## Schnelle Reels und Titelbilder (gültig seit 30.12.2026)
+Vorgaben von Noel: Hook sitzt in den ersten 2 Sekunden, nichts sieht nach KI aus, Titelbild trägt die Botschaft, keine schrillen Töne.
+- `python3 cut.py plan/<datei>.json <ausgabe> [id] [--check]`: Reels aus echtem Material. `--check` zeigt Standbilder in Sekunden, immer zuerst nutzen. Vorlage: `plan/2027-W01-cut.json`
+- Hook: Text steht ab Bild 1, das Reizwort kommt nach 0,4 bis 0,8 s im gelben Marker, 3 Schnitte in 2,3 s, danach sofort die Auflösung. 9 bis 14 s gesamt.
+- Zwei Hooks pro wichtigem Reel (`_B`), damit Noel sie als Test-Reels gegeneinander posten kann.
+- `python3 cover.py <ausgabe> [id]`: Titelbilder. Rotes Klebeband = HOTEL SECRET, schwarzes = HONEST CHECK, Notizzettel = 9 TO 5 TRIPS, gelb = FREE GUIDE. Immer Anton, gelber Marker, roter Stift, möglichst Noel im Bild.
+- Text nie auf Gesichtern, nichts unter y 1500. Der Mann am Manneken Pis ist nicht freigegeben: nur die Figur zeigen.
+- Ton: weiche Glocke mit 466 Hz, nur bei Hotel-Reels. Musik legt Noel in der App darunter.
+
+## Türen (nur noch für Storys)
+- `frontdesk.py stories plan/<woche>-frontdesk.json <ausgabe>`: Di STAFF ONLY, Do ROOM SERVICE, So GUEST BOOK als Zusatz zu den Storys aus `stories.py`
+- Keine gerenderten Türen in Reels.
+- `/safe/` = Ziele-Safe (Ziele bleiben verschlüsselt im Browser)

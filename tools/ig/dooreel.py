@@ -6,20 +6,27 @@ from reel import cover, grade, frames_video, prep, put, ease, FPS
 from frontdesk import swing
 SR = 48000
 
-def bell(f=1760., n=2.6):
+def bell(f=466., n=1.9):
+    """Weiche, tiefe Glocke: Grundton 466 Hz, kaum Obertöne, sanfter Anschlag (Vorgabe Noel 30.12.2026: nichts Schrilles)."""
     t = np.arange(int(SR * n)) / SR; o = 0
-    for r, a, d in ((1, 1, 1.05), (2.003, .55, .75), (2.76, .42, .5), (3.01, .25, .42), (5.41, .22, .2), (8.2, .10, .09)): o = o + a * np.sin(2 * np.pi * f * r * t) * np.exp(-t / d)
-    o += .5 * np.random.default_rng(1).normal(0, 1, len(t)) * np.exp(-t / .004); return o * np.minimum(1, t / .0008) / 3.2
+    for r, a, d in ((1, 1, .55), (2.0, .16, .3), (3.0, .035, .16)): o = o + a * np.sin(2 * np.pi * f * r * t) * np.exp(-t / d)
+    return o * (1 - np.exp(-t / .009)) * np.minimum(1, (n - t) / .3)
 def knock(n=.22):
     t = np.arange(int(SR * n)) / SR; r = np.random.default_rng(2).normal(0, 1, len(t)); r = np.convolve(r, np.ones(40) / 40, 'same') * 6
     return (np.sin(2 * np.pi * (175 - 160 * t) * t) * np.exp(-t / .035) + .5 * np.sin(2 * np.pi * 420 * t) * np.exp(-t / .014) + .25 * r * np.exp(-t / .012)) * .9
 def creak(n=.42):
     t = np.arange(int(SR * n)) / SR; r = np.random.default_rng(3).normal(0, 1, len(t)); r = np.convolve(r, np.ones(90) / 90, 'same')
     return r * np.sin(np.pi * t / n) ** 2 * 1.6
+def soft_track(ev, dur, out):
+    """Tonspur für cut.py: nur leise, weiche Glocke. Ohne Ereignisse bleibt sie stumm."""
+    a = np.zeros(int(SR * (dur + 3)))
+    for t in ev: b = bell() * .20; i = int(t * SR); a[i:i + len(b)] += b
+    a = a[:int(SR * dur)]; a[-2400:] *= np.linspace(1, 0, 2400)
+    with wave.open(out, 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.repeat(a[:, None], 2, 1) * 32000).astype('<i2').tobytes())
 def track(ev, dur, out):
     a = np.zeros(int(SR * (dur + 3)))
     for t, k in ev:
-        s = {'ding': bell, 'knock': knock, 'whoosh': creak}[k]() * {'ding': .62, 'knock': .8, 'whoosh': .5}[k]; i = int(t * SR); a[i:i + len(s)] += s[:len(a) - i]
+        s = {'ding': bell, 'knock': knock, 'whoosh': creak}[k]() * {'ding': .20, 'knock': .45, 'whoosh': .3}[k]; i = int(t * SR); a[i:i + len(s)] += s[:len(a) - i]
     wet = np.zeros_like(a)
     for dl, g in ((.031, .22), (.047, .17), (.071, .12), (.103, .08)): k = int(dl * SR); wet[k:] += a[:-k] * g
     a = np.tanh((a + wet) * 1.05)[:int(SR * dur)]; a[-2400:] *= np.linspace(1, 0, 2400)

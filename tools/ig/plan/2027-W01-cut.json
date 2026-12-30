@@ -1,0 +1,2185 @@
+{
+ "week": "2026-12-31 bis 2027-01-10",
+ "reels": [
+  {
+   "id": "2026-12-31_tell-no-one",
+   "shots": [
+    {
+     "src": "P:zuhause-balkon",
+     "dur": 0.8,
+     "focus": [
+      0.5,
+      0.7
+     ],
+     "zoom": [
+      1.0,
+      1.04
+     ]
+    },
+    {
+     "src": "V:aonang-muay-thai@3.4",
+     "dur": 0.7,
+     "focus": [
+      0.7,
+      0.8
+     ],
+     "zoom": [
+      1.45,
+      1.5
+     ]
+    },
+    {
+     "src": "P:zuhause-balkon",
+     "dur": 0.8,
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "zoom": [
+      1.25,
+      1.32
+     ]
+    },
+    {
+     "src": "P:duesseldorf-rheinufer",
+     "dur": 3.0,
+     "focus": [
+      0.35,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    },
+    {
+     "src": "V:krabi-roller@8.2",
+     "dur": 2.8
+    },
+    {
+     "src": "V:lungau-gipfelkreuz@3.2",
+     "dur": 1.9
+    },
+    {
+     "src": "P:zuhause-balkon",
+     "dur": 2.3,
+     "focus": [
+      0.5,
+      0.75
+     ],
+     "zoom": [
+      1.08,
+      1.14
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "t": "an",
+     "v": "Don’t tell\nanyone",
+     "y": 250,
+     "size": 222,
+     "out": 2.3
+    },
+    {
+     "t": "an",
+     "v": "*your 2027 goals*",
+     "y": 722,
+     "size": 170,
+     "in": 0.42,
+     "out": 2.3,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "cp",
+     "v": "Once people know your goal, you *work less* on it.",
+     "y": 255,
+     "size": 80,
+     "in": 2.3,
+     "out": 5.3,
+     "r": 100
+    },
+    {
+     "t": "hd",
+     "v": "(they tested it)",
+     "y": 1240,
+     "x": 90,
+     "size": 130,
+     "rot": -3,
+     "in": 3.5,
+     "out": 5.3
+    },
+    {
+     "t": "html",
+     "v": "@notes",
+     "y": 330,
+     "x": 90,
+     "in": 5.3,
+     "out": 8.1
+    },
+    {
+     "t": "an",
+     "v": "Post it when\nit’s *done.*",
+     "y": 300,
+     "size": 190,
+     "in": 8.1,
+     "out": 10.0
+    },
+    {
+     "t": "cp",
+     "v": "Send this to someone who *won’t shut up* in January",
+     "y": 290,
+     "size": 84,
+     "in": 10.0,
+     "r": 90
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01_dont-book-bruges",
+   "shots": [
+    {
+     "src": "P:gent-graslei",
+     "dur": 0.9,
+     "focus": [
+      0.35,
+      0.5
+     ],
+     "zoom": [
+      1.05,
+      1.1
+     ]
+    },
+    {
+     "src": "V:pula-arena-nacht@0.3",
+     "dur": 0.45,
+     "grade": {
+      "lift": 0.35
+     }
+    },
+    {
+     "src": "V:lungau-grat@1",
+     "dur": 0.45
+    },
+    {
+     "src": "V:cala-marmols@1.2",
+     "dur": 0.5
+    },
+    {
+     "src": "P:gent-graslei",
+     "dur": 2.3,
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "zoom": [
+      1.12,
+      1.2
+     ]
+    },
+    {
+     "src": "P:pula-arena",
+     "dur": 2.3,
+     "focus": [
+      0.8,
+      0.5
+     ],
+     "zoom": [
+      1.02,
+      1.08
+     ],
+     "grade": {
+      "lift": 0.25
+     }
+    },
+    {
+     "src": "V:lungau-gipfelkreuz@3.4",
+     "dur": 2.3
+    },
+    {
+     "src": "V:cala-marmols@1.4",
+     "dur": 2.3,
+     "speed": 0.9
+    },
+    {
+     "src": "V:cala-almunia@1",
+     "dur": 2.2
+    }
+   ],
+   "texts": [
+    {
+     "t": "an",
+     "v": "Don’t book\nBruges",
+     "y": 300,
+     "size": 222,
+     "in": 0,
+     "out": 1.35
+    },
+    {
+     "t": "pen",
+     "d": "M50 690 C250 640 420 700 650 628 M60 640 C300 700 480 630 655 690",
+     "w": 20,
+     "in": 0.3,
+     "out": 1.35
+    },
+    {
+     "t": "an",
+     "v": "*Book this.*",
+     "y": 330,
+     "size": 230,
+     "in": 1.35,
+     "out": 2.3,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "an",
+     "v": "Bruges",
+     "y": 300,
+     "size": 150,
+     "in": 2.3,
+     "out": 4.6,
+     "an": "cut"
+    },
+    {
+     "t": "pen",
+     "d": "M50 398 C200 370 330 410 470 372",
+     "w": 16,
+     "in": 2.45,
+     "out": 4.6
+    },
+    {
+     "t": "an",
+     "v": "*Ghent*",
+     "y": 500,
+     "size": 250,
+     "in": 2.7,
+     "out": 4.6,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "cp",
+     "v": "Same canals. Awake after dinner.",
+     "y": 1180,
+     "size": 70,
+     "in": 2.95,
+     "out": 4.6,
+     "r": 120
+    },
+    {
+     "t": "an",
+     "v": "Colosseum",
+     "y": 300,
+     "size": 150,
+     "in": 4.6,
+     "out": 6.9,
+     "an": "cut"
+    },
+    {
+     "t": "pen",
+     "d": "M50 398 C240 370 430 410 650 372",
+     "w": 16,
+     "in": 4.75,
+     "out": 6.9
+    },
+    {
+     "t": "an",
+     "v": "*Pula*",
+     "y": 500,
+     "size": 250,
+     "in": 5.0,
+     "out": 6.9,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "cp",
+     "v": "A Roman arena. In Croatia. By the sea.",
+     "y": 1230,
+     "size": 70,
+     "in": 5.25,
+     "out": 6.9,
+     "r": 120
+    },
+    {
+     "t": "an",
+     "v": "Hallstatt",
+     "y": 300,
+     "size": 150,
+     "in": 6.9,
+     "out": 9.2,
+     "an": "cut"
+    },
+    {
+     "t": "pen",
+     "d": "M50 398 C220 370 390 410 600 372",
+     "w": 16,
+     "in": 7.05,
+     "out": 9.2
+    },
+    {
+     "t": "an",
+     "v": "*Lungau*",
+     "y": 500,
+     "size": 250,
+     "in": 7.3,
+     "out": 9.2,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "cp",
+     "v": "Ridges, huts, cold lakes. Austria’s quiet side.",
+     "y": 1230,
+     "size": 70,
+     "in": 7.55,
+     "out": 9.2,
+     "r": 120
+    },
+    {
+     "t": "an",
+     "v": "Party beach",
+     "y": 300,
+     "size": 150,
+     "in": 9.2,
+     "out": 11.5,
+     "an": "cut"
+    },
+    {
+     "t": "pen",
+     "d": "M50 398 C260 370 470 410 730 372",
+     "w": 16,
+     "in": 9.35,
+     "out": 11.5
+    },
+    {
+     "t": "an",
+     "v": "*Cala Màrmols*",
+     "y": 500,
+     "size": 172,
+     "in": 9.6,
+     "out": 11.5,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "cp",
+     "v": "No road. No kiosk. 1 to 2 hours on foot.",
+     "y": 1240,
+     "size": 70,
+     "in": 9.85,
+     "out": 11.5,
+     "r": 120
+    },
+    {
+     "t": "an",
+     "v": "What did\nyou book?",
+     "y": 300,
+     "size": 200,
+     "in": 11.5
+    },
+    {
+     "t": "hd",
+     "v": "I’ll swap it for you",
+     "y": 770,
+     "x": 80,
+     "size": 124,
+     "rot": -3,
+     "in": 12.0
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02_you-dont-follow-me",
+   "sound": [
+    0.05
+   ],
+   "shots": [
+    {
+     "src": "V:prag-karlsbruecke@1.75",
+     "dur": 1.0,
+     "focus": [
+      0.55,
+      0.3
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    },
+    {
+     "src": "P:gelsenkirchen-ruhrgebiet-noel",
+     "focus": [
+      0.72,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "dur": 0.6
+    },
+    {
+     "src": "P:marrakesch-terrasse",
+     "dur": 0.7,
+     "focus": [
+      0.6,
+      0.2
+     ],
+     "zoom": [
+      1.0,
+      1.05
+     ]
+    },
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 2.1,
+     "focus": [
+      0.55,
+      0.6
+     ],
+     "zoom": [
+      1.02,
+      1.08
+     ]
+    },
+    {
+     "src": "V:palma-moltak-kochen@0.2",
+     "dur": 2.1,
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "src": "V:krabi-roller@11.7",
+     "dur": 1.5,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "speed": 0.9
+    },
+    {
+     "src": "V:thailand-kajak@3.4",
+     "dur": 1.6
+    },
+    {
+     "src": "P:gelsenkirchen-ruhrgebiet-noel",
+     "dur": 2.4,
+     "focus": [
+      0.72,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "t": "an",
+     "v": "You don’t\nfollow me yet",
+     "y": 900,
+     "size": 180,
+     "in": 0,
+     "out": 2.3
+    },
+    {
+     "t": "an",
+     "v": "*That’s a mistake.*",
+     "y": 1290,
+     "size": 160,
+     "in": 0.75,
+     "out": 2.3,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "cp",
+     "v": "I worked at a hotel front desk.",
+     "y": 270,
+     "size": 80,
+     "in": 2.3,
+     "out": 4.4,
+     "r": 110
+    },
+    {
+     "t": "cp",
+     "v": "*I know what they*\n*won’t tell you.*",
+     "y": 500,
+     "size": 72,
+     "in": 3.0,
+     "out": 4.4,
+     "r": 110,
+     "an": "wipe"
+    },
+    {
+     "t": "cp",
+     "v": "I ran a restaurant.",
+     "y": 270,
+     "size": 80,
+     "in": 4.4,
+     "out": 6.5,
+     "r": 110
+    },
+    {
+     "t": "cp",
+     "v": "*I know which*\n*table to ask for.*",
+     "y": 400,
+     "size": 72,
+     "in": 5.1,
+     "out": 6.5,
+     "r": 110,
+     "an": "wipe"
+    },
+    {
+     "t": "cp",
+     "v": "I work 9 to 5.",
+     "y": 270,
+     "size": 80,
+     "in": 6.5,
+     "out": 9.6
+    },
+    {
+     "t": "cp",
+     "v": "*20+ countries anyway.*",
+     "y": 400,
+     "size": 72,
+     "in": 7.1,
+     "out": 9.6,
+     "r": 90,
+     "an": "wipe"
+    },
+    {
+     "t": "cp",
+     "v": "All my city guides are free.",
+     "y": 560,
+     "size": 72,
+     "in": 8.0,
+     "out": 9.6,
+     "r": 110
+    },
+    {
+     "t": "an",
+     "v": "Follow me.\nOr hate me.",
+     "y": 930,
+     "size": 210,
+     "in": 9.6
+    },
+    {
+     "t": "hd",
+     "v": "both are fine",
+     "y": 1385,
+     "x": 80,
+     "size": 130,
+     "rot": -4,
+     "in": 10.4
+    }
+   ]
+  },
+  {
+   "id": "2027-01-03_out-of-office",
+   "shots": [
+    {
+     "src": "V:aonang-affen@0",
+     "dur": 0.8,
+     "speed": 0.55,
+     "grade": {
+      "lift": 0.5
+     },
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "src": "P:krabi-affe",
+     "dur": 0.7,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.03
+     ]
+    },
+    {
+     "src": "P:gelsenkirchen-ruhrgebiet-noel",
+     "focus": [
+      0.72,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "dur": 0.8
+    },
+    {
+     "src": "V:thailand-kajak@2.6",
+     "dur": 2.7
+    },
+    {
+     "src": "V:aonang-affen@6.1",
+     "dur": 2.5,
+     "speed": 0.8,
+     "grade": {
+      "lift": 0.35
+     }
+    },
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 2.4,
+     "focus": [
+      0.55,
+      0.6
+     ]
+    },
+    {
+     "src": "V:phuket-sonnenuntergang@2",
+     "dur": 2.4,
+     "grade": {
+      "lift": 0.12
+     }
+    },
+    {
+     "src": "P:krabi-schaukel",
+     "dur": 2.4,
+     "focus": [
+      0.4,
+      0.6
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "t": "an",
+     "v": "4 out-of-office\nreplies",
+     "y": 900,
+     "size": 190,
+     "in": 0,
+     "out": 2.3
+    },
+    {
+     "t": "an",
+     "v": "*your boss will hate*",
+     "y": 1290,
+     "size": 150,
+     "in": 0.55,
+     "out": 2.3,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "html",
+     "v": "@mail1",
+     "y": 300,
+     "in": 2.3,
+     "out": 5.0
+    },
+    {
+     "t": "html",
+     "v": "@mail2",
+     "y": 1020,
+     "in": 5.0,
+     "out": 7.5
+    },
+    {
+     "t": "pen",
+     "d": "M640 990 C700 930 720 850 690 760 M690 760 L640 812 M690 760 L742 806",
+     "w": 16,
+     "in": 5.7,
+     "out": 7.5
+    },
+    {
+     "t": "html",
+     "v": "@mail3",
+     "y": 300,
+     "in": 7.5,
+     "out": 9.9
+    },
+    {
+     "t": "html",
+     "v": "@mail4",
+     "y": 300,
+     "in": 9.9,
+     "out": 12.3
+    },
+    {
+     "t": "an",
+     "v": "Which one\nare you sending?",
+     "y": 280,
+     "size": 146,
+     "in": 12.3
+    },
+    {
+     "t": "hd",
+     "v": "1, 2, 3 or 4?",
+     "y": 640,
+     "x": 80,
+     "size": 140,
+     "rot": -3,
+     "in": 12.8
+    }
+   ]
+  },
+  {
+   "id": "2027-01-04_your-shoe",
+   "shots": [
+    {
+     "src": "V:gent-strassenmusik@1",
+     "dur": 0.6,
+     "zoom": [
+      1.1,
+      1.16
+     ]
+    },
+    {
+     "src": "P:gent-abend",
+     "dur": 0.6,
+     "focus": [
+      0.6,
+      0.8
+     ],
+     "zoom": [
+      1.15,
+      1.2
+     ],
+     "grade": {
+      "lift": 0.55
+     }
+    },
+    {
+     "src": "P:gent-graffiti-wand",
+     "dur": 0.9,
+     "focus": [
+      0.2,
+      0.5
+     ]
+    },
+    {
+     "src": "P:gent-abend",
+     "dur": 3.0,
+     "focus": [
+      0.6,
+      0.9
+     ],
+     "zoom": [
+      1.3,
+      1.4
+     ],
+     "grade": {
+      "lift": 0.6
+     },
+     "dim": 0.22
+    },
+    {
+     "src": "P:gent-graslei",
+     "dur": 1.7,
+     "focus": [
+      0.35,
+      0.5
+     ]
+    },
+    {
+     "src": "P:gent-graffiti-gasse",
+     "dur": 1.7,
+     "focus": [
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "src": "P:gent-waffel",
+     "dur": 1.5,
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "src": "V:gent-korenmarkt@1",
+     "dur": 2.6
+    }
+   ],
+   "texts": [
+    {
+     "t": "an",
+     "v": "This city\ntakes",
+     "y": 380,
+     "size": 222,
+     "in": 0,
+     "out": 2.1
+    },
+    {
+     "t": "an",
+     "v": "*your shoe.*",
+     "y": 858,
+     "size": 222,
+     "in": 0.5,
+     "out": 2.1,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "cp",
+     "v": "Order the 1.5-litre beer at Dulle Griet.",
+     "y": 380,
+     "size": 78,
+     "in": 2.1,
+     "out": 5.1,
+     "r": 100
+    },
+    {
+     "t": "cp",
+     "v": "*Your shoe goes up*\n*to the ceiling.*",
+     "y": 610,
+     "size": 78,
+     "in": 3.0,
+     "out": 5.1,
+     "r": 100,
+     "an": "wipe"
+    },
+    {
+     "t": "hd",
+     "v": "it’s the deposit",
+     "y": 850,
+     "x": 80,
+     "size": 120,
+     "rot": -3,
+     "in": 3.8,
+     "out": 5.1
+    },
+    {
+     "t": "cp",
+     "v": "The old harbour? *Free.*",
+     "y": 380,
+     "size": 84,
+     "in": 5.1,
+     "out": 6.8,
+     "r": 100
+    },
+    {
+     "t": "cp",
+     "v": "The graffiti lane? *Free, and legal.*",
+     "y": 380,
+     "size": 84,
+     "in": 6.8,
+     "out": 8.5,
+     "r": 100
+    },
+    {
+     "t": "cp",
+     "v": "The waffle? *Worth every cent.*",
+     "y": 380,
+     "size": 84,
+     "in": 8.5,
+     "out": 10.0,
+     "r": 100
+    },
+    {
+     "t": "html",
+     "v": "@guide:GHENT:🇧🇪:20 spots · 11 free things",
+     "y": 400,
+     "in": 10.0
+    },
+    {
+     "t": "html",
+     "v": "@banner:GHENT",
+     "y": 236,
+     "in": 0,
+     "an": "cut"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-05_never-ask",
+   "sound": [
+    0.05,
+    10.3
+   ],
+   "shots": [
+    {
+     "src": "V:qanat-abendlicht@0.5",
+     "dur": 0.6
+    },
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 0.6,
+     "focus": [
+      0.55,
+      0.6
+     ],
+     "zoom": [
+      1.05,
+      1.1
+     ]
+    },
+    {
+     "src": "P:wien-kaffeehaus",
+     "dur": 0.8,
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "grade": {
+      "lift": 0.15
+     }
+    },
+    {
+     "src": "V:aonang-muay-thai@7.0",
+     "dur": 2.0,
+     "focus": [
+      0.6,
+      0.8
+     ],
+     "zoom": [
+      1.4,
+      1.5
+     ],
+     "dim": 0.12
+    },
+    {
+     "src": "P:marrakesch-terrasse",
+     "dur": 3.6,
+     "focus": [
+      0.6,
+      0.25
+     ],
+     "zoom": [
+      1.05,
+      1.14
+     ],
+     "dim": 0.08
+    },
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 2.6,
+     "focus": [
+      0.55,
+      0.6
+     ],
+     "zoom": [
+      1.02,
+      1.1
+     ]
+    },
+    {
+     "src": "V:qanat-abendlicht@2",
+     "dur": 2.4
+    }
+   ],
+   "texts": [
+    {
+     "t": "an",
+     "v": "Never ask for",
+     "y": 290,
+     "size": 196,
+     "in": 0,
+     "out": 2.0
+    },
+    {
+     "t": "an",
+     "v": "*a free upgrade*",
+     "y": 530,
+     "size": 168,
+     "in": 0.45,
+     "out": 2.0,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "hd",
+     "v": "what happens next:",
+     "y": 290,
+     "x": 70,
+     "size": 120,
+     "rot": -3,
+     "in": 2.0,
+     "out": 4.0
+    },
+    {
+     "t": "bx",
+     "v": "“Sorry, we’re fully booked.”",
+     "y": 480,
+     "size": 66,
+     "in": 2.4,
+     "out": 4.0,
+     "r": 160
+    },
+    {
+     "t": "cp",
+     "v": "Ask this instead:",
+     "y": 262,
+     "size": 80,
+     "in": 4.0,
+     "out": 7.6
+    },
+    {
+     "t": "an",
+     "v": "“Which room\nwould *you*\npick tonight?”",
+     "y": 1010,
+     "size": 148,
+     "in": 4.5,
+     "out": 7.6
+    },
+    {
+     "t": "cp",
+     "v": "Now you’re asking *a person,* not the system.",
+     "y": 270,
+     "size": 84,
+     "in": 7.6,
+     "out": 10.2,
+     "r": 90
+    },
+    {
+     "t": "an",
+     "v": "Save this for\nyour next\n*check-in*",
+     "y": 270,
+     "size": 170,
+     "in": 10.2
+    },
+    {
+     "t": "hd",
+     "v": "from someone who stood\nbehind that desk",
+     "y": 1060,
+     "x": 80,
+     "size": 100,
+     "rot": -3,
+     "in": 10.8
+    }
+   ]
+  },
+  {
+   "id": "2027-01-06_for-this",
+   "shots": [
+    {
+     "src": "P:bruessel-manneken-pis",
+     "dur": 0.8,
+     "focus": [
+      0,
+      0.3
+     ],
+     "zoom": [
+      1.0,
+      1.02
+     ]
+    },
+    {
+     "src": "P:bruessel-manneken-pis",
+     "dur": 0.55,
+     "focus": [
+      0.285,
+      0.14
+     ],
+     "zoom": [
+      2.6,
+      2.66
+     ]
+    },
+    {
+     "src": "P:bruessel-manneken-pis",
+     "dur": 0.95,
+     "focus": [
+      0,
+      0.3
+     ],
+     "zoom": [
+      1.0,
+      1.012
+     ],
+     "punch": 0.04
+    },
+    {
+     "src": "P:bruessel-manneken-pis",
+     "dur": 1.9,
+     "focus": [
+      0.29,
+      0.17
+     ],
+     "zoom": [
+      1.9,
+      2.05
+     ]
+    },
+    {
+     "src": "P:bruessel-atomium",
+     "dur": 1.7,
+     "focus": [
+      0.55,
+      0.3
+     ]
+    },
+    {
+     "src": "P:bruessel-rathausturm-nacht",
+     "dur": 1.7,
+     "focus": [
+      0.45,
+      0.4
+     ]
+    },
+    {
+     "src": "P:bruessel-marolles-wandbild",
+     "dur": 1.7,
+     "focus": [
+      0.6,
+      0.4
+     ]
+    },
+    {
+     "src": "P:bruessel-sablon-cafes",
+     "dur": 1.7,
+     "focus": [
+      0.55,
+      0.5
+     ]
+    },
+    {
+     "src": "P:bruessel-atomium-brunnen",
+     "dur": 2.0,
+     "focus": [
+      0.6,
+      0.4
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "t": "an",
+     "v": "Everyone flies\nto Brussels",
+     "y": 870,
+     "size": 180,
+     "out": 2.3
+    },
+    {
+     "t": "an",
+     "v": "*for this?!*",
+     "y": 1255,
+     "size": 200,
+     "in": 0.8,
+     "out": 2.3,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "pen",
+     "d": "M520 395 C430 385 375 470 385 560 C395 660 470 700 545 680 C625 655 650 560 620 470 C600 410 540 385 470 412",
+     "w": 17,
+     "in": 1.45,
+     "out": 2.3
+    },
+    {
+     "t": "an",
+     "v": "Manneken Pis",
+     "y": 1010,
+     "size": 190,
+     "in": 2.3,
+     "out": 4.2
+    },
+    {
+     "t": "hd",
+     "v": "skip. 2 minutes, done",
+     "y": 1240,
+     "x": 80,
+     "size": 140,
+     "rot": -4,
+     "in": 2.6999999999999997,
+     "out": 4.2
+    },
+    {
+     "t": "an",
+     "v": "Atomium",
+     "y": 1010,
+     "size": 190,
+     "in": 4.2,
+     "out": 5.9
+    },
+    {
+     "t": "hd",
+     "v": "yes!",
+     "y": 1240,
+     "x": 80,
+     "size": 140,
+     "rot": -4,
+     "in": 4.6000000000000005,
+     "out": 5.9
+    },
+    {
+     "t": "an",
+     "v": "Grand-Place",
+     "y": 1010,
+     "size": 190,
+     "in": 5.9,
+     "out": 7.6
+    },
+    {
+     "t": "hd",
+     "v": "yes. after dark",
+     "y": 1240,
+     "x": 80,
+     "size": 140,
+     "rot": -4,
+     "in": 6.300000000000001,
+     "out": 7.6
+    },
+    {
+     "t": "an",
+     "v": "Marolles",
+     "y": 1010,
+     "size": 190,
+     "in": 7.6,
+     "out": 9.3
+    },
+    {
+     "t": "hd",
+     "v": "yes. go on foot",
+     "y": 1240,
+     "x": 80,
+     "size": 140,
+     "rot": -4,
+     "in": 8.0,
+     "out": 9.3
+    },
+    {
+     "t": "an",
+     "v": "Sablon",
+     "y": 1010,
+     "size": 190,
+     "in": 9.3,
+     "out": 11.0
+    },
+    {
+     "t": "hd",
+     "v": "yes. for pralines",
+     "y": 1240,
+     "x": 80,
+     "size": 140,
+     "rot": -4,
+     "in": 9.700000000000001,
+     "out": 11.0
+    },
+    {
+     "t": "an",
+     "v": "4 yes. 1 no.",
+     "y": 290,
+     "size": 200,
+     "in": 11.0
+    },
+    {
+     "t": "cp",
+     "v": "*Save it before you book.*",
+     "y": 560,
+     "size": 74,
+     "in": 11.4,
+     "an": "wipe",
+     "r": 90
+    }
+   ]
+  },
+  {
+   "id": "2027-01-07_one-star",
+   "shots": [
+    {
+     "src": "V:zuhause-donna@4.55",
+     "dur": 0.9,
+     "speed": 0.7
+    },
+    {
+     "src": "V:zuhause-donna@0.2",
+     "dur": 1.3,
+     "speed": 0.7
+    },
+    {
+     "src": "V:zuhause-donna@2.0",
+     "dur": 5.4,
+     "speed": 0.72
+    },
+    {
+     "src": "V:zuhause-donna@4.7",
+     "dur": 1.9,
+     "speed": 0.65
+    }
+   ],
+   "texts": [
+    {
+     "t": "an",
+     "v": "My dog\nleft me",
+     "y": 250,
+     "size": 200,
+     "in": 0,
+     "out": 2.2
+    },
+    {
+     "t": "an",
+     "v": "*1 star.*",
+     "y": 700,
+     "size": 230,
+     "in": 0.5,
+     "out": 2.2,
+     "an": "wipe",
+     "rot": -3
+    },
+    {
+     "t": "html",
+     "v": "@review0",
+     "y": 262,
+     "in": 2.2,
+     "out": 7.6
+    },
+    {
+     "t": "html",
+     "v": "@review1",
+     "y": 262,
+     "in": 3.1,
+     "out": 7.6,
+     "an": "cut"
+    },
+    {
+     "t": "html",
+     "v": "@review2",
+     "y": 262,
+     "in": 4.2,
+     "out": 7.6,
+     "an": "cut"
+    },
+    {
+     "t": "html",
+     "v": "@review3",
+     "y": 262,
+     "in": 5.4,
+     "out": 7.6,
+     "an": "cut"
+    },
+    {
+     "t": "an",
+     "v": "What would\nyour pet\nwrite?",
+     "y": 262,
+     "size": 190,
+     "in": 7.6
+    }
+   ]
+  },
+  {
+   "id": "2027-01-08_nobody-stops-him",
+   "shots": [
+    {
+     "src": "P:gent-streetart",
+     "dur": 0.7,
+     "focus": [
+      0.35,
+      0.55
+     ],
+     "zoom": [
+      1.02,
+      1.05
+     ]
+    },
+    {
+     "src": "P:gent-streetart",
+     "dur": 0.6,
+     "focus": [
+      0.45,
+      0.62
+     ],
+     "zoom": [
+      1.75,
+      1.82
+     ]
+    },
+    {
+     "src": "P:gent-streetart",
+     "dur": 1.2,
+     "focus": [
+      0.3,
+      0.55
+     ],
+     "zoom": [
+      1.12,
+      1.18
+     ]
+    },
+    {
+     "src": "P:gent-graffiti-gasse",
+     "dur": 2.5,
+     "focus": [
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "src": "P:gent-graffiti-wand",
+     "dur": 2.3,
+     "focus": [
+      0.2,
+      0.5
+     ]
+    },
+    {
+     "src": "P:gent-streetart",
+     "dur": 2.2,
+     "focus": [
+      0.35,
+      0.55
+     ],
+     "zoom": [
+      1.2,
+      1.12
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "t": "an",
+     "v": "Why is nobody",
+     "y": 262,
+     "size": 186,
+     "in": 0,
+     "out": 2.5
+    },
+    {
+     "t": "an",
+     "v": "*stopping him?*",
+     "y": 470,
+     "size": 180,
+     "in": 0.5,
+     "out": 2.5,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "pen",
+     "d": "M430 860 C240 850 120 1020 130 1210 C140 1400 330 1470 520 1440 C720 1410 780 1210 740 1040 C700 890 560 830 380 872",
+     "w": 17,
+     "in": 1.35,
+     "out": 2.5
+    },
+    {
+     "t": "cp",
+     "v": "Because in this lane in Ghent, *it’s legal.*",
+     "y": 280,
+     "size": 86,
+     "in": 2.5,
+     "out": 5.0,
+     "r": 90
+    },
+    {
+     "t": "cp",
+     "v": "This wall? Probably *painted over* by now.",
+     "y": 280,
+     "size": 86,
+     "in": 5.0,
+     "out": 7.3,
+     "r": 90
+    },
+    {
+     "t": "an",
+     "v": "Art or\n*vandalism?*",
+     "y": 262,
+     "size": 210,
+     "in": 7.3
+    },
+    {
+     "t": "hd",
+     "v": "one word",
+     "y": 1240,
+     "x": 600,
+     "size": 130,
+     "rot": -4,
+     "in": 7.9
+    }
+   ]
+  },
+  {
+   "id": "2027-01-10_zero-vacation-days",
+   "shots": [
+    {
+     "src": "P:antwerpen-grote-markt",
+     "dur": 0.7,
+     "focus": [
+      0.42,
+      0.5
+     ],
+     "grade": {
+      "lift": 0.22
+     }
+    },
+    {
+     "src": "V:gent-korenmarkt@1",
+     "dur": 0.5
+    },
+    {
+     "src": "P:bruessel-atomium",
+     "dur": 0.5,
+     "focus": [
+      0.55,
+      0.3
+     ]
+    },
+    {
+     "src": "P:gent-aperol",
+     "dur": 0.8,
+     "focus": [
+      0.55,
+      0.5
+     ]
+    },
+    {
+     "src": "V:gent-giebelhaeuser@0",
+     "dur": 2.0,
+     "grade": {
+      "lift": 0.4
+     }
+    },
+    {
+     "src": "P:antwerpen-grote-markt",
+     "dur": 2.0,
+     "focus": [
+      0.0,
+      0.3
+     ],
+     "zoom": [
+      1.25,
+      1.32
+     ]
+    },
+    {
+     "src": "P:bruessel-marolles-wandbild",
+     "dur": 2.0,
+     "focus": [
+      0.6,
+      0.4
+     ]
+    },
+    {
+     "src": "P:gent-waffel",
+     "dur": 1.8,
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "src": "P:gelsenkirchen-ruhrgebiet-noel",
+     "dur": 2.4,
+     "focus": [
+      0.72,
+      0.4
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "t": "an",
+     "v": "3 cities.\n1 weekend.",
+     "y": 290,
+     "size": 222,
+     "in": 0,
+     "out": 2.5
+    },
+    {
+     "t": "an",
+     "v": "*0 vacation days.*",
+     "y": 775,
+     "size": 148,
+     "in": 0.7,
+     "out": 2.5,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "an",
+     "v": "Friday night",
+     "y": 290,
+     "size": 130,
+     "in": 2.5,
+     "out": 4.5
+    },
+    {
+     "t": "an",
+     "v": "*Ghent*",
+     "y": 470,
+     "size": 230,
+     "in": 2.7,
+     "out": 4.5,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "cp",
+     "v": "Walk the quays when the lights come on.",
+     "y": 1200,
+     "size": 68,
+     "in": 3.0,
+     "out": 4.5,
+     "r": 130
+    },
+    {
+     "t": "an",
+     "v": "Saturday",
+     "y": 290,
+     "size": 130,
+     "in": 4.5,
+     "out": 6.5
+    },
+    {
+     "t": "an",
+     "v": "*Antwerp*",
+     "y": 470,
+     "size": 230,
+     "in": 4.7,
+     "out": 6.5,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "cp",
+     "v": "MAS rooftop at sunset. Free.",
+     "y": 1200,
+     "size": 68,
+     "in": 5.0,
+     "out": 6.5,
+     "r": 130
+    },
+    {
+     "t": "an",
+     "v": "Sunday",
+     "y": 290,
+     "size": 130,
+     "in": 6.5,
+     "out": 8.5
+    },
+    {
+     "t": "an",
+     "v": "*Brussels*",
+     "y": 470,
+     "size": 230,
+     "in": 6.7,
+     "out": 8.5,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "cp",
+     "v": "Marolles flea market, then waffles.",
+     "y": 1200,
+     "size": 68,
+     "in": 7.0,
+     "out": 8.5,
+     "r": 130
+    },
+    {
+     "t": "cp",
+     "v": "About *1 hour* by train between them.",
+     "y": 290,
+     "size": 88,
+     "in": 8.5,
+     "out": 10.3,
+     "r": 100
+    },
+    {
+     "t": "an",
+     "v": "Monday, 9:00",
+     "y": 930,
+     "size": 200,
+     "in": 10.3
+    },
+    {
+     "t": "hd",
+     "v": "nobody at work knows",
+     "y": 1170,
+     "x": 80,
+     "size": 130,
+     "rot": -3,
+     "in": 10.7
+    },
+    {
+     "t": "cp",
+     "v": "*Send it to your Friday person*",
+     "y": 1360,
+     "size": 58,
+     "in": 11.2,
+     "an": "wipe",
+     "r": 64
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31_tell-no-one_B",
+   "shots": [
+    {
+     "src": "V:aonang-muay-thai@7.0",
+     "dur": 0.8,
+     "focus": [
+      0.6,
+      0.8
+     ],
+     "zoom": [
+      1.35,
+      1.4
+     ]
+    },
+    {
+     "src": "P:zuhause-balkon",
+     "dur": 0.7,
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "zoom": [
+      1.2,
+      1.25
+     ]
+    },
+    {
+     "src": "V:aonang-muay-thai@9.6",
+     "dur": 0.8,
+     "focus": [
+      0.6,
+      0.8
+     ],
+     "zoom": [
+      1.45,
+      1.5
+     ]
+    },
+    {
+     "src": "P:duesseldorf-rheinufer",
+     "dur": 3.0,
+     "focus": [
+      0.35,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    },
+    {
+     "src": "V:krabi-roller@8.2",
+     "dur": 2.8
+    },
+    {
+     "src": "V:lungau-gipfelkreuz@3.2",
+     "dur": 1.9
+    },
+    {
+     "src": "P:zuhause-balkon",
+     "dur": 2.3,
+     "focus": [
+      0.5,
+      0.75
+     ],
+     "zoom": [
+      1.08,
+      1.14
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "t": "an",
+     "v": "Your friends\nare killing",
+     "y": 250,
+     "size": 190,
+     "out": 2.3
+    },
+    {
+     "t": "an",
+     "v": "*your 2027 goals*",
+     "y": 660,
+     "size": 170,
+     "in": 0.42,
+     "out": 2.3,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "cp",
+     "v": "Once people know your goal, you *work less* on it.",
+     "y": 255,
+     "size": 80,
+     "in": 2.3,
+     "out": 5.3,
+     "r": 100
+    },
+    {
+     "t": "hd",
+     "v": "(they tested it)",
+     "y": 1240,
+     "x": 90,
+     "size": 130,
+     "rot": -3,
+     "in": 3.5,
+     "out": 5.3
+    },
+    {
+     "t": "html",
+     "v": "@notes",
+     "y": 330,
+     "x": 90,
+     "in": 5.3,
+     "out": 8.1
+    },
+    {
+     "t": "an",
+     "v": "Post it when\nit’s *done.*",
+     "y": 300,
+     "size": 190,
+     "in": 8.1,
+     "out": 10.0
+    },
+    {
+     "t": "cp",
+     "v": "Send this to someone who *won’t shut up* in January",
+     "y": 290,
+     "size": 84,
+     "in": 10.0,
+     "r": 90
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02_you-dont-follow-me_B",
+   "sound": [
+    0.05
+   ],
+   "shots": [
+    {
+     "src": "P:gelsenkirchen-ruhrgebiet-noel",
+     "focus": [
+      0.72,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "dur": 1.0
+    },
+    {
+     "src": "V:qanat-abendlicht@1",
+     "dur": 0.6
+    },
+    {
+     "src": "P:marrakesch-terrasse",
+     "dur": 0.7,
+     "focus": [
+      0.6,
+      0.2
+     ],
+     "zoom": [
+      1.0,
+      1.05
+     ]
+    },
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 2.1,
+     "focus": [
+      0.55,
+      0.6
+     ],
+     "zoom": [
+      1.02,
+      1.08
+     ]
+    },
+    {
+     "src": "V:palma-moltak-kochen@0.2",
+     "dur": 2.1,
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "src": "V:krabi-roller@11.7",
+     "dur": 1.5,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "speed": 0.9
+    },
+    {
+     "src": "V:thailand-kajak@3.4",
+     "dur": 1.6
+    },
+    {
+     "src": "P:gelsenkirchen-ruhrgebiet-noel",
+     "dur": 2.4,
+     "focus": [
+      0.72,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "t": "an",
+     "v": "Keep scrolling\nif you like",
+     "y": 900,
+     "size": 180,
+     "out": 2.3
+    },
+    {
+     "t": "an",
+     "v": "*paying too much.*",
+     "y": 1290,
+     "size": 160,
+     "in": 0.7,
+     "out": 2.3,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "cp",
+     "v": "I worked at a hotel front desk.",
+     "y": 270,
+     "size": 80,
+     "in": 2.3,
+     "out": 4.4,
+     "r": 110
+    },
+    {
+     "t": "cp",
+     "v": "*I know what they*\n*won’t tell you.*",
+     "y": 500,
+     "size": 72,
+     "in": 3.0,
+     "out": 4.4,
+     "r": 110,
+     "an": "wipe"
+    },
+    {
+     "t": "cp",
+     "v": "I ran a restaurant.",
+     "y": 270,
+     "size": 80,
+     "in": 4.4,
+     "out": 6.5,
+     "r": 110
+    },
+    {
+     "t": "cp",
+     "v": "*I know which*\n*table to ask for.*",
+     "y": 400,
+     "size": 72,
+     "in": 5.1,
+     "out": 6.5,
+     "r": 110,
+     "an": "wipe"
+    },
+    {
+     "t": "cp",
+     "v": "I work 9 to 5.",
+     "y": 270,
+     "size": 80,
+     "in": 6.5,
+     "out": 9.6
+    },
+    {
+     "t": "cp",
+     "v": "*20+ countries anyway.*",
+     "y": 400,
+     "size": 72,
+     "in": 7.1,
+     "out": 9.6,
+     "r": 90,
+     "an": "wipe"
+    },
+    {
+     "t": "cp",
+     "v": "All my city guides are free.",
+     "y": 560,
+     "size": 72,
+     "in": 8.0,
+     "out": 9.6,
+     "r": 110
+    },
+    {
+     "t": "an",
+     "v": "Follow me.\nOr hate me.",
+     "y": 930,
+     "size": 210,
+     "in": 9.6
+    },
+    {
+     "t": "hd",
+     "v": "both are fine",
+     "y": 1385,
+     "x": 80,
+     "size": 130,
+     "rot": -4,
+     "in": 10.4
+    }
+   ]
+  },
+  {
+   "id": "2027-01-05_never-ask_B",
+   "sound": [
+    0.05,
+    10.3
+   ],
+   "shots": [
+    {
+     "src": "V:qanat-abendlicht@0.5",
+     "dur": 0.6
+    },
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 0.6,
+     "focus": [
+      0.55,
+      0.6
+     ],
+     "zoom": [
+      1.05,
+      1.1
+     ]
+    },
+    {
+     "src": "P:wien-kaffeehaus",
+     "dur": 0.8,
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "grade": {
+      "lift": 0.15
+     }
+    },
+    {
+     "src": "V:aonang-muay-thai@7.0",
+     "dur": 2.0,
+     "focus": [
+      0.6,
+      0.8
+     ],
+     "zoom": [
+      1.4,
+      1.5
+     ],
+     "dim": 0.12
+    },
+    {
+     "src": "P:marrakesch-terrasse",
+     "dur": 3.6,
+     "focus": [
+      0.6,
+      0.25
+     ],
+     "zoom": [
+      1.05,
+      1.14
+     ],
+     "dim": 0.08
+    },
+    {
+     "src": "P:marrakesch-riad-pool",
+     "dur": 2.6,
+     "focus": [
+      0.55,
+      0.6
+     ],
+     "zoom": [
+      1.02,
+      1.1
+     ]
+    },
+    {
+     "src": "V:qanat-abendlicht@2",
+     "dur": 2.4
+    }
+   ],
+   "texts": [
+    {
+     "t": "an",
+     "v": "I worked\nhotel reception.",
+     "y": 262,
+     "size": 180,
+     "out": 2.0
+    },
+    {
+     "t": "an",
+     "v": "*Stop asking this.*",
+     "y": 650,
+     "size": 160,
+     "in": 0.5,
+     "out": 2.0,
+     "an": "wipe",
+     "rot": -2
+    },
+    {
+     "t": "hd",
+     "v": "what happens next:",
+     "y": 290,
+     "x": 70,
+     "size": 120,
+     "rot": -3,
+     "in": 2.0,
+     "out": 4.0
+    },
+    {
+     "t": "bx",
+     "v": "“Sorry, we’re fully booked.”",
+     "y": 480,
+     "size": 66,
+     "in": 2.4,
+     "out": 4.0,
+     "r": 160
+    },
+    {
+     "t": "cp",
+     "v": "Ask this instead:",
+     "y": 262,
+     "size": 80,
+     "in": 4.0,
+     "out": 7.6
+    },
+    {
+     "t": "an",
+     "v": "“Which room\nwould *you*\npick tonight?”",
+     "y": 1010,
+     "size": 148,
+     "in": 4.5,
+     "out": 7.6
+    },
+    {
+     "t": "cp",
+     "v": "Now you’re asking *a person,* not the system.",
+     "y": 270,
+     "size": 84,
+     "in": 7.6,
+     "out": 10.2,
+     "r": 90
+    },
+    {
+     "t": "an",
+     "v": "Save this for\nyour next\n*check-in*",
+     "y": 270,
+     "size": 170,
+     "in": 10.2
+    },
+    {
+     "t": "hd",
+     "v": "from someone who stood\nbehind that desk",
+     "y": 1060,
+     "x": 80,
+     "size": 100,
+     "rot": -3,
+     "in": 10.8
+    }
+   ]
+  }
+ ]
+}
