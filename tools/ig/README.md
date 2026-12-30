@@ -9,16 +9,22 @@ Stile: `guide` (gelbes FREE-GUIDE-Format, COMMENT-Keyword) und `ed` (Serifen-Hoo
 Regeln: Hook ab Bild 1, kein Text unter y 1450, kein Text auf Gesichtern, nichts erfinden, jedes Reel genau ein Auslöser (COMMENT, SAVE oder SHARE).
 Braucht: python3 mit opencv und playwright, ffmpeg, Chrome.
 
-## Schnelle Reels und Titelbilder (gültig seit 30.12.2026)
-Vorgaben von Noel: Hook sitzt in den ersten 2 Sekunden, nichts sieht nach KI aus, Titelbild trägt die Botschaft, keine schrillen Töne.
-- `python3 cut.py plan/<datei>.json <ausgabe> [id] [--check]`: Reels aus echtem Material. `--check` zeigt Standbilder in Sekunden, immer zuerst nutzen. Vorlage: `plan/2027-W01-cut.json`
-- Hook: Text steht ab Bild 1, das Reizwort kommt nach 0,4 bis 0,8 s im gelben Marker, 3 Schnitte in 2,3 s, danach sofort die Auflösung. 9 bis 14 s gesamt.
-- Zwei Hooks pro wichtigem Reel (`_B`), damit Noel sie als Test-Reels gegeneinander posten kann.
-- `python3 cover.py <ausgabe> [id]`: Titelbilder. Rotes Klebeband = HOTEL SECRET, schwarzes = HONEST CHECK, Notizzettel = 9 TO 5 TRIPS, gelb = FREE GUIDE. Immer Anton, gelber Marker, roter Stift, möglichst Noel im Bild.
-- Text nie auf Gesichtern, nichts unter y 1500. Der Mann am Manneken Pis ist nicht freigegeben: nur die Figur zeigen.
-- Ton: weiche Glocke mit 466 Hz, nur bei Hotel-Reels. Musik legt Noel in der App darunter.
+## Look „Nine Keys“ (gültig seit 30.12.2026, ersetzt alles Frühere)
+Vorgaben von Noel: ästhetisch wie @lost.europe und @littlebluedoor.travel (nicht kopieren), sehr große Schrift, Farbe, dazu das Spielerische mit Klopfen, Tür, Schlüsselloch und weicher Glocke im Tempo der schnellen Reels.
+- `brand.py`: Logo, Farben und Namen der neun Schlüssel, Schriften (Instrument Serif groß, Instrument Sans klein), Seite mit Schlüsselloch
+- `logo.py <ausgabe>`: Logo in allen Varianten (SVG und PNG), braucht `pip install brotli`
+- `keyreel.py plan/<datei>.json <ausgabe> [id] [--check]`: Reels. Vorlage `plan/2027-W01-keys.json`. `--check` zeigt Standbilder, immer zuerst nutzen.
+  - `open`: Farbseite mit Hook (`small`, `big`, `after`), `type: door` für die Tür, `fx: drunk` für das Doppelbild. `peek: [u, v, größe]` setzt das Motiv ins Loch, `peekout` am Schluss.
+  - Pro Textblock 1 bis 3 schnelle Schnitte (0,7 bis 1,2 s), `via: 1` = nächstes Bild wächst aus dem Schlüsselloch, `drop` schiebt das Foto nach unten, damit der Text nie auf einem Gesicht liegt.
+  - Karten: `card: mail|1`, `notes`, `bill|Zeile;Betrag|=Summe;Betrag`, `review|1`, `quote|Titel|Satz|Größe`
+  - Ton entsteht von selbst: zweimal klopfen, dann die kleine Kirchenglocke (Grundton 392 Hz, nichts über 1,2 kHz, Spitze unter -11 dB)
+- `cover.py <ausgabe> [id]`: Titelbilder. A = Foto mit getöntem Himmel, B = Schlüsselloch, D = offene Tür. `cover.py <ausgabe> highlights` zeichnet die Highlight-Bilder.
+- `keystory.py plan/<datei>.json <ausgabe> [id] [--check]`: Storys Mo bis So, immer Tür mit Wochentag und Datum, 7,5 s. Vorlage `plan/2027-W01-keystorys.json`
+- `keycarousel.py <ausgabe>`: Karussell „5 sentences that open doors“
+- Hook: höchstens 7 Wörter, ab Bild 1, behauptet etwas scheinbar Unmögliches. Nach 1,3 s öffnet sich das Loch, dann sofort die Auflösung.
+- Der Mann am Manneken Pis ist nicht freigegeben: nur die Figur zeigen.
+- Schlüssel und Schlösser sind nur Gestaltung: keine Aussagen zu Technik oder Sicherheit in Hotels, nie den Arbeitgeber nennen.
 
-## Türen (nur noch für Storys)
-- `frontdesk.py stories plan/<woche>-frontdesk.json <ausgabe>`: Di STAFF ONLY, Do ROOM SERVICE, So GUEST BOOK als Zusatz zu den Storys aus `stories.py`
-- Keine gerenderten Türen in Reels.
-- `/safe/` = Ziele-Safe (Ziele bleiben verschlüsselt im Browser)
+## Ältere Werkzeuge (nur noch als Bausteine)
+`cut.py`, `dooreel.py`, `frontdesk.py`, `doors.py`, `reel.py`, `stories.py`, `carousel.py`: liefern Hilfsfunktionen, ihr Look (Anton, gelber Marker, dunkle Türen) wird nicht mehr genutzt.
+`/safe/` = Ziele-Safe (Ziele bleiben verschlüsselt im Browser)

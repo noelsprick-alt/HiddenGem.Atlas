@@ -11,14 +11,14 @@ def load(b):
     im = frames_video(media(k), float(k.split('@')[1]) if '@' in k else 0, 1, 1)[0] if k[0] == 'V' else cv2.imdecode(np.fromfile(media(k), np.uint8), cv2.IMREAD_COLOR)
     return grade(im, b.get('grade', {}))
 
-def swing(door_img, deg, back, spill=True):
+def swing(door_img, deg, back, spill=True, dark=.44):
     """Tür dreht sich um die linke Kante nach hinten, dahinter liegt back."""
     a = np.radians(deg); f = 1500.; cx, cy = W / 2, H * .46
     def pr(x, y):
         X, Z = x * np.cos(a), x * np.sin(a); s = f / (f + Z); return [cx + (X - cx) * s, cy + (y - cy) * s]
     q = np.float32([pr(0, 0), pr(W, 0), pr(W, H), pr(0, H)])
     M = cv2.getPerspectiveTransform(np.float32([[0, 0], [W, 0], [W, H], [0, H]]), q)
-    lit = 1 - .44 * np.sin(a)
+    lit = 1 - dark * np.sin(a)
     d = cv2.warpPerspective(door_img, M, (W, H), flags=cv2.INTER_LINEAR).astype(np.float32) * lit
     m = cv2.warpPerspective(np.full((H, W), 255, np.uint8), M, (W, H), flags=cv2.INTER_LINEAR).astype(np.float32)[..., None] / 255
     e = int(max(2, q[1][0])); th = 26 * np.sin(a)   # Türkante

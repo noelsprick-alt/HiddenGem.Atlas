@@ -1,33 +1,71 @@
-"""Titelbilder in vier Formaten mit einer Handschrift (Anton, gelber Marker, roter Stift): python3 cover.py <ausgabe>
-hotel = rotes Klebeband · check = schwarzes Klebeband · paper = Notizzettel · guide = gelbes FREE-GUIDE-Format"""
-import sys, os, json
-from cut import *
-def bg(k, pos='50% 50%', z=1, f='saturate(1.14) contrast(1.05) brightness(1.06)', box='inset:0', org=None):
-    return f'<div style="position:absolute;{box};overflow:hidden"><div style="position:absolute;inset:0;background:url(file://{media(k)}) {pos}/cover;filter:{f};transform:scale({z});transform-origin:{org or pos}"></div></div>'
-def tape(t, c, x=64, y=262, rot=-3, ink='#fff'):
-    return f'<div style="position:absolute;left:{x}px;top:{y}px;transform:rotate({rot}deg);background:{c};color:{ink};font-family:TT;font-weight:800;font-size:46px;letter-spacing:.01em;padding:13px 34px 15px;clip-path:polygon(0 0,2% 12%,0 26%,2% 42%,0 58%,2% 74%,0 100%,100% 100%,98% 84%,100% 68%,98% 50%,100% 34%,98% 16%,100% 0)">{html.escape(t)}</div>'
-def fade(top=0, bot=0): return f'<div style="position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,{top}),transparent 34%,transparent 50%,rgba(0,0,0,{bot}) 78%)"></div>'
-A = lambda v, y, s, **k: el(dict(t='an', v=v, y=y, size=s, **k)); Hd = lambda v, y, s, x=80, rot=-3, **k: el(dict(t='hd', v=v, y=y, size=s, x=x, rot=rot, **k)); Pn = lambda d, w=16: el(dict(t='pen', d=d, w=w))
-PAPER = 'background:#FBF0CF;background-image:radial-gradient(120% 60% at 20% 0,rgba(255,255,255,.55),transparent),repeating-linear-gradient(transparent 0 108px,rgba(120,90,30,.22) 108px 111px)'
-RED, BLK = '#E3231B', '#14110c'
-def ck(t, y, done=True): return f'<div style="position:absolute;left:76px;right:60px;top:{y}px;display:flex;align-items:center;gap:26px;font-family:TT;font-weight:800;font-size:68px;color:#1c1710"><span style="width:56px;height:56px;border:6px solid #1c1710;border-radius:10px;position:relative;flex:none">{"<svg viewBox=&quot;0 0 60 60&quot; style=&quot;position:absolute;left:-2px;top:-20px;width:70px;height:70px&quot;><path d=&quot;M8 34 L24 50 L56 6&quot; fill=&quot;none&quot; stroke=&quot;#E3231B&quot; stroke-width=&quot;10&quot; stroke-linecap=&quot;round&quot;/></svg>".replace("&quot;", chr(34)) if done else ""}</span>{t}</div>'
-C = {
- '2026-12-31_tell-no-one': bg('P:zuhause-balkon', '50% 70%', 1.0, box='left:0;top:0;right:0;height:1010px') + f'<div style="position:absolute;left:0;right:0;top:990px;bottom:0;{PAPER};transform:rotate(-1.2deg) scale(1.04)"></div>' + A('Goals 2027', 1020, 150, css='color:#1c1710;text-shadow:none') + ''.join(f'<div style="position:absolute;left:76px;top:{y}px;width:{w}px;height:52px;background:#111;border-radius:6px;transform:rotate({r}deg)"></div>' for y, w, r in ((1222, 640, -.6), (1306, 780, .5))) + A('*Tell no one*', 1385, 165, rot=-2) + tape('9 TO 5 TRIPS', BLK),
- '2027-01-01_dont-book-bruges': bg('P:gent-graslei', '35% 50%') + fade(.15, .1) + tape('HONEST CHECK', BLK) + A('Don’t book\nBruges', 380, 222) + Pn('M50 770 C250 720 420 780 650 708 M60 720 C300 780 480 710 655 770', 22) + A('*Book Ghent.*', 930, 200, rot=-2) + Hd('+ 3 more swaps', 1210, 150),
- '2027-01-02_you-dont-follow-me': bg('P:gelsenkirchen-ruhrgebiet-noel', '72% 40%') + fade(0, .25) + A('You don’t\nfollow me yet', 850, 200) + A('*That’s a mistake*', 1240, 160, rot=-2) + Hd('give me 12 seconds', 1410, 130),
- '2027-01-03_out-of-office': f'<div style="position:absolute;inset:0;overflow:hidden"><img src="file://{media("P:krabi-affe")}" style="position:absolute;width:2700px;left:-1594px;top:-1680px;filter:saturate(1.12) contrast(1.06) brightness(1.03)"></div>' + fade(0, .2) + tape('9 TO 5 TRIPS', BLK, y=250) + f'<div style="position:absolute;left:64px;top:690px">{cards("@mail2").replace(">2<", ">✉<")}</div>' + Pn('M800 665 C850 590 810 510 670 478 M670 478 L706 540 M670 478 L738 456') + A('4 replies your\n*boss will hate*', 1080, 190),
- '2027-01-04_your-shoe': bg('P:gent-graffiti-wand', '41% 50%') + fade(.3, .3) + f'<div style="position:absolute;left:64px;top:270px">{cards("@guide:GHENT:🇧🇪:20 spots · 11 free things").split(chr(60) + "div class=" + chr(34) + "mi")[0]}</div></div>' + A('This city takes\n*your shoe*', 1000, 190) + f'<div class="y" style="position:absolute;left:64px;right:64px;top:1430px"><div class="ct" style="font-size:62px;text-align:left">COMMENT “GHENT”</div></div>',
- '2027-01-05_never-ask': bg('P:marrakesch-terrasse', '60% 30%') + fade(.1, .3) + tape('HOTEL SECRET No. 1', RED) + A('Never ask for\n*a free upgrade*', 905, 190) + Hd('this line works better', 1330, 150),
- '2027-01-06_for-this': bg('P:bruessel-manneken-pis', '0% 0%', 1.0) + fade(0, .2) + tape('HONEST CHECK', BLK) + Pn('M520 395 C430 385 375 470 385 560 C395 660 470 700 545 680 C625 655 650 560 620 470 C600 410 540 385 470 412', 19) + A('Brussels,\n*for this?!*', 880, 220) + Hd('5 stops, 1 honest no', 1385, 140),
- '2027-01-07_one-star': f'<div style="position:absolute;inset:0;background:url(file://{HERE}/plan/donna.jpg) 50% 50%/cover;filter:brightness(1.08) saturate(1.1)"></div>' + A('My dog\nleft me', 250, 215) + A('*1 star*', 735, 270, rot=-3) + Hd('she’s not wrong', 1360, 150, x=430),
- '2027-01-08_nobody-stops-him': bg('P:gent-streetart', '30% 55%', 1.1) + tape('HONEST CHECK', BLK, y=250) + A('Why is nobody\n*stopping him?*', 350, 190) + Pn('M430 860 C240 850 120 1020 130 1210 C140 1400 330 1470 520 1440 C720 1410 780 1210 740 1040 C700 890 560 830 380 872', 19),
- '2027-01-10_zero-vacation-days': ''.join(bg(k, p, box=f'left:{i * 360 + (4 if i else 0)}px;width:{356}px;top:0;height:900px') for i, (k, p) in enumerate((('P:gent-aperol', '55% 50%'), ('P:antwerpen-grote-markt', '78% 50%'), ('P:bruessel-atomium', '55% 40%')))) + f'<div style="position:absolute;left:0;right:0;top:870px;bottom:0;{PAPER};transform:rotate(1deg) scale(1.04)"></div>' + tape('9 TO 5 TRIPS', BLK) + A('3 cities. 1 weekend.', 905, 150, css='color:#1c1710;text-shadow:none') + A('*0 vacation days*', 1080, 165, rot=-2) + ck('Fri: Ghent', 1290) + ck('Sat: Antwerp', 1390) + ck('Sun: Brussels', 1490)}
-def highlight(k, pos, col, lab, word, z=1):
-    return bg(k, pos, z) + f'<div style="position:absolute;left:90px;top:510px;width:900px;height:900px;border-radius:50%;border:34px solid {col};box-shadow:0 0 0 1200px rgba(0,0,0,.0)"></div><div style="position:absolute;left:0;right:0;top:1010px;text-align:center"><span style="display:inline-block;background:{col};color:#fff;font-family:TT;font-weight:800;font-size:58px;border-radius:99px;padding:10px 40px 12px">{lab}</span><div class="an" style="font-size:200px;line-height:1.12;margin-top:6px;text-shadow:0 6px 26px rgba(0,0,0,.6)">{word}</div></div>'
-HL = {'Highlight_QUIZ': highlight('P:gent-graffiti-wand', '12% 50%', '#6DB33F', 'TRAVEL', 'QUIZ'), 'Highlight_TRENDS': highlight('P:tokio-shibuya-crossing', '50% 50%', '#E3231B', 'HYPE OR REAL', 'TRENDS'), 'Highlight_9TO5': highlight("P:duesseldorf-rheinufer", "35% 50%", '#A8703A', 'LIFE ON A', '9 TO 5')}
+"""Titelbilder im neuen Look (seit 30.12.2026): Foto mit getöntem Himmel (A) oder Farbseite mit Schlüsselloch (B).
+python3 cover.py <ausgabe> [id ...]   ·   python3 cover.py <ausgabe> highlights"""
+import sys, os, cv2, numpy as np, tempfile
+from brand import *
+from reel import grade
+def frame(k):
+    if k[0] == 'V':
+        c = cv2.VideoCapture(media(k)); c.set(0, float(k.split('@')[1]) * 1000); ok, im = c.read(); assert ok, k; return im
+    return cv2.imdecode(np.fromfile(media(k), np.uint8), 1)
+def photo(src, focus=(.5, .5), zoom=1, flip=0, g=None, hh=H):
+    im = frame(src)
+    if flip: im = im[:, ::-1].copy()
+    im = grade(im, {'sat': 1.08, 'con': 1.03, 'lift': .10, **(g or {})}); h, w = im.shape[:2]; s = max(W / w, hh / h) * zoom; cw, ch = W / s, hh / s
+    x0, y0 = (w - cw) * focus[0], (h - ch) * focus[1]
+    return cv2.warpAffine(im, np.float32([[s, 0, -x0 * s], [0, s, -y0 * s]]), (W, hh), flags=cv2.INTER_CUBIC if s > 1 else cv2.INTER_AREA, borderMode=cv2.BORDER_REPLICATE)
+def tint(im, col, s=.92, y0=.30, y1=.62, full=.10):
+    """Farbiger Himmel: oben Serienfarbe, Struktur bleibt leicht sichtbar, unten echtes Foto."""
+    c = np.float32(hexrgb(col))[::-1]; h, w = im.shape[:2]; g = cv2.cvtColor(cv2.resize(im, (w // 4, h // 4), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY).astype(np.float32) / 255
+    a = cv2.GaussianBlur(g, (0, 0), 1.5); a = cv2.resize(np.clip(1.0 + .24 * (a - a.mean()), .90, 1.04), (w, h), interpolation=cv2.INTER_LINEAR)
+    y = np.linspace(0, 1, h, dtype=np.float32); k = np.clip((y1 - y) / (y1 - y0), 0, 1); k = np.maximum(k * k * (3 - 2 * k) * s, full)[:, None, None]
+    return np.clip(im.astype(np.float32) * (1 - k) + (c * a[..., None]) * k, 0, 255).astype(np.uint8)
+def yr(ink, y=1010): return f'<div style="position:absolute;left:64px;right:64px;top:{y}px;display:flex;justify-content:space-between;font-family:SA;font-weight:600;font-size:34px;color:{ink}"><span>20</span><span>27</span></div>'
+C = {  # id: (Layout, Schlüssel, Bild, oben, groß, darunter, Optionen). A = getöntes Foto, B = Schlüsselloch, D = Tür
+ '2026-12-31_dear-2027': ('A', 'dates', 'P:cala-marmols-abstieg', 'Dear', '2027', 'I’m ready for you', dict(focus=(.4, .6), drop=330)),
+ '2027-01-01_tell-no-one': ('B', 'note', 'P:zuhause-balkon', 'Don’t tell anyone', 'your *goals*', 'it’s ruining them', dict(peek=(.56, .54, 1.3), g=dict(lift=.35))),
+ '2027-01-02_dont-book-bruges': ('A', 'city', 'P:gent-graslei', 'Don’t book', 'Bruges', 'book this instead', dict(focus=(.35, .5))),
+ '2027-01-03_out-of-office': ('B', 'off', 'P:krabi-affe', 'If it’s urgent,', 'ask *him*', '4 out-of-office replies', dict(peek=(.755, .60, 2.3))),
+ '2027-01-04_hotel-math': ('A', 'figures', 'P:marrakesch-riad-pool', 'You pay €100. The hotel gets', '€75', 'a controller explains', dict(focus=(.55, .6))),
+ '2027-01-05_never-ask': ('D', 'room', 'P:marrakesch-riad-pool', 'Never ask for a', 'free *upgrade*', 'ask this instead', dict(focus=(.75, .72))),
+ '2027-01-06_i-drank-for-a-living': ('B', 'wine', 'P:gelsenkirchen-ruhrgebiet-noel', 'I drank', 'for a *living*', '3 rules for any wine list', dict(peek=(.685, .455, 1.18))),
+ '2027-01-07_one-star': ('B', 'off', 'V:zuhause-donna@0.2', 'My dog left me', '1 *star*', 'I read the review', dict(peek=(.37, .575, 2.0))),
+ '2027-01-08_your-shoe': ('B', 'city', 'P:duesseldorf-rheinufer', 'This city takes', 'your *shoe*', 'free guide to Ghent', dict(peek=(.775, .80, 2.6))),
+ '2027-01-09_must-see-mallorca': ('A', 'low', 'P:cala-marmols-felsbogen', 'Must-see hidden gem in', 'Mallorca', 'your car can’t come', dict(focus=(.6, .5), drop=430)),
+ '2027-01-10_all-good-liar': ('B', 'change', 'V:palma-moltak-kochen@0.2', '“All good, thank you.”', '*Liar*', 'I ran the restaurant. I knew.', dict(peek=(.31, .365, 1.6))),
+}
+def drop(im, d):
+    r = np.empty_like(im); r[d:] = im[:H - d]; r[:d] = cv2.blur(np.repeat(im[:1], d, 0), (601, 1)); return r
+def cover(sh, i, out, C=C):
+    lay, k, src, a, b, c, o = C[i]; col, ink, _ = KEYS[k]; g = o.get('g'); hole = (540, 1140, 262)
+    if o.get('peek'):
+        import keyreel; u, v, s = o['peek']; raw = frame(src); raw = grade(raw, {'sat': 1.08, 'con': 1.03, 'lift': .10, **(g or {})}); im = keyreel.aff(raw, s, u, v, 540, 1195)
+    else: im = photo(src, o.get('focus', (.5, .5)), o.get('zoom', 1), o.get('flip', 0), g)
+    if o.get('drop'): im = drop(im, o['drop'])
+    if lay == 'A':
+        d = o.get('drop', 0) / H; im = tint(im, col, **{**(dict(s=1, y0=max(d + .015, .385), y1=max(d + .19, .56)) if d else dict(s=.95, y0=.34, y1=.62)), **o.get('tint', {})}); h = byline(k) + head(k, a, b, c, y=o.get('y', 336))
+    elif lay == 'D':
+        import keyreel; from frontdesk import swing; pn = out + '.d.png'; sh.png(wrap(keyreel.door_html(k, dict(num='27')) + byline(k) + head(k, a, b, c, y=322, sm=74, bg=290, af=54, fit=850)), pn); d = cv2.imread(pn)[..., :3]; os.remove(pn)
+        im = np.clip(swing(d, o.get('deg', 20), np.roll(im, 0, 1), dark=.16), 0, 255).astype(np.uint8); h = ''
+    else: h = sheet(k, byline(k) + head(k, a, b, c, y=336), hole=hole)
+    if h:
+        pn = out + '.png'; sh.png(wrap(h), pn); L = cv2.imread(pn, -1).astype(np.float32); al = L[..., 3:] / 255; im = np.clip(im * (1 - al) + L[..., :3] * al, 0, 255).astype(np.uint8); os.remove(pn)
+    cv2.imwrite(out + '.jpg', im, [1, 94]); return im
+HL = {'START': ('note', 'hi'), '9TO5': ('dates', '9–5'), 'HACKS': ('room', 'psst'), 'GEMS': ('low', ''), 'GUIDES': ('city', 'go'), 'QUIZ': ('wine', '?'), 'TRENDS': ('figures', 'now'), 'EUROPE': ('change', 'EU'), 'ASIA': ('off', 'asia'), 'COLLAB': ('wine', '&')}
+def highlight(sh, n, out):
+    """Highlight-Titelbild: Schlüsselloch, im Kopf ein Kürzel statt des Steins."""
+    k, t = HL[n]; c, ink, _ = KEYS[k]; h = 620; w = h * 100 / 156; s = h / 156
+    m = mark(w, ink, c) if not t else f'<svg width="{w}" height="{h}" viewBox="50 26 100 152" style="display:block"><path d="{HOLE}" fill="{ink}"/></svg>'
+    z = 200 if t == 'EU' else {1: 330, 2: 250, 3: 190}.get(len(t), 158)
+    sh.png(wrap(f'<div style="position:absolute;inset:0;background:{c}"></div><div style="position:absolute;left:{540 - w / 2}px;top:{960 - h / 2}px">{m}</div><div style="position:absolute;left:{540 - w / 2}px;width:{w}px;top:{960 - h / 2 + 4 * s}px;height:{92 * s}px;display:grid;place-items:center;font:italic 400 {z}px/1 IS;letter-spacing:-.03em;color:{c}"><span style="transform:translateY(-4%)">{html.escape(t)}</span></div>'), out + '.png', transparent=False)
+    im = cv2.imread(out + '.png'); os.remove(out + '.png'); cv2.imwrite(out + '.jpg', im, [1, 94]); return im[420:1500]
 if __name__ == '__main__':
-    o = sys.argv[1]; os.makedirs(o, exist_ok=True)
+    if 'highlights' in sys.argv:
+        o = sys.argv[1]; os.makedirs(o, exist_ok=True)
+        with Shot() as sh: R = [cv2.resize(highlight(sh, n, f'{o}/Highlight_{n}'), (280, 280), interpolation=cv2.INTER_AREA) for n in HL]
+        cv2.imwrite('/tmp/hl.jpg', np.vstack([np.hstack(R[:5]), np.hstack(R[5:])])); sys.exit()
+    o = sys.argv[1]; os.makedirs(o, exist_ok=True); ims = []
     with Shot() as sh:
-        for k, v in {**C, **HL}.items():
-            if len(sys.argv) > 2 and not any(a in k for a in sys.argv[2:]): continue
-            sh.png('<style>' + M + '</style>' + v + FIT, f'{o}/{k}.png', transparent=False); im = cv2.imread(f'{o}/{k}.png'); cv2.imwrite(f'{o}/{"" if k in HL else "Cover_"}{k}.jpg', im, [1, 94]); os.remove(f'{o}/{k}.png')
+        for i in C:
+            if any(a in i for a in sys.argv[2:] or ['']): ims.append(cv2.resize(cover(sh, i, f'{o}/{i}'), (360, 640), interpolation=cv2.INTER_AREA))
+    while len(ims) % 4: ims.append(np.full((640, 360, 3), 255, np.uint8))
+    cv2.imwrite(o + '/_sheet.jpg', np.vstack([np.hstack(ims[a:a + 4]) for a in range(0, len(ims), 4)]), [1, 88])
