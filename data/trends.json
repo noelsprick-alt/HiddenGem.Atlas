@@ -1,9 +1,37 @@
 {
-  "updated": "31.12.2026",
-  "generated": "2026-12-31T12:55:29.385Z",
+  "updated": "01.01.2027",
+  "generated": "2027-01-01T13:28:22.678Z",
   "maxAgeDays": 14,
-  "count": 2,
+  "count": 3,
   "items": [
+    {
+      "id": "auto-10-blissful-beach-holidays-readers-favourite-e",
+      "cat": "Reise",
+      "cat_en": "Travel",
+      "verdict": "watch",
+      "lang": "en",
+      "date": "2027-01-01",
+      "src": "The Guardian",
+      "url": "https://www.theguardian.com/travel/2027/jan/01/10-best-beach-holidays-europe-readers-travel-favourite",
+      "title_en": "10 blissful beach holidays: readers’ favourite European coastal escapes",
+      "desc_en": "<p>From a hidden Greek island to a calm lagoon in the Algarve, here’s our pick of your seaside recommendations<br><strong>Check out thousands more readers’ travel tips </strong><a ...",
+      "title": "10 glückselige Strandurlaube: Die beliebtesten Küstenausflüge der Leser in Europa",
+      "desc": "<p>Von einer versteckten griechischen Insel bis zu einer ruhigen Lagune an der Algarve, hier ist unsere Auswahl Ihrer Empfehlungen für das Meer<br><strong>Sehen Sie sich die Reisetipps tausender weiterer Leser an </strong><a ..."
+    },
+    {
+      "id": "auto-where-international-travelers-are-going-instea",
+      "cat": "International",
+      "cat_en": "International",
+      "verdict": "watch",
+      "lang": "en",
+      "date": "2026-12-31",
+      "src": "Skift",
+      "url": "https://skift.com/2026/12/31/where-international-travelers-are-going-instead-of-the-u-s/",
+      "title_en": "Where International Travelers Are Going Instead of the U.S.",
+      "desc_en": "The U.S. is losing international travelers. Industry leaders have ambitious plans for recovery, but the nation faces tough competition from Japan and other destinations.",
+      "title": "Wohin internationale Reisende statt in die USA reisen",
+      "desc": "Die USA verlieren internationale Reisende. Branchenführer haben ehrgeizige Pläne für den Aufschwung, doch das Land sieht sich einer harten Konkurrenz aus Japan und anderen Zielen ausgesetzt."
+    },
     {
       "id": "auto-gen-z-has-a-different-take-on-wellness-and-it-",
       "cat": "International",
@@ -17,20 +45,6 @@
       "desc_en": "Wellness travel is no new trend: destinations, accommodations and tour operators have long been building products and services around relaxation and quiet restoration. But younger travelers are taking this trend in a new direction, ...",
       "title": "Die Generation Z hat eine andere Sicht auf Wellness - und dazu gehört kein Spa",
       "desc": "Wellnessreisen sind kein neuer Trend: Reiseziele, Unterkünfte und Reiseveranstalter entwickeln seit langem Produkte und Dienstleistungen rund um Entspannung und ruhige Erholung. Aber jüngere Reisende gehen diesen Trend in eine neue Richtung, ..."
-    },
-    {
-      "id": "auto-the-2027-travel-megatrends-ai-affordability-an",
-      "cat": "International",
-      "cat_en": "International",
-      "verdict": "watch",
-      "lang": "en",
-      "date": "2026-12-18",
-      "src": "Skift",
-      "url": "https://skift.com/2026/12/18/the-2027-travel-megatrends-ai-affordability-and-whats-next/",
-      "title_en": "The 2027 Travel Megatrends: AI, Affordability and What’s Next",
-      "desc_en": "Sarah Kopit is joined by Skift Managing Editor Lex Harris to break down the travel trends shaping 2027, from AI and the growing importance of trust to rising travel costs, creator-led content, and the changing economics of airlines and ...",
-      "title": "Die Reise-Megatrends 2027: KI, Erschwinglichkeit und was als nächstes kommt",
-      "desc": "Sarah Kopit wird von Skift-Chefredakteur Lex Harris begleitet, um die Reisetrends für das Jahr 2027 aufzuschlüsseln, von KI und der wachsenden Bedeutung von Vertrauen bis hin zu steigenden Reisekosten, von Erstellern geleiteten Inhalten und der sich ändernden Wirtschaftlichkeit von Fluggesellschaften und ..."
     }
   ]
 }
